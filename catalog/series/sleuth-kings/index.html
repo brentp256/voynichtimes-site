@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sleuth Kings: all 35 catalogued games in the series — The Voynich Times catalog of play-at-home mystery and puzzle games.">
+  <title>Sleuth Kings — Voynich Times catalog</title>
+  <!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFDQCDM28S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MFDQCDM28S');
+</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #111827; color: #e5e7eb; }
+    
+    #background-image {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('/voynich-home-art.jpg');
+      background-size: cover;
+      background-position: center;
+      z-index: -2;
+      filter: brightness(0.75) contrast(1.05);
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.68);
+      z-index: -1;
+    }
+  </style>
+  <link rel="canonical" href="https://voynichtimes.com/catalog/series/sleuth-kings/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="444">
+<meta property="og:image:alt" content="The Voynich Times, Est. 2021">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta name="twitter:image:alt" content="The Voynich Times, Est. 2021">
+<!-- voynich-pulse -->
+<script>
+(function(){try{
+var K="vt_pulse_sid",s=sessionStorage.getItem(K);
+if(!s){s="v"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);sessionStorage.setItem(K,s);}
+var CK="vt_curator",ct=null;
+try{
+  var hm=(location.hash||"").match(/#curator-([A-Za-z0-9_-]+)/);
+  if(hm){try{localStorage.setItem(CK,hm[1]);}catch(_){}}
+  if(hm){try{history.replaceState(null,"",location.pathname+location.search);}catch(_){}}
+  ct=localStorage.getItem(CK);
+}catch(_){}
+var src="direct";
+try{
+  src=sessionStorage.getItem("vt_src")||"";
+  if(!src){
+    var rh="";try{rh=new URL(document.referrer||"").hostname.toLowerCase();}catch(_){}
+    if(!rh)src="direct";
+    else if(rh.indexOf("google.")!==-1)src="google";
+    else if(rh.indexOf("threads.")!==-1)src="threads";
+    else if(rh.indexOf("facebook.")!==-1||rh.indexOf("fb.")!==-1)src="facebook";
+    else src="other";
+    try{sessionStorage.setItem("vt_src",src);}catch(_){}
+  }
+}catch(_){}
+var ret=false;
+try{ret=!!localStorage.getItem("vt_seen");if(!ret)localStorage.setItem("vt_seen","1");}catch(_){}
+var pages=1;
+try{pages=(parseInt(sessionStorage.getItem("vt_pages")||"0",10)||0)+1;sessionStorage.setItem("vt_pages",String(pages));}catch(_){}
+var U="https://pulse.voynichtimes.com/ping";
+function ping(bye){
+  try{
+    fetch(U,{method:"POST",headers:{"Content-Type":"text/plain"},
+      body:JSON.stringify(bye?{sid:s,bye:true}:(function(){var d={sid:s,path:location.pathname,host:location.hostname,src:src,ret:ret,pages:pages};if(ct)d.curator=ct;return d;})()),
+      keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(e){}
+}
+ping(false);
+setInterval(function(){ping(false);},15000);
+window.addEventListener("pagehide",function(){ping(true);});
+document.addEventListener("click",function(e){
+  try{
+    var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;
+    if(!a)return;
+    var u;try{u=new URL(a.href);}catch(_){return;}
+    var h=u.hostname.toLowerCase(),n=null;
+    if(h.indexOf("patreon.")!==-1)n="patreon";
+    else if(h.indexOf("amazon.")!==-1||h==="amzn.to"||h==="amzn.com"||h.slice(-8)===".amzn.to")n="amazon";
+    if(!n)return;
+    if(typeof gtag==="function"){try{gtag("event","affiliate_click",{network:n,source_path:location.pathname});}catch(_){}}
+    fetch("https://pulse.voynichtimes.com/click",{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({network:n,path:location.pathname}),keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(_){}
+},true);
+}catch(e){}})();
+</script>
+<script async src="https://www.clarity.ms/tag/zh69qnkdj1"></script></head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+  <div id="background-image"></div>
+  <div class="overlay"></div>
+
+  <!-- Clean modern nav -->
+  <nav class="bg-gray-800/90 backdrop-blur-md p-4 sticky top-0 shadow z-50">
+    <div class="max-w-screen-2xl mx-auto flex justify-between items-center">
+      <a href="/" class="flex items-center gap-3 text-2xl font-bold hover:text-emerald-400 transition-colors"><picture><source srcset="/images/logo-round.webp" type="image/webp"><img src="/images/logo-round.png" alt="The Voynich Times logo" class="w-10 h-10 rounded-full shrink-0" width="40" height="40"></picture>The Voynich Times</a>
+      <div class="hidden md:flex items-center space-x-8 text-sm">
+        <a href="/" class="text-gray-300 hover:text-white transition-colors">Home</a>
+        <a href="/news.html" class="text-gray-300 hover:text-white transition-colors">News</a>
+        <a href="/features/" class="text-gray-300 hover:text-white transition-colors">Features</a>
+        <a href="/treasures/lost-and-found/" class="text-gray-300 hover:text-white transition-colors">Treasures: Lost &amp; Found</a>
+        <a href="/treasures/hidden/" class="text-gray-300 hover:text-white transition-colors">Treasures: Hidden</a>
+        <a href="/collector/" class="text-gray-300 hover:text-white transition-colors">The Collector</a>
+        <a href="/database.html" class="text-gray-300 hover:text-white transition-colors">Full Database</a>
+        <a href="/wunderkammer/" class="text-gray-300 hover:text-white transition-colors">Wunderkammer</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-screen-2xl mx-auto p-6">
+    <p class="text-sm mb-4"><a href="/catalog/series/" class="text-emerald-400 hover:text-emerald-300 underline">&larr; All series</a></p>
+    <h2 class="text-4xl font-bold mb-4">Sleuth Kings</h2>
+    <p class="text-gray-300 max-w-3xl mb-8">By Sleuth Kings. 35 products in The Voynich Times catalog of play-at-home mystery and puzzle games, listed in catalog order. For the full searchable table, see the <a href="/database.html" class="text-emerald-400 hover:text-emerald-300 underline">Full Product Database</a>.</p>
+    <div class="bg-gray-800 p-4 rounded-xl overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead><tr><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Product</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Date</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Category</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Prd#</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Notes</th></tr></thead>
+        <tbody>
+        <tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #1: The Guilty</td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2017</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2088</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #2: Cryptic Kidnappings</td><td class="py-2 px-3 border-b border-gray-700 align-top">11/1/2017</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2080</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #3: The Ring</td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2017</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2066</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #4: Abraca-Debra</td><td class="py-2 px-3 border-b border-gray-700 align-top">1/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2045</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings: Case 1957</td><td class="py-2 px-3 border-b border-gray-700 align-top">1/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2044</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date est</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #5: The Curse</td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2031</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #6: The Show Must Go On</td><td class="py-2 px-3 border-b border-gray-700 align-top">3/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2022</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #7: Without a Trace</td><td class="py-2 px-3 border-b border-gray-700 align-top">4/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">2007</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #8: The Fate Killer</td><td class="py-2 px-3 border-b border-gray-700 align-top">5/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1993</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #9: Part-Time Thieves</td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1978</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #10: Second Chance</td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1963</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #11: Midnight Secrets</td><td class="py-2 px-3 border-b border-gray-700 align-top">8/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1945</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #12: Dark Secrets</td><td class="py-2 px-3 border-b border-gray-700 align-top">9/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1930</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #13: The Beast Within</td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1913</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #14: The Great Escape</td><td class="py-2 px-3 border-b border-gray-700 align-top">11/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1895</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #15: Fashionably Late</td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1876</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #16: Flyer Fundraiser</td><td class="py-2 px-3 border-b border-gray-700 align-top">1/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1851</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #17: The Cupid Killer</td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1834</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #18: The Stolen Scroll</td><td class="py-2 px-3 border-b border-gray-700 align-top">3/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1817</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #19: My Brother&#x27;s Reaper</td><td class="py-2 px-3 border-b border-gray-700 align-top">4/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1795</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #20: Blood, P.I.</td><td class="py-2 px-3 border-b border-gray-700 align-top">5/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1777</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #21: A Book A Day</td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1756</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #22: The Trouble With Wizards</td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1734</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #23: Search for the Hidden Treasure</td><td class="py-2 px-3 border-b border-gray-700 align-top">8/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1716</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #24: Framed</td><td class="py-2 px-3 border-b border-gray-700 align-top">9/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1696</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #25: The Haunting</td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1675</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #26: Sparky</td><td class="py-2 px-3 border-b border-gray-700 align-top">11/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1657</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #27: Krampus Kidnappings</td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1632</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #28: The Cat</td><td class="py-2 px-3 border-b border-gray-700 align-top">1/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1609</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #29: Love Hurts</td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1582</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #30: Black Magic</td><td class="py-2 px-3 border-b border-gray-700 align-top">3/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1559</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #31: Dark World</td><td class="py-2 px-3 border-b border-gray-700 align-top">4/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1539</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #32: Two Ring Circus</td><td class="py-2 px-3 border-b border-gray-700 align-top">5/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1520</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #33: Death of a Stuntman</td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1493</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Sleuth Kings #34: Moretti&#x27;s Curse</td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1468</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Amazon disclaimer at bottom -->
+  <div class="max-w-screen-2xl mx-auto px-8 py-12 text-center text-gray-400 text-sm border-t border-gray-700">
+    All links lead to their original sources. Amazon links are affiliate links that help support The Voynich Times at no extra cost to you.
+  </div>
+</body>
+</html>

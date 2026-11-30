@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Holiday Hijinks: all 17 catalogued games in the series — The Voynich Times catalog of play-at-home mystery and puzzle games.">
+  <title>Holiday Hijinks — Voynich Times catalog</title>
+  <!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFDQCDM28S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MFDQCDM28S');
+</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #111827; color: #e5e7eb; }
+    
+    #background-image {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('/voynich-home-art.jpg');
+      background-size: cover;
+      background-position: center;
+      z-index: -2;
+      filter: brightness(0.75) contrast(1.05);
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.68);
+      z-index: -1;
+    }
+  </style>
+  <link rel="canonical" href="https://voynichtimes.com/catalog/series/holiday-hijinks/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="444">
+<meta property="og:image:alt" content="The Voynich Times, Est. 2021">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta name="twitter:image:alt" content="The Voynich Times, Est. 2021">
+<!-- voynich-pulse -->
+<script>
+(function(){try{
+var K="vt_pulse_sid",s=sessionStorage.getItem(K);
+if(!s){s="v"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);sessionStorage.setItem(K,s);}
+var CK="vt_curator",ct=null;
+try{
+  var hm=(location.hash||"").match(/#curator-([A-Za-z0-9_-]+)/);
+  if(hm){try{localStorage.setItem(CK,hm[1]);}catch(_){}}
+  if(hm){try{history.replaceState(null,"",location.pathname+location.search);}catch(_){}}
+  ct=localStorage.getItem(CK);
+}catch(_){}
+var src="direct";
+try{
+  src=sessionStorage.getItem("vt_src")||"";
+  if(!src){
+    var rh="";try{rh=new URL(document.referrer||"").hostname.toLowerCase();}catch(_){}
+    if(!rh)src="direct";
+    else if(rh.indexOf("google.")!==-1)src="google";
+    else if(rh.indexOf("threads.")!==-1)src="threads";
+    else if(rh.indexOf("facebook.")!==-1||rh.indexOf("fb.")!==-1)src="facebook";
+    else src="other";
+    try{sessionStorage.setItem("vt_src",src);}catch(_){}
+  }
+}catch(_){}
+var ret=false;
+try{ret=!!localStorage.getItem("vt_seen");if(!ret)localStorage.setItem("vt_seen","1");}catch(_){}
+var pages=1;
+try{pages=(parseInt(sessionStorage.getItem("vt_pages")||"0",10)||0)+1;sessionStorage.setItem("vt_pages",String(pages));}catch(_){}
+var U="https://pulse.voynichtimes.com/ping";
+function ping(bye){
+  try{
+    fetch(U,{method:"POST",headers:{"Content-Type":"text/plain"},
+      body:JSON.stringify(bye?{sid:s,bye:true}:(function(){var d={sid:s,path:location.pathname,host:location.hostname,src:src,ret:ret,pages:pages};if(ct)d.curator=ct;return d;})()),
+      keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(e){}
+}
+ping(false);
+setInterval(function(){ping(false);},15000);
+window.addEventListener("pagehide",function(){ping(true);});
+document.addEventListener("click",function(e){
+  try{
+    var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;
+    if(!a)return;
+    var u;try{u=new URL(a.href);}catch(_){return;}
+    var h=u.hostname.toLowerCase(),n=null;
+    if(h.indexOf("patreon.")!==-1)n="patreon";
+    else if(h.indexOf("amazon.")!==-1||h==="amzn.to"||h==="amzn.com"||h.slice(-8)===".amzn.to")n="amazon";
+    if(!n)return;
+    if(typeof gtag==="function"){try{gtag("event","affiliate_click",{network:n,source_path:location.pathname});}catch(_){}}
+    fetch("https://pulse.voynichtimes.com/click",{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({network:n,path:location.pathname}),keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(_){}
+},true);
+}catch(e){}})();
+</script>
+<script async src="https://www.clarity.ms/tag/zh69qnkdj1"></script></head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+  <div id="background-image"></div>
+  <div class="overlay"></div>
+
+  <!-- Clean modern nav -->
+  <nav class="bg-gray-800/90 backdrop-blur-md p-4 sticky top-0 shadow z-50">
+    <div class="max-w-screen-2xl mx-auto flex justify-between items-center">
+      <a href="/" class="flex items-center gap-3 text-2xl font-bold hover:text-emerald-400 transition-colors"><picture><source srcset="/images/logo-round.webp" type="image/webp"><img src="/images/logo-round.png" alt="The Voynich Times logo" class="w-10 h-10 rounded-full shrink-0" width="40" height="40"></picture>The Voynich Times</a>
+      <div class="hidden md:flex items-center space-x-8 text-sm">
+        <a href="/" class="text-gray-300 hover:text-white transition-colors">Home</a>
+        <a href="/news.html" class="text-gray-300 hover:text-white transition-colors">News</a>
+        <a href="/features/" class="text-gray-300 hover:text-white transition-colors">Features</a>
+        <a href="/treasures/lost-and-found/" class="text-gray-300 hover:text-white transition-colors">Treasures: Lost &amp; Found</a>
+        <a href="/treasures/hidden/" class="text-gray-300 hover:text-white transition-colors">Treasures: Hidden</a>
+        <a href="/collector/" class="text-gray-300 hover:text-white transition-colors">The Collector</a>
+        <a href="/database.html" class="text-gray-300 hover:text-white transition-colors">Full Database</a>
+        <a href="/wunderkammer/" class="text-gray-300 hover:text-white transition-colors">Wunderkammer</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-screen-2xl mx-auto p-6">
+    <p class="text-sm mb-4"><a href="/catalog/series/" class="text-emerald-400 hover:text-emerald-300 underline">&larr; All series</a></p>
+    <h2 class="text-4xl font-bold mb-4">Holiday Hijinks</h2>
+    <p class="text-gray-300 max-w-3xl mb-8">By Grand Gamers Guild. 17 products in The Voynich Times catalog of play-at-home mystery and puzzle games, listed in catalog order. For the full searchable table, see the <a href="/database.html" class="text-emerald-400 hover:text-emerald-300 underline">Full Product Database</a>.</p>
+    <div class="bg-gray-800 p-4 rounded-xl overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead><tr><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Product</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Date</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Category</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Prd#</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Notes</th></tr></thead>
+        <tbody>
+        <tr><td class="py-2 px-3 border-b border-gray-700 align-top">Holiday Hijinks #1: The Kringle Caper</td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1294</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date est. Grand Gamers Guild, 18-card pocket game, ~$10. No Amazon listing found.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Holiday Hijinks #2: The Independence Incident</td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1035</td><td class="py-2 px-3 border-b border-gray-700 align-top">Grand Gamers Guild, pocket game. Available by mid-2021. Date est. No Amazon listing found.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Holiday Hijinks #3: The Pumpkin Problem</td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">936</td><td class="py-2 px-3 border-b border-gray-700 align-top">Grand Gamers Guild, pocket game. Out by 10/2021 (Opinionated Gamers review 10/29/2021). Date est. No Amazon listing found.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://www.amazon.com/dp/B0BNJY198S?tag=voynich03-20" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #4: The Cupid Crisis</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2022</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">800</td><td class="py-2 px-3 border-b border-gray-700 align-top">Grand Gamers Guild. Not yet out by 10/29/2021 (only 3 reviewed). Date est. Amazon listing is live.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top">Holiday Hijinks Box Set</td><td class="py-2 px-3 border-b border-gray-700 align-top">11/15/2022</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">560</td><td class="py-2 px-3 border-b border-gray-700 align-top">Bundle row, identity not fully pinned: Grand Gamers Guild sells the line in bundles - HH #1-12: Master Detective Collection ($89.99; the collection is a 2025 product per BoardGameGeek), smaller Master Detective bundles (#10-12, $36.99), and Holiday Hijinks Bundles #1-5 ($29.99). Each game is an 18-card escape room, not 18 games. Date est.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #5: The Birthday Burglary</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2022</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Your guests have gone missing on your birthday - find them in time for the party; introduces an interactive-objects mechanism. Grand Gamers Guild, 18-card pocket escape-room game by Jonathan Chaffer, played with a companion web app (answers, story, graduated hints); about 60 minutes. Date est. from BoardGameGeek year.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #6: The Groundhog Gambit</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2022</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Groundhog Day-themed escape room in 18 cards. Grand Gamers Guild, 18-card pocket escape-room game by Jonathan Chaffer, played with a companion web app (answers, story, graduated hints); about 60 minutes. Date est. from BoardGameGeek year.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #7: The Turkey Trial</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">11/1/2023</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Thanksgiving escape room in 18 cards. Grand Gamers Guild, 18-card pocket escape-room game by Jonathan Chaffer, played with a companion web app (answers, story, graduated hints); about 60 minutes. Date est. from BoardGameGeek year.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #8: The Easter Escapade</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">4/1/2024</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Easter escape room in 18 cards. Grand Gamers Guild, 18-card pocket escape-room game by Jonathan Chaffer, played with a companion web app (answers, story, graduated hints); about 60 minutes. Date est. from BoardGameGeek year.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #9: The Marriage Mix-Up</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2024</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Wedding-planner escape room in 18 cards - your careers are on the line. Grand Gamers Guild, 18-card pocket escape-room game by Jonathan Chaffer, played with a companion web app (answers, story, graduated hints); about 60 minutes. Date est. from BoardGameGeek year.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #10: The Leprechaun Larceny</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">3/1/2025</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">St. Patrick&#x27;s Day escape room in 18 cards - track down the missing pot of gold. Grand Gamers Guild, 18-card pocket escape-room game. Year 2025 per BoardGameGeek; month est. Crowdfunded on Kickstarter with #11, #12 and the series collector&#x27;s box.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #11: The New Year Nightmare</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">1/1/2025</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">New Year escape room in 18 cards - Professor Timely is back, and midnight approaches. Grand Gamers Guild, 18-card pocket escape-room game. Year 2025 per BoardGameGeek; month est. Crowdfunded on Kickstarter with #10, #12 and the series collector&#x27;s box.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #12: The Krampus Caper</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2025</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Christmas escape room in 18 cards - Santa is nowhere to be found, and a strange new friend helps save Christmas. Grand Gamers Guild, 18-card pocket escape-room game. Year 2025 per BoardGameGeek; month est. Crowdfunded on Kickstarter with #10, #11 and the series collector&#x27;s box.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #13: The Friday Fright</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2025</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Friday the 13th escape room in 18 cards - bad luck is following you. Grand Gamers Guild, 18-card pocket escape-room game. Year 2025 per BoardGameGeek; month est.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #14: The Dreidel Dilemma</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2026</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Hanukkah escape room in 18 cards - scour the neighborhood to find the celebration. Grand Gamers Guild, 18-card pocket escape-room game. Year 2026 per BoardGameGeek; month est.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #15: The Mutiny Mystery</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2026</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Pirate escape room in 18 cards - navigate the perilous seas of pirate life to save your own. Grand Gamers Guild, 18-card pocket escape-room game. Year 2026 per BoardGameGeek; month est.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://grandgamersguild.com/Games/collections/holiday-hijinks" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Holiday Hijinks #16: The Pride Pursuit</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2026</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top"></td><td class="py-2 px-3 border-b border-gray-700 align-top">Pride escape room in 18 cards - prepare for a Pride parade. Grand Gamers Guild, 18-card pocket escape-room game. Year 2026 per BoardGameGeek; month est.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Amazon disclaimer at bottom -->
+  <div class="max-w-screen-2xl mx-auto px-8 py-12 text-center text-gray-400 text-sm border-t border-gray-700">
+    All links lead to their original sources. Amazon links are affiliate links that help support The Voynich Times at no extra cost to you.
+  </div>
+</body>
+</html>

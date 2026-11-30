@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escape Room: The Game: all 26 catalogued games in the series — The Voynich Times catalog of play-at-home mystery and puzzle games.">
+  <title>Escape Room: The Game — Voynich Times catalog</title>
+  <!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFDQCDM28S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MFDQCDM28S');
+</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #111827; color: #e5e7eb; }
+    
+    #background-image {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('/voynich-home-art.jpg');
+      background-size: cover;
+      background-position: center;
+      z-index: -2;
+      filter: brightness(0.75) contrast(1.05);
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.68);
+      z-index: -1;
+    }
+  </style>
+  <link rel="canonical" href="https://voynichtimes.com/catalog/series/escape-room-the-game/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="444">
+<meta property="og:image:alt" content="The Voynich Times, Est. 2021">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta name="twitter:image:alt" content="The Voynich Times, Est. 2021">
+<!-- voynich-pulse -->
+<script>
+(function(){try{
+var K="vt_pulse_sid",s=sessionStorage.getItem(K);
+if(!s){s="v"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);sessionStorage.setItem(K,s);}
+var CK="vt_curator",ct=null;
+try{
+  var hm=(location.hash||"").match(/#curator-([A-Za-z0-9_-]+)/);
+  if(hm){try{localStorage.setItem(CK,hm[1]);}catch(_){}}
+  if(hm){try{history.replaceState(null,"",location.pathname+location.search);}catch(_){}}
+  ct=localStorage.getItem(CK);
+}catch(_){}
+var src="direct";
+try{
+  src=sessionStorage.getItem("vt_src")||"";
+  if(!src){
+    var rh="";try{rh=new URL(document.referrer||"").hostname.toLowerCase();}catch(_){}
+    if(!rh)src="direct";
+    else if(rh.indexOf("google.")!==-1)src="google";
+    else if(rh.indexOf("threads.")!==-1)src="threads";
+    else if(rh.indexOf("facebook.")!==-1||rh.indexOf("fb.")!==-1)src="facebook";
+    else src="other";
+    try{sessionStorage.setItem("vt_src",src);}catch(_){}
+  }
+}catch(_){}
+var ret=false;
+try{ret=!!localStorage.getItem("vt_seen");if(!ret)localStorage.setItem("vt_seen","1");}catch(_){}
+var pages=1;
+try{pages=(parseInt(sessionStorage.getItem("vt_pages")||"0",10)||0)+1;sessionStorage.setItem("vt_pages",String(pages));}catch(_){}
+var U="https://pulse.voynichtimes.com/ping";
+function ping(bye){
+  try{
+    fetch(U,{method:"POST",headers:{"Content-Type":"text/plain"},
+      body:JSON.stringify(bye?{sid:s,bye:true}:(function(){var d={sid:s,path:location.pathname,host:location.hostname,src:src,ret:ret,pages:pages};if(ct)d.curator=ct;return d;})()),
+      keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(e){}
+}
+ping(false);
+setInterval(function(){ping(false);},15000);
+window.addEventListener("pagehide",function(){ping(true);});
+document.addEventListener("click",function(e){
+  try{
+    var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;
+    if(!a)return;
+    var u;try{u=new URL(a.href);}catch(_){return;}
+    var h=u.hostname.toLowerCase(),n=null;
+    if(h.indexOf("patreon.")!==-1)n="patreon";
+    else if(h.indexOf("amazon.")!==-1||h==="amzn.to"||h==="amzn.com"||h.slice(-8)===".amzn.to")n="amazon";
+    if(!n)return;
+    if(typeof gtag==="function"){try{gtag("event","affiliate_click",{network:n,source_path:location.pathname});}catch(_){}}
+    fetch("https://pulse.voynichtimes.com/click",{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({network:n,path:location.pathname}),keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(_){}
+},true);
+}catch(e){}})();
+</script>
+<script async src="https://www.clarity.ms/tag/zh69qnkdj1"></script></head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+  <div id="background-image"></div>
+  <div class="overlay"></div>
+
+  <!-- Clean modern nav -->
+  <nav class="bg-gray-800/90 backdrop-blur-md p-4 sticky top-0 shadow z-50">
+    <div class="max-w-screen-2xl mx-auto flex justify-between items-center">
+      <a href="/" class="flex items-center gap-3 text-2xl font-bold hover:text-emerald-400 transition-colors"><picture><source srcset="/images/logo-round.webp" type="image/webp"><img src="/images/logo-round.png" alt="The Voynich Times logo" class="w-10 h-10 rounded-full shrink-0" width="40" height="40"></picture>The Voynich Times</a>
+      <div class="hidden md:flex items-center space-x-8 text-sm">
+        <a href="/" class="text-gray-300 hover:text-white transition-colors">Home</a>
+        <a href="/news.html" class="text-gray-300 hover:text-white transition-colors">News</a>
+        <a href="/features/" class="text-gray-300 hover:text-white transition-colors">Features</a>
+        <a href="/treasures/lost-and-found/" class="text-gray-300 hover:text-white transition-colors">Treasures: Lost &amp; Found</a>
+        <a href="/treasures/hidden/" class="text-gray-300 hover:text-white transition-colors">Treasures: Hidden</a>
+        <a href="/collector/" class="text-gray-300 hover:text-white transition-colors">The Collector</a>
+        <a href="/database.html" class="text-gray-300 hover:text-white transition-colors">Full Database</a>
+        <a href="/wunderkammer/" class="text-gray-300 hover:text-white transition-colors">Wunderkammer</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-screen-2xl mx-auto p-6">
+    <p class="text-sm mb-4"><a href="/catalog/series/" class="text-emerald-400 hover:text-emerald-300 underline">&larr; All series</a></p>
+    <h2 class="text-4xl font-bold mb-4">Escape Room: The Game</h2>
+    <p class="text-gray-300 max-w-3xl mb-8">By Identity Games. 26 products in The Voynich Times catalog of play-at-home mystery and puzzle games, listed in catalog order. For the full searchable table, see the <a href="/database.html" class="text-emerald-400 hover:text-emerald-300 underline">Full Product Database</a>.</p>
+    <div class="bg-gray-800 p-4 rounded-xl overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead><tr><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Product</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Date</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Category</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Prd#</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Notes</th></tr></thead>
+        <tbody>
+        <tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3y38QBc" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape the Room: The Game</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">1/1/2016</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">2215</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Spinmaster. &quot;Prison Break&quot; &quot;Virus&quot; &quot;Nuclear Countdown&quot; &quot;Temple of the Aztec&quot;. Amazon tag OK (Spin Master listing). 2016 original; exact day unverified.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3j1DDKd" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack - Murder Mystery</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">7/13/2017</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">2122</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Spinmasters &quot;Murder Mystery&quot;. Amazon tag OK. Amazon shows 2/13/2019 (probably a later relisting); 7/13/2017 matches Funland, so left as is.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/2WcBRNi" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room the Game Welcome to Funland Expansion Pack</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">7/13/2017</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">2121</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Spinmasters. Amazon tag OK. 7/13/2017 matches Amazon.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/37XpUxL" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape the Room: The Game Vol. 2</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2017</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">2070</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Identity Games.  &quot;Titanic&quot; &quot;Alice in Wonderland&quot; &quot;Dawn of the Zombies&quot;. Date estimated as probably 2nd game produced. Amazon tag OK. Listing is the Goliath 3-pack, currently unavailable.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3D2MSBV" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game: Virtual Reality Expansion Pack Edition</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2018</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">2034</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Identity Games. Date est. Amazon tag OK. Includes 2 VR scenarios (Submarine, Behind Enemy Lines).</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/384t2I5" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room the Game Jumanji</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">3/28/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1806</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Spinmasters. Amazon tag OK. Cardinal Games listing, currently unavailable.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://www.amazon.com/dp/B072VTJKKX?tag=voynich03-20" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Kidnapped</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">5/1/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1782</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date est.  2-Player edition. No Url before. Kidnapped has no standalone listing; it is a scenario in the NEW 2 Player Edition (in stock), so that is linked.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3j1Ds1v" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Identity Games Escape Room The Game: 2 Player Edition</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">9/15/2019</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1691</td><td class="py-2 px-3 border-b border-gray-700 align-top">&quot;Prison Island&quot; and &quot;Asylum&quot;. Amazon tag OK. Listing is the 2 Player Incarceration Edition.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://www.amazon.com/dp/B078SMWV8Z?tag=voynich03-20" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room the Game Expansion Pack - Space Station</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1498</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Goliath Games. Date est. Old link (Goliath B08B8W7GHN) is now a 404. Identity Games listing used; currently unavailable.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3k7iEoS" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game, Family Edition - with 3 Exciting Jungle Escape Rooms</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1497</td><td class="py-2 px-3 border-b border-gray-700 align-top">&quot;Magic Monkey&quot; &quot;Snake Bite&quot; &quot;Moond Portal&quot;.  Date estimated.  Seems to be a remake of the &quot;Jumanji&quot; edition without the IP. Amazon tag OK, in stock.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://www.amazon.com/dp/B087XSQSZ9?tag=voynich03-20" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game, Version 2 - with 4 Thrilling Escape Rooms</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1472</td><td class="py-2 px-3 border-b border-gray-700 align-top">Refreshed version of original.  2 repeats and 2 new games.  &quot;Prison Break&quot; &quot;Virus&quot; &quot;Murder Mystery&quot; &quot;Funland&quot;. No Url before. Amazon listing found, in stock.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3AXLTkM" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Another Dimension</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1380</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK, unavailable. Kept as the official-name row; row 1394 shared this ASIN (proposed reuse).</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3swF5HK" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – The Dentist</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1379</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3xZNuo3" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – The Legend of Redbeard&#x27;s Gold</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1378</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3z7Xux2" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – The Switch</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">10/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1377</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3sJRhVT" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Wild West Express</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">11/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1333</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/2XGO3H7" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Secret Agent Operation Zekestan</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1292</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3iXrVQW" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – The Magician</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">12/1/2020</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1291</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK. Listing is titled &quot;Refill Magician&quot;.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/2Wbe2FD" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room the Game Version 3</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">1/28/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1228</td><td class="py-2 px-3 border-b border-gray-700 align-top">Originally from Spinmasters. &quot;Panic on the Titanic&quot; &quot;Alice in Wonderland&quot; &quot;Dawn of the Zombies&quot;. Amazon tag OK.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://www.amazon.com/dp/B0767RP9CD?tag=voynich03-20" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Behind Enemy Lines</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1216</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date est.  VR. Link was a reviews page; now the VR pack listing (sold only inside it, same Url as rows 1393 and 1410).</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://www.amazon.com/dp/B0767RP9CD?tag=voynich03-20" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Down Below</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">2/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1215</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date est.  VR. Link was a reviews page; now the VR pack listing (same Url as rows 1393 and 1409).</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3y5qunI" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Nuclear Countdown</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">4/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1138</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK, currently unavailable.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3k3xvAy" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Da Vinci&#x27;s Telescope</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">6/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1072</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK, currently unavailable.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://www.amazon.com/dp/B072VV4B43?tag=voynich03-20" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game – 2 Player Horror Edition</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">1034</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated.  &quot;The Little Girl&quot; &quot;House by the Lake&quot;. Old link (B08LZYF9NM) is now a 404; swapped to the 2 Player Horror Edition listing (The Little Girl, House by the Lake).</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3gkkcdV" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Expansion Pack – Tomb Robbers</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">7/1/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Game Expansion</td><td class="py-2 px-3 border-b border-gray-700 align-top">1033</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK, currently unavailable.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://amzn.to/3F8LXUd" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Escape Room The Game Family Edition: Candy Factory / Superheroes</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">1/1/2022</td><td class="py-2 px-3 border-b border-gray-700 align-top">Single Game</td><td class="py-2 px-3 border-b border-gray-700 align-top">830</td><td class="py-2 px-3 border-b border-gray-700 align-top">Date estimated. Amazon tag OK, in stock.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Amazon disclaimer at bottom -->
+  <div class="max-w-screen-2xl mx-auto px-8 py-12 text-center text-gray-400 text-sm border-t border-gray-700">
+    All links lead to their original sources. Amazon links are affiliate links that help support The Voynich Times at no extra cost to you.
+  </div>
+</body>
+</html>

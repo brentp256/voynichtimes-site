@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Capture the Killer: all 6 catalogued games in the series — The Voynich Times catalog of play-at-home mystery and puzzle games.">
+  <title>Capture the Killer — Voynich Times catalog</title>
+  <!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFDQCDM28S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MFDQCDM28S');
+</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #111827; color: #e5e7eb; }
+    
+    #background-image {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('/voynich-home-art.jpg');
+      background-size: cover;
+      background-position: center;
+      z-index: -2;
+      filter: brightness(0.75) contrast(1.05);
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.68);
+      z-index: -1;
+    }
+  </style>
+  <link rel="canonical" href="https://voynichtimes.com/catalog/series/capture-the-killer/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="444">
+<meta property="og:image:alt" content="The Voynich Times, Est. 2021">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta name="twitter:image:alt" content="The Voynich Times, Est. 2021">
+<!-- voynich-pulse -->
+<script>
+(function(){try{
+var K="vt_pulse_sid",s=sessionStorage.getItem(K);
+if(!s){s="v"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);sessionStorage.setItem(K,s);}
+var CK="vt_curator",ct=null;
+try{
+  var hm=(location.hash||"").match(/#curator-([A-Za-z0-9_-]+)/);
+  if(hm){try{localStorage.setItem(CK,hm[1]);}catch(_){}}
+  if(hm){try{history.replaceState(null,"",location.pathname+location.search);}catch(_){}}
+  ct=localStorage.getItem(CK);
+}catch(_){}
+var src="direct";
+try{
+  src=sessionStorage.getItem("vt_src")||"";
+  if(!src){
+    var rh="";try{rh=new URL(document.referrer||"").hostname.toLowerCase();}catch(_){}
+    if(!rh)src="direct";
+    else if(rh.indexOf("google.")!==-1)src="google";
+    else if(rh.indexOf("threads.")!==-1)src="threads";
+    else if(rh.indexOf("facebook.")!==-1||rh.indexOf("fb.")!==-1)src="facebook";
+    else src="other";
+    try{sessionStorage.setItem("vt_src",src);}catch(_){}
+  }
+}catch(_){}
+var ret=false;
+try{ret=!!localStorage.getItem("vt_seen");if(!ret)localStorage.setItem("vt_seen","1");}catch(_){}
+var pages=1;
+try{pages=(parseInt(sessionStorage.getItem("vt_pages")||"0",10)||0)+1;sessionStorage.setItem("vt_pages",String(pages));}catch(_){}
+var U="https://pulse.voynichtimes.com/ping";
+function ping(bye){
+  try{
+    fetch(U,{method:"POST",headers:{"Content-Type":"text/plain"},
+      body:JSON.stringify(bye?{sid:s,bye:true}:(function(){var d={sid:s,path:location.pathname,host:location.hostname,src:src,ret:ret,pages:pages};if(ct)d.curator=ct;return d;})()),
+      keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(e){}
+}
+ping(false);
+setInterval(function(){ping(false);},15000);
+window.addEventListener("pagehide",function(){ping(true);});
+document.addEventListener("click",function(e){
+  try{
+    var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;
+    if(!a)return;
+    var u;try{u=new URL(a.href);}catch(_){return;}
+    var h=u.hostname.toLowerCase(),n=null;
+    if(h.indexOf("patreon.")!==-1)n="patreon";
+    else if(h.indexOf("amazon.")!==-1||h==="amzn.to"||h==="amzn.com"||h.slice(-8)===".amzn.to")n="amazon";
+    if(!n)return;
+    if(typeof gtag==="function"){try{gtag("event","affiliate_click",{network:n,source_path:location.pathname});}catch(_){}}
+    fetch("https://pulse.voynichtimes.com/click",{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({network:n,path:location.pathname}),keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(_){}
+},true);
+}catch(e){}})();
+</script>
+<script async src="https://www.clarity.ms/tag/zh69qnkdj1"></script></head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+  <div id="background-image"></div>
+  <div class="overlay"></div>
+
+  <!-- Clean modern nav -->
+  <nav class="bg-gray-800/90 backdrop-blur-md p-4 sticky top-0 shadow z-50">
+    <div class="max-w-screen-2xl mx-auto flex justify-between items-center">
+      <a href="/" class="flex items-center gap-3 text-2xl font-bold hover:text-emerald-400 transition-colors"><picture><source srcset="/images/logo-round.webp" type="image/webp"><img src="/images/logo-round.png" alt="The Voynich Times logo" class="w-10 h-10 rounded-full shrink-0" width="40" height="40"></picture>The Voynich Times</a>
+      <div class="hidden md:flex items-center space-x-8 text-sm">
+        <a href="/" class="text-gray-300 hover:text-white transition-colors">Home</a>
+        <a href="/news.html" class="text-gray-300 hover:text-white transition-colors">News</a>
+        <a href="/features/" class="text-gray-300 hover:text-white transition-colors">Features</a>
+        <a href="/treasures/lost-and-found/" class="text-gray-300 hover:text-white transition-colors">Treasures: Lost &amp; Found</a>
+        <a href="/treasures/hidden/" class="text-gray-300 hover:text-white transition-colors">Treasures: Hidden</a>
+        <a href="/collector/" class="text-gray-300 hover:text-white transition-colors">The Collector</a>
+        <a href="/database.html" class="text-gray-300 hover:text-white transition-colors">Full Database</a>
+        <a href="/wunderkammer/" class="text-gray-300 hover:text-white transition-colors">Wunderkammer</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-screen-2xl mx-auto p-6">
+    <p class="text-sm mb-4"><a href="/catalog/series/" class="text-emerald-400 hover:text-emerald-300 underline">&larr; All series</a></p>
+    <h2 class="text-4xl font-bold mb-4">Capture the Killer</h2>
+    <p class="text-gray-300 max-w-3xl mb-8">By Capture the Killer. 6 products in The Voynich Times catalog of play-at-home mystery and puzzle games, listed in catalog order. For the full searchable table, see the <a href="/database.html" class="text-emerald-400 hover:text-emerald-300 underline">Full Product Database</a>.</p>
+    <div class="bg-gray-800 p-4 rounded-xl overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead><tr><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Product</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Date</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Category</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Prd#</th><th class="text-left text-gray-400 font-semibold py-2 px-3 border-b border-gray-600 whitespace-nowrap">Notes</th></tr></thead>
+        <tbody>
+        <tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://capturethekiller.com/" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Evidence of Malice: Box 1</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">5/15/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1088</td><td class="py-2 px-3 border-b border-gray-700 align-top">Capture the Killer&#x27;s Evidence of Malice, a six-chapter murder mystery by mail: the company &quot;sends you back in time to right the past&quot; - a murder-mystery book, but with puzzles and cyphers. Each chapter arrives as an envelope of crucial pieces and opens with a letter from Astrid, who packages the case and points the way in; playable alone or with a group. Monthly subscription, 2021; the company&#x27;s site is now gone.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://capturethekiller.com/" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Evidence of Malice: Box 2</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">6/15/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1055</td><td class="py-2 px-3 border-b border-gray-700 align-top">Chapter 2 of 6 of Capture the Killer&#x27;s Evidence of Malice, the six-chapter murder mystery by mail (a case that sends you back in time to right the past; puzzles and cyphers, each chapter opening with Astrid&#x27;s letter). Monthly subscription, 2021; the company&#x27;s site is now gone.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://capturethekiller.com/" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Evidence of Malice: Box 3</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">7/15/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">1021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Chapter 3 of 6 of Capture the Killer&#x27;s Evidence of Malice, the six-chapter murder mystery by mail (a case that sends you back in time to right the past; puzzles and cyphers, each chapter opening with Astrid&#x27;s letter). Monthly subscription, 2021; the company&#x27;s site is now gone.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://capturethekiller.com/" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Evidence of Malice: Box 4</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">8/15/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">996</td><td class="py-2 px-3 border-b border-gray-700 align-top">Chapter 4 of 6 of Capture the Killer&#x27;s Evidence of Malice, the six-chapter murder mystery by mail (a case that sends you back in time to right the past; puzzles and cyphers, each chapter opening with Astrid&#x27;s letter). Monthly subscription, 2021; the company&#x27;s site is now gone.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://capturethekiller.com/" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Evidence of Malice: Box 5</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">9/15/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">963</td><td class="py-2 px-3 border-b border-gray-700 align-top">Chapter 5 of 6 of Capture the Killer&#x27;s Evidence of Malice, the six-chapter murder mystery by mail (a case that sends you back in time to right the past; puzzles and cyphers, each chapter opening with Astrid&#x27;s letter). Monthly subscription, 2021; the company&#x27;s site is now gone.</td></tr>
+<tr><td class="py-2 px-3 border-b border-gray-700 align-top"><a href="https://capturethekiller.com/" target="_blank" rel="sponsored noopener" class="text-blue-400 hover:text-blue-300 underline hover:no-underline">Evidence of Malice: Box 6</a></td><td class="py-2 px-3 border-b border-gray-700 align-top">10/15/2021</td><td class="py-2 px-3 border-b border-gray-700 align-top">Subscription</td><td class="py-2 px-3 border-b border-gray-700 align-top">917</td><td class="py-2 px-3 border-b border-gray-700 align-top">Chapter 6 of 6 of Capture the Killer&#x27;s Evidence of Malice, the six-chapter murder mystery by mail (a case that sends you back in time to right the past; puzzles and cyphers, each chapter opening with Astrid&#x27;s letter). Monthly subscription, 2021; the company&#x27;s site is now gone.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Amazon disclaimer at bottom -->
+  <div class="max-w-screen-2xl mx-auto px-8 py-12 text-center text-gray-400 text-sm border-t border-gray-700">
+    All links lead to their original sources. Amazon links are affiliate links that help support The Voynich Times at no extra cost to you.
+  </div>
+</body>
+</html>
