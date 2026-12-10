@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Tangiblia — a catalog of collectible items and their recorded sales</title>
+<meta name="description" content="Tangible Memorabilia — Physical items people collect.">
+<link rel="icon" type="image/webp" href="https://tangiblia.com/assets/bug.webp">
+<meta property="og:title" content="Tangiblia — a catalog of collectible items and their recorded sales">
+<meta property="og:description" content="Tangible Memorabilia — Physical items people collect.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tangiblia.com/assets/flagship.webp">
+<style>
+:root{--ink:#221c14;--paper:#f6efdd;--card:#fffaf0;--amber:#b96f12;--line:#d8c9a3;--muted:#6f6152;--mint:#c9ecd4;--deepgreen:#1f7a4d;--oxblood:#7a2e2e;--cardblue:#2f5d8a;--plum:#5b4d9e;--boxgreen:#2e5d3f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,'Times New Roman',serif}
+a{color:var(--amber)}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px}
+.mast{text-align:center;padding:26px 16px 0}
+.mast img.bug{width:92px;height:92px;background:var(--mint);border:1.5px solid var(--deepgreen);border-radius:3px;padding:10px}
+.mast a.wm{display:block;text-decoration:none;color:inherit}
+.mast .word{font-size:52px;font-variant:small-caps;font-weight:700;letter-spacing:2px;line-height:1;margin:2px 0 4px}
+.mast .furn{display:flex;justify-content:space-between;max-width:920px;margin:10px auto 0;padding:6px 2px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);font:12px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.mast.compact{text-align:left;padding:8px 16px 0}
+.mast.compact .lock{display:flex;align-items:center;justify-content:center;gap:13px;max-width:920px;margin:0 auto}
+.mast.compact img.bug{width:38px;height:38px;padding:5px}
+.mast.compact .word{font-size:32px;margin:0}
+.mast .word .wspan{font-size:.52em;font-weight:400;letter-spacing:0;white-space:nowrap}
+.mast.compact .furn{margin-top:6px;padding:3px 2px}
+.beta{background:var(--paper);color:var(--ink);border-top:1px solid var(--cardblue);border-bottom:1px solid var(--cardblue);text-align:center;font:12.5px Arial,Helvetica,sans-serif;letter-spacing:2.5px;text-transform:uppercase;padding:8px 12px}
+.beta b{color:#ffd9a0}
+nav.links{text-align:center;padding:10px 8px 12px;border-bottom:3px double var(--ink);font:14px Arial,Helvetica,sans-serif}
+nav.links a{color:var(--ink);text-decoration:none;margin:0 9px;white-space:nowrap}
+nav.links a:hover{color:var(--amber)}
+nav.links a.nbtn{display:inline-block;background:#fdf8ea;border:2px solid var(--ink);border-radius:999px;padding:5px 16px 6px;margin:2px 3px;font-weight:700;font-variant:small-caps;color:var(--ink)}nav.links a.nbtn:hover{background:#fffdf6}nav.links a.nbtn.on{background:#2f5d8a;border-color:#2f5d8a;color:#fdf8ea}.tframe{border:1px solid #0d0b09;padding:10px;background:linear-gradient(150deg,#2c261d,#221c14 60%,#171310);box-shadow:0 18px 30px -12px rgba(34,28,20,.5),0 4px 9px rgba(34,28,20,.35)}
+.tfillet{border:1px solid #c9a227;padding:3px;background:#17100b}
+.tmat{background:#f8f2df;padding:22px 22px 30px;position:relative}
+.twin{border:1px solid #221c14}
+.twin img.fph{width:100%;display:block}
+.tband{padding:11px 6px 0;text-align:center}
+.tnm{font-family:'Helvetica Neue',Helvetica,'Liberation Sans',Arial,sans-serif;font-weight:800;letter-spacing:-.2px;line-height:1.12;color:#221c14}
+.tline{font:italic 13.5px Georgia,serif;color:#4a4133;margin-top:7px}
+.tline a{color:inherit}
+.tcolo{position:absolute;left:0;right:0;bottom:7px;text-align:center;font-variant:small-caps;letter-spacing:5px;font-size:10.5px;color:#6d6353}
+.hero{padding:26px 0 4px}
+.hero img{float:right;width:300px;max-width:44%;margin:4px 0 12px 20px;background:#fff;border:1px solid var(--line)}
+h1{font-size:34px;line-height:1.2;margin:0 0 12px;font-weight:700}
+.lede{font-size:18.5px}
+p{margin:0 0 12px}
+.small{font-size:15.5px;color:#4a4033}
+h2{font-size:26px;margin:38px 0 4px;padding-bottom:4px;border-bottom:3px double var(--ink)}
+h2 .no{color:var(--amber)}
+table.ledger{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:16.5px}
+table.ledger td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+table.ledger td.n{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:16px}
+.branch{padding:16px 0 6px;border-bottom:1px solid var(--line)}
+.branch h3{font-size:24px;margin:0 0 2px}
+.branch .status{font-style:italic;color:var(--amber);font-size:15.5px}
+.branch p{margin:6px 0}
+.building{background:var(--card);border:1px solid var(--ink);outline:3px double var(--line);outline-offset:-7px;padding:20px 24px;margin:30px 0 4px}
+.building h2{margin-top:0;border-bottom:none}
+.building ul{margin:6px 0 12px;padding-left:22px}
+.building li{margin:4px 0}
+.tl{margin:10px 0}
+.tl .ev{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.tl .yr{font-weight:700;color:var(--amber)}
+.tl p{margin:0}
+.post{padding:12px 0;border-bottom:1px solid var(--line)}
+.post .d{font:12px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--amber)}
+.post h3{margin:3px 0 4px;font-size:20px}
+.post p{margin:0}
+ol.standard{padding-left:22px}
+ol.standard li{margin:10px 0}
+footer{margin-top:44px;border-top:3px double var(--ink);padding:20px 0 30px;font-size:15px}
+footer .fl{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0}
+footer a{font:13px Arial,Helvetica,sans-serif;font-weight:700;text-decoration:none;letter-spacing:1px;text-transform:uppercase}
+.credit{color:var(--muted);font-size:14px;font-style:italic}
+nav.links a[href="https://tangiblia.com/tabletop/"]{color:var(--oxblood)}
+nav.links a[href="https://tangiblia.com/action-figures/"]{color:var(--cardblue)}
+nav.links a[href="https://tangiblia.com/video-games/"]{color:var(--plum)}
+nav.links a[href="https://tangiblia.com/board-games/"]{color:var(--boxgreen)}
+.dateline{text-align:center;font:12.5px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted);padding:12px 8px 0}
+.dateline b{color:var(--ink)}
+.searchbox{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.searchbox input[type=search]{flex:1;min-width:220px;font:17px Georgia,'Times New Roman',serif;padding:9px 12px;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+.searchbox select{font:14px Arial,Helvetica,sans-serif;padding:9px;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+.btn{font:13px Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:1px;text-transform:uppercase;border:1px solid var(--ink);background:var(--card);color:var(--ink);padding:9px 14px;cursor:pointer}
+.btn:hover{background:var(--paper)}
+ul.sres{list-style:none;margin:8px 0 0;padding:0}
+ul.sres li{border-bottom:1px solid var(--line);padding:6px 2px}
+ul.sres .sid{color:var(--muted);font-size:14.5px}
+
+.facets{margin:14px 0 2px}
+.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.frow input[type=search]{flex:1;min-width:200px;font:16px Georgia,'Times New Roman',serif;padding:8px 11px;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+.frow select{font:13.5px Arial,Helvetica,sans-serif;padding:8px;border:1px solid var(--ink);background:#fff;color:var(--ink);max-width:250px}
+.fchip{font:12px Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--ink);background:var(--card);color:var(--ink);padding:6px 11px;cursor:pointer}
+.fchip:hover{background:var(--paper)}
+.fchip.on{background:var(--ink);color:var(--paper)}
+.fchip .cn{font-weight:400;opacity:.75}
+.tgl{font:12.5px Arial,Helvetica,sans-serif;letter-spacing:1px;text-transform:uppercase;display:inline-flex;gap:7px;align-items:center;cursor:pointer}
+.fcount{font-size:15px;color:var(--muted);font-style:italic;margin:4px 0 0}
+.sstrip{border:1px solid var(--ink);background:var(--card);padding:10px 16px;margin:16px 0 2px;font-size:16px}
+.sstrip .k{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--amber);margin-right:10px}
+.toprec{border:1px solid var(--ink);background:var(--card);padding:10px 16px;margin:16px 0 2px;font-size:16px}
+.railwrap{display:flex;gap:26px;align-items:flex-start;margin-top:4px}
+.railmain{flex:1 1 auto;min-width:0}
+.railside{flex:0 0 338px;width:338px}
+.statement{font-size:19px;line-height:1.5;margin:2px 0 6px}
+.counts{font:13px Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.headrow{display:flex;gap:18px;align-items:flex-start;margin:14px 0 6px}
+.spotbox{flex:0 0 300px}.spotframe{display:block;text-decoration:none;color:inherit}
+.spotcap{text-align:center;font:italic 13px Georgia,serif;color:#4a4133;margin:8px 0 0}
+.platebox{flex:1 1 auto;background:var(--card);border:1px solid var(--ink);outline:3px double var(--line);outline-offset:-7px;padding:18px 20px}
+.adbox .adlabel{display:none}
+.adbox:has(ins[data-ad-status="filled"]) .adlabel{display:block}
+.platebox .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;width:100%}
+.fact .fv{display:block;font-size:24px;font-weight:700;line-height:1.1}
+.fact .fk{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.adbox{flex:0 0 300px}
+@media(max-width:860px){.headrow{flex-direction:column}.spotbox,.adbox{flex:1 1 auto}}
+.railside .toprec{margin-top:0}
+.railside .aucslot{margin:14px 0 4px}
+.railphotos{margin:16px 0 4px}
+.railk{font:12px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.railframe{display:block;margin:0 0 14px;text-decoration:none;color:inherit}
+.railgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px}
+.railpool{display:none}
+.railthumb{display:block;border:1px solid #c9bfa8;background:#fbf7ec;padding:5px}
+.railthumb .raillink{display:block;text-decoration:none;color:inherit}
+.railthumb img{display:block;width:100%;height:104px;object-fit:cover;background:#e9e2cf}
+.railthumb .tnm{display:block;font-size:12.5px;font-weight:700;line-height:1.25;margin:5px 1px 2px}
+.railthumb .tline{display:block;font-size:11px;color:var(--muted);line-height:1.3;margin:0 1px 2px}
+.railmore{font-size:13px;color:var(--muted);margin:10px 0 0;line-height:1.45}
+.railside .feat{display:block;margin:0 0 12px}
+.railside .xdoors{display:block}
+.railside .xdoor{display:block;margin:0 0 12px}
+@media(max-width:920px){.railwrap{flex-direction:column}.railside{width:auto;flex:1 1 auto}}
+.toprec .k{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:6px}
+.toprec .tr-row{padding:2px 0}
+.toprec .tp{font-weight:700;font-variant-numeric:tabular-nums}
+.toprec .ts{color:var(--muted);font-size:13.5px;margin-left:8px}
+.toprec a{color:var(--ink);text-decoration:none;font-weight:600}
+.toprec a:hover{text-decoration:underline}
+table.vtab tbody tr[data-href]{cursor:pointer}
+.tscroll{overflow-x:auto;margin:10px 0 4px}
+table.vtab{width:100%;border-collapse:collapse;font-size:14.5px;min-width:980px}
+table.vtab th{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;text-align:left;padding:8px 6px;border-bottom:2px solid var(--ink);cursor:pointer;white-space:nowrap;user-select:none}
+table.vtab th:hover{color:var(--amber)}
+table.vtab th .dir{color:var(--amber)}
+table.vtab th.n{text-align:right}
+table.vtab td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
+table.vtab td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.vtab td .sub{display:block;font-size:12.5px;color:var(--muted);white-space:nowrap}
+table.vtab td .pr{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.vempty td{font-style:italic;color:var(--muted);padding:14px 6px}
+.label{background:var(--card);border:1px solid var(--ink);outline:3px double var(--line);outline-offset:-7px;padding:20px 24px;margin:18px 0 6px}
+.label .addr{font:13px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.label h3{margin:4px 0 6px;font-size:30px;line-height:1.15}
+.label .medium{font-style:italic;color:#4a4033}
+.stamp{display:inline-block;border:1.5px solid var(--amber);color:var(--ink);font:11.5px Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:2px 8px;background:#fff;margin:2px 0 8px}
+.hero2{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start;margin-top:14px}
+.hero2 figure{margin:0}
+.hero2 figure img{width:100%;display:block;border:1px solid var(--ink);background:#fff}
+.hero2 figcaption{font-size:13.5px;color:var(--muted);font-style:italic;padding-top:6px;line-height:1.45}
+.owed{border:1.5px dashed var(--muted);min-height:250px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font:13px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;padding:24px;line-height:1.9}
+.sale{font-size:16.5px;margin:8px 0}
+.sale b{font-variant-numeric:tabular-nums}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 4px}
+.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:14px 0 4px}
+.card{background:var(--card);border:1px solid var(--line);padding:13px 15px}
+.card .k{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--amber)}
+.card h3{margin:3px 0 4px;font-size:19.5px;line-height:1.25}
+.card p{margin:0 0 6px;font-size:15.5px}
+.card .pr{font-weight:700;font-variant-numeric:tabular-nums}
+.card .who{font-size:13.5px;color:var(--muted);font-style:italic}
+.up{color:var(--deepgreen);font-weight:700}
+.down{color:#9c2b2b;font-weight:700}
+.search{margin:14px 0 6px}
+.search input{width:100%;font:inherit;font-size:17px;padding:10px 12px;border:1px solid var(--ink);background:var(--card);color:var(--ink)}
+.sres{margin:5px 0}
+.ssort{margin:0 0 4px}
+.lrow{margin:0;padding:7px 2px;border-bottom:1px solid var(--line);font-size:16px}
+.ts-kick{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted)}
+.ts-name{font-size:25px;font-weight:700;line-height:1.2;margin:3px 0 2px}
+.ts-name a{color:var(--ink);text-decoration:none}
+.ts-name a:hover{text-decoration:underline}
+.ts-info{font-style:italic;font-size:15px;color:var(--muted)}
+.ts-sale{font-size:18px;font-weight:700;color:var(--amber);margin-top:5px;white-space:nowrap}
+.ts-sale span{font-size:13px;font-weight:400;color:var(--muted)}
+.bcard{--trim:var(--amber);border:2px solid var(--ink);outline:6px solid var(--trim);outline-offset:-8px;background:var(--card);margin:0;display:flex;flex-direction:column}
+.bcard .topbtn{display:block;background:var(--trim);color:#fdf8ea;text-decoration:none;text-align:center;font-size:25px;font-weight:700;font-variant:small-caps;letter-spacing:1.5px;line-height:64px;height:64px;border-bottom:3px solid var(--ink);box-shadow:0 3px 0 var(--line)}
+.bcard .topbtn:hover{background:var(--ink)}
+.bcard .z-desc{height:118px;padding:16px 19px 0;overflow:hidden}
+.bcard .z-desc p{margin:0}
+.bcard .z-shelf{padding:6px 17px 0;min-height:200px;display:flex;flex-direction:column;justify-content:flex-end}
+.bcard .shelfspace{height:166px}
+.bcard .pop,.xcase .pop{width:94%;margin:0 auto;background:#fffdf6;border:1px solid var(--ink);box-shadow:7px 7px 0 #00000026;position:relative;z-index:1}
+.bcard .pop-in,.xcase .pop-in{border:1px solid var(--gilt);margin:5px;padding:9px 10px;text-align:center}
+.bcard .pop-label,.xcase .pop-label{font:700 11px Arial,Helvetica,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--amber);border-bottom:1px solid var(--line);padding-bottom:5px;margin-bottom:7px}
+.bcard .pop .tframe,.xcase .pop .tframe{max-width:225px;margin:2px auto 4px}
+.bcard .board{height:10px;margin:10px -17px 0;background:#8a6d3b;border-top:2px solid var(--ink);box-shadow:0 5px 4px -2px #00000055}
+.bcard .baseband{background:#efe3c2;border-top:3px solid var(--trim);margin-top:auto;padding:9px 17px 11px;text-align:center}
+.bcard .cnt{font-style:italic;color:var(--amber);font-size:16px;margin:0;white-space:nowrap}
+.ov-band{display:grid;grid-template-columns:repeat(5,1fr);border:2px solid var(--ink);background:var(--card);margin:22px 0 6px}
+.ov-band .cell{padding:12px 8px 10px;text-align:center;border-right:1px solid var(--line)}
+.ov-band .cell:last-child{border-right:0}
+.ov-band .n{font-size:25px;font-weight:700;line-height:1.1}
+.ov-band .k{font:11px Arial,Helvetica,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);margin-top:3px}
+@media(max-width:760px){.ov-band{grid-template-columns:repeat(2,1fr)}.ov-band .cell{border-bottom:1px solid var(--line)}}
+.spans{border:1px solid var(--line);background:#fffdf6;padding:14px 18px 10px;margin:14px 0 4px}
+.spans .cap{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.srow{display:flex;align-items:center;gap:10px;margin:5px 0;font-size:14.5px}
+.srow .nm{width:118px;text-align:right;font-variant:small-caps;font-weight:700}
+.srow .track{flex:1;position:relative;height:15px;background:#efe8d2;border:1px solid var(--line)}
+.srow .bar{position:absolute;top:0;bottom:0}
+.srow .yrs{width:96px;color:var(--muted);font-style:italic;font-size:13.5px}
+.wire{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:#fffdf6;padding:4px 16px 8px;margin:26px 0 4px}
+.wire h2{margin-top:10px}
+.exrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 4px}
+@media(max-width:760px){.exrow{grid-template-columns:1fr}}
+.exdoor{border:1px solid var(--ink);background:var(--card);padding:13px 15px;text-decoration:none;color:var(--ink);display:block}
+.exdoor:hover{background:#fffdf6}
+.exdoor .t{font-size:19px;font-weight:700;font-variant:small-caps}
+.exdoor .d{font-size:14px;color:var(--muted);margin-top:2px}
+.tldoors{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 4px}
+@media(max-width:760px){.tldoors{grid-template-columns:1fr}}
+.tldoor{display:block;text-decoration:none;color:#fdf8ea;padding:16px;text-align:center}
+.tldoor .t{font-size:20px;font-weight:700;font-variant:small-caps;letter-spacing:1px}
+.tldoor .d{font-size:13.5px;opacity:.85;font-style:italic}
+h2.sect{font-size:17px;text-transform:uppercase;letter-spacing:2px;border-bottom:2px solid var(--ink);padding-bottom:4px;margin:34px 0 12px}
+.opening{display:grid;grid-template-columns:1fr 200px;gap:34px;margin:26px 0 0}
+.opening h1{font-size:33px;line-height:1.12;margin:0 0 10px;letter-spacing:-.01em;white-space:nowrap}
+.standfirst p.lede{font-size:19px}
+.searchrow input{width:100%}
+.aucslot{border:2px solid var(--ink);background:var(--card);padding:12px 16px 13px;margin:16px 0 4px}
+.auclab{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 3px}
+.aucmain{font-size:19px;font-weight:bold;margin:0 0 3px}
+.aucmain a{color:var(--ink)}
+.aucfacts{font-size:14.5px;color:#4a4033;margin:0}
+.rail{border-left:2px solid var(--ink);padding-left:18px;display:flex;flex-direction:column;gap:16px}
+.rail .n{font-size:27px;font-weight:700;line-height:1.05}
+.rail .l{font:11px Arial,Helvetica,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.rail .rname{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.rail a.nlink{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.methodline{font-size:13.5px;color:var(--muted);margin:8px 0 0;line-height:1.45}
+.photoline.compact{display:block;border:none;outline:none;background:none;padding:0;margin:14px 0 2px;max-width:none;text-align:left}
+.photoline.compact .pl-line{font-size:13.5px}
+.rulerwrap{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+.curve{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+.curve .cap{font:11.5px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.curve .legend{display:flex;gap:18px;font-size:13px;color:var(--muted);margin-top:6px}
+.curve .dot,.crow .dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+table.xledger{width:100%;border-collapse:collapse;font-size:16px;background:none}
+table.xledger td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+table.xledger td.when{font-weight:700;white-space:nowrap;width:126px}
+table.xledger td.branch{white-space:nowrap;width:158px}
+table.xledger td.price{text-align:right;font-weight:700;white-space:nowrap}
+.bdot{display:inline-block;width:.6em;height:.6em;border-radius:50%;margin-right:.45em}
+.xdoors{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 4px}
+@media(max-width:760px){.xdoors{grid-template-columns:1fr}.opening{grid-template-columns:1fr}.opening h1{white-space:normal;font-size:27px}}
+.xdoor{background:linear-gradient(180deg,#8a6b4a,#77572f);border:3px solid #4a3418;border-radius:6px 6px 0 0;padding:16px 15px 14px;color:#fdf3da;min-height:180px;display:flex;flex-direction:column;text-decoration:none;box-shadow:inset 0 0 0 3px #a4835c}
+.xdoor .num{font:700 11px Arial,Helvetica,sans-serif;letter-spacing:2.5px;opacity:.85}
+.xdoor h3{margin:7px 0 5px;font-size:21px;color:#fdf3da}
+.xdoor p{margin:0;font-size:15px;flex:1}
+.xdoor .go{font:700 13px Arial,Helvetica,sans-serif;margin-top:12px}
+.xcases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:6px 0 4px}
+@media(max-width:760px){.xcases{grid-template-columns:1fr}}
+.xcase{border:4px solid #4a3418;background:#6d4e2c;border-radius:4px;display:flex;flex-direction:column;box-shadow:0 10px 22px rgba(42,33,24,.28)}
+.xcase .cornice{background:#4a3418;color:#f3e3b8;text-align:center;font-variant:small-caps;font-weight:700;letter-spacing:1.5px;font-size:21px;padding:9px 6px;text-decoration:none;display:block}
+.xcase .glass{margin:10px;background:#efe6cd;border:2px solid #2c1e0e;box-shadow:inset 0 0 34px rgba(120,90,40,.35);padding:14px 13px;flex:1;display:flex;flex-direction:column}
+.xcase .glass p.desc{margin:0 0 12px;font-size:15.5px}
+.xcase .shelfboard{height:10px;background:#8a6136;border-top:2px solid #5d3f1e;margin:auto -13px 0}
+.xcase .plate{background:linear-gradient(180deg,#d9b84e,#b8912f);color:#33270e;font-weight:700;font-style:italic;text-align:center;padding:7px 5px;margin:0 10px 10px;border:1px solid #7a5f16;font-size:15px}
+.xdark{background:#221c14;color:#f3ecd9;margin:38px -22px 0;padding:30px 22px}
+.xdark .inner{max-width:1016px;margin:0 auto;display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:center}
+@media(max-width:760px){.xdark .inner{grid-template-columns:1fr}}
+.xdark .kick{font:700 11.5px Arial,Helvetica,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#c9a227}
+.xdark h2{font-size:29px;margin:4px 0 8px;color:#f3ecd9;border:0}
+.xdark p{font-size:16.5px;max-width:34em}
+.xdark .sale{color:#e8ddba}
+.xdark a{color:#e8cf7a}
+.xtl{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.xtlrow{display:grid;grid-template-columns:160px 1fr;gap:12px;align-items:center;text-decoration:none;color:var(--ink)}
+.xtlrow .tname{font-weight:700;font-variant:small-caps;font-size:18px;text-align:right}
+.xtlrow .track{position:relative;height:30px;background:#e9dcbb;border:1px solid var(--line)}
+.xtlrow .fill{position:absolute;top:4px;bottom:4px;border-radius:2px}
+.xtlrow .spanlbl{position:absolute;top:5px;font-size:13.5px;color:#fdf8ea;font-weight:700;padding-left:7px}
+.door .facts{font-style:italic;color:var(--acc);margin:8px 0}
+.door .enter,.bcard .enter{display:inline-block;font:13px Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;border:1.5px solid var(--acc);color:var(--acc);padding:8px 14px;text-decoration:none;background:var(--paper)}
+.door .enter:hover{background:var(--acc);color:var(--paper)}
+.door .who{font-size:13.5px;color:var(--muted);font-style:italic;margin:6px 0 0}
+.label h3{font-size:30px}
+@media(max-width:760px){.door{grid-template-columns:1fr}.door .dvis{min-height:140px;border-right:none;border-bottom:1px solid var(--line)}}
+@media(max-width:760px){
+  .cards3,.cards2,.hero2{grid-template-columns:1fr}
+  .owed{min-height:160px}
+}
+@media(max-width:640px){
+  .mast{padding-top:14px}
+  .mast .word{font-size:34px}
+  .mast img.bug{width:52px;height:52px;padding:7px}
+  .mast .furn{font-size:10px;letter-spacing:1px;margin-top:6px;padding:4px 2px}
+  nav.links{font-size:13px;padding:7px 6px 9px}
+  nav.links a{margin:0 6px}
+  nav.links a.nbtn{padding:4px 11px 5px;margin:2px 2px}
+  .opening{margin-top:16px}
+  .standfirst p{margin:6px 0}
+  .standfirst p.lede{font-size:17px}
+  .search{margin-top:10px}
+  .hero img{float:none;display:block;margin:0 auto 14px;max-width:230px;width:230px}
+  h1{font-size:27px}
+  body{font-size:16px}
+}
+.fbar{display:flex;align-items:center;flex-wrap:wrap;margin:22px 0 2px;padding:9px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.fbar .flab{font:700 11px Arial,Helvetica,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-right:10px}
+.fpill{font:700 13.5px Arial,Helvetica,sans-serif;padding:7px 14px;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);cursor:pointer;margin-right:-1px}
+.fpill .sw{display:inline-block;width:10px;height:10px;margin-right:7px;vertical-align:-1px}
+.fpill.on{background:var(--ink);color:#fdf8ea}
+.hiddenf{display:none !important}
+.xcase{transition:opacity .25s ease,filter .25s ease}
+.xcase.dimf{opacity:.32;filter:grayscale(.45)}
+.rb-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+@media(max-width:1000px){.rb-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.rb-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.rb-grid{grid-template-columns:1fr}}
+.rb-box{background:#fdf8ea;border:4px solid #201c17;border-radius:3px;padding:12px 14px 14px;position:relative;overflow:hidden}
+.rb-box.var{border:1px solid var(--line);border-radius:16px}
+.rb-box .rb-code{font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:bold}
+.rb-box .rb-ttl{font-size:18px;font-weight:bold;margin:5px 0 2px;line-height:1.2}
+.rb-box .rb-ttl a{color:var(--ink);text-decoration:none}
+.rb-box .rb-ttl a:hover{text-decoration:underline}
+.rb-box .rb-mk{font-size:13px;color:var(--muted)}
+.rb-box .rb-sales{font-size:12.5px;color:var(--muted);margin-top:7px}
+.rb-band{background:var(--blue);color:#f6efdd;margin:-12px -14px 9px;padding:7px 14px 6px;font-size:11.5px;font-weight:bold;letter-spacing:.09em;text-transform:uppercase}
+.rb-band small{display:block;font-weight:normal;letter-spacing:.02em;text-transform:none;font-size:11.5px;opacity:.85;margin-top:1px}
+.rb-box.banded{border-color:#201c17}
+.rb-box.banded.var{border-color:#7d8aa0}
+.rb-box.gold{background:linear-gradient(120deg,#f6d976,#e3b93c 40%,#f9e588 55%,#d9a92e);border-color:#201c17;color:#3a2c05}
+.rb-box.gold.var{border-color:#a37f14}
+.rb-box.gold .rb-code{color:#6d5510}
+.rb-box.gold .rb-mk,.rb-box.gold .rb-sales{color:#5c470c}
+.photoline{border:2px solid var(--ink);outline:1px solid #c9a227;outline-offset:-6px;background:var(--card,#fffaf0);text-align:center;padding:20px 22px 16px;margin:22px auto 4px;max-width:640px}.photoline .pl-line{font-size:21px;font-weight:700;letter-spacing:.02em;margin:0}.photoline .pl-rule{width:54px;border-top:2px solid #c9a227;margin:10px auto 8px}.photoline .pl-sub{font:11px Arial,Helvetica,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin:0}.photoline.beside{margin:18px 0 6px}.guide-strip{background:#f0e3bd;border:1.5px solid #a98f3f;padding:9px 14px;margin:14px 0;font-size:14.5px;line-height:1.45}.guide-chip{display:inline-block;background:#a98f3f;color:#fff;font:700 11px Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:2px 8px;border-radius:3px;margin-right:8px;vertical-align:1px}.folded-sec{border-top:2px solid var(--line,#b7a87f);margin:26px 0 0;padding:14px 0 2px}.folded-sec h3{margin:0 0 4px;font-size:21px}.folded-sec .fmeta{color:#6d5f45;font-size:13.5px;margin:0 0 6px}.folded-sec p{margin:0 0 8px;line-height:1.5}
+.lib-shelf{margin:34px 0 6px;border-top:2px solid var(--ink,#1e2b22);padding-top:14px}
+.lib-intro{font-size:15.5px;line-height:1.55;margin:6px 0 12px}
+.lib-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:10px 0}
+.lib-card{display:flex;gap:12px;background:var(--card,#fbfff8);border:1px solid var(--line,#c8dcc9);padding:10px}
+.lib-cover{flex:0 0 74px}
+.lib-cover img{width:74px;height:104px;object-fit:cover;display:block;border:1px solid var(--line,#c8dcc9);background:#fff}
+.lib-typo{width:74px;height:104px;border:1px solid var(--line,#c8dcc9);background:#24402e;color:#e8f2e6;padding:7px 6px;display:flex;flex-direction:column;gap:5px}
+.lib-typo span{font-size:10.5px;line-height:1.3;font-weight:700}
+.lib-typo small{font-size:9px;line-height:1.25;color:#b9d2ba}
+.lib-meta{min-width:0}
+.lib-title{font-weight:700;font-size:15.5px;line-height:1.35;margin:0 0 3px}
+.lib-by{font-size:13.5px;color:var(--muted,#5c6b5e);margin:0 0 6px;line-height:1.4}
+.lib-stand{font:12px Arial,Helvetica,sans-serif;letter-spacing:.4px;margin:0 0 7px}
+.lib-held{color:#1f7a4d}.lib-read{color:#7a5b12}.lib-atia{color:#5c6b5e}
+.lib-read-btn{font:13px Arial,Helvetica,sans-serif;border:1px solid #1f7a4d;background:#1f7a4d;color:#fff;padding:5px 14px;border-radius:3px;cursor:pointer}
+.lib-reader{margin-top:9px}
+.lib-reader iframe{width:100%;height:430px;border:1px solid var(--line,#c8dcc9);background:#fff}
+.lib-out{font-size:13.5px;margin:0}
+.lib-more{font-size:14.5px;margin:8px 0 0}
+@media(max-width:560px){.lib-reader iframe{height:340px}}
+.sentence{font-size:20px;margin:0 0 4px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 6px}
+.feat{display:block;background:#fdf8ea;border:1.5px solid var(--ink);padding:0 0 12px;text-decoration:none;color:var(--ink)}
+.feat .band{display:block;background:var(--cardblue);height:9px}
+.feat h3{margin:12px 14px 6px;font-size:19px;line-height:1.25}
+.feat p{margin:0 14px;font-size:15px;color:var(--muted);line-height:1.45}
+.lindex h2{font-size:30px;margin:0 0 4px}
+.headrule{border-top:3px double var(--ink);margin-bottom:6px}
+.irow{display:flex;align-items:baseline;gap:10px;padding:9px 2px;border-bottom:1px solid #c9bfa5}
+.irow a{font-size:19px}
+.ispan{font-style:italic;color:var(--muted);font-size:16px}
+.icount{margin-left:auto;font-weight:bold;font-size:18px;white-space:nowrap}
+.furn2 h2{font-size:24px;margin:0 0 8px}
+.spine{border-top:1px solid #c9bfa5}
+.spine div{padding:7px 2px;border-bottom:1px solid #c9bfa5;font-size:16px}
+.spine b{display:inline-block;min-width:52px}
+@media (max-width:820px){.feats{grid-template-columns:repeat(2,1fr)}}body.tmpl{background:#e9e2cd}
+.sheet{max-width:1180px;margin:26px auto 60px;background:var(--paper);box-shadow:0 2px 18px rgba(32,28,23,.25);padding-bottom:34px}
+.sheet .beta{background:var(--paper);color:var(--ink);border-top:1px solid var(--cardblue);border-bottom:1px solid var(--cardblue);font-family:Georgia,'Times New Roman',serif;font-size:13px;letter-spacing:.22em;padding:9px 12px}
+.sheet .mast .furn{max-width:1020px}
+.sheet .wrap{max-width:1060px;padding:0 20px}
+.tfoot{margin:40px auto 0;padding:14px 2px 0;border-top:1px solid #c9bfa5;display:flex;justify-content:space-between;font-size:14px;color:var(--muted);flex-wrap:wrap;gap:8px}.ltwrap{overflow-x:auto;margin-top:6px}
+.ltable{width:100%;border-collapse:collapse;font-size:15px;min-width:760px}
+.ltable th{font:11px Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px;cursor:pointer;white-space:nowrap;user-select:none}
+.ltable th.num{text-align:right}
+.ltable th.sasc::after{content:" \2191"}
+.ltable th.sdesc::after{content:" \2193"}
+.ltable td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.ltable td.num{text-align:right;font-variant-numeric:tabular-nums}
+.ltable td.c-sale{white-space:nowrap}
+.ltable td.c-title a{color:var(--ink);text-decoration:none;font-weight:600}
+.ltable td.c-title a:hover{text-decoration:underline}
+.ltable tr.var td{background:#fffdf6}
+.ltable tr.var td.c-title a{font-weight:400}
+/* gold = the rarity mark: the standing form, rendered from rarity assignments (AF holds none today, so no row paints) */
+.ltable tr.gold td{background:#f6e7bd;box-shadow:inset 0 0 0 999px transparent}
+.ltable tr.gold td:first-child{box-shadow:inset 4px 0 0 #c9a227}
+.ltable .pr{font-weight:700}
+.ltable .sub{color:var(--muted);font-size:12.5px;margin-left:5px}
+.tb-band{display:inline-block;font:10.5px Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fdf8ea;padding:1px 6px;margin-left:8px;border-radius:2px;vertical-align:2px}
+.tb-lab{display:inline-block;font:10.5px Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:0 5px;margin-left:8px;border-radius:2px;vertical-align:2px}
+.tb-photos{display:inline-block;font:10.5px Arial,Helvetica,sans-serif;letter-spacing:.06em;background:#efe6cd;color:var(--muted);padding:1px 6px;margin-left:8px;border-radius:2px;vertical-align:2px}
+.tb-new{display:inline-block;font:10.5px Arial,Helvetica,sans-serif;letter-spacing:.06em;background:#2f5d8a;color:#fdf8ea;padding:1px 6px;margin-left:8px;border-radius:2px;vertical-align:2px}
+.tb-vars{display:inline-block;font:10.5px Arial,Helvetica,sans-serif;letter-spacing:.06em;background:#efe6cd;color:var(--muted);padding:1px 6px;margin-left:8px;border-radius:2px;vertical-align:2px}
+#treset{font:13px Arial,Helvetica,sans-serif;padding:5px 12px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}.growth{font-size:17px;margin:8px 0 0}.gasof{font-size:12.5px;color:var(--muted)}
+.ltable.ml-lines{table-layout:fixed;min-width:0}
+.ltable.ml-lines th{white-space:normal}
+.ltable.ml-lines th:first-child{width:36%}
+.ltable.ml-lines th:nth-child(2){width:18%}
+.ltable.ml-lines th:nth-child(3){width:14%}
+.ml-lines .ml-namecell{white-space:normal}
+.ml-lines .ml-exp{margin-right:9px;vertical-align:middle}
+.ml-lines tr.ml-line td{vertical-align:middle}
+.ml-lines tr.ml-bodyrow>td{padding:0 8px}
+.ml-lines td.icount{font-weight:700}
+.ml-head{display:flex;align-items:baseline;gap:10px;padding:9px 2px;border-bottom:1px solid var(--line)}
+.ml-exp{background:#fff;border:1px solid var(--line);width:24px;height:24px;line-height:1;cursor:pointer;color:var(--ink);flex:0 0 auto;align-self:center;padding:0}
+.ml-name{font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.ml-name:hover{text-decoration:underline}
+.ml-head .icount{margin-left:auto;font-weight:700;white-space:nowrap}
+.ml-body{padding:4px 0 14px}
+.ml-body .ltable{table-layout:fixed}
+.ml-body .ltable th{white-space:normal}
+.ml-body .ltable th:first-child{width:36%}
+.ml-body .ltable tr.trow{display:table-row}
+.ml-body .ltable td.c-sale{white-space:normal}
+.ml-body .ltable td .sub{display:block}
+.ml-tools{margin:4px 0 2px}
+.ml-bar{margin:10px 0 4px}
+#mlq{flex:1;min-width:240px;font:16px Georgia,'Times New Roman',serif;padding:8px 11px;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+#mlcount{font-size:14px;color:var(--muted)}
+</style><style>.door-spot{font-size:16.5px;margin:2px 0 4px}.newhouse p{margin:6px 0;font-size:16.5px}.nh-when{font-weight:700;color:#6d5f45;margin-right:8px}.spotrot{background:#efe6cd;border:2px solid #2c1e0e;box-shadow:inset 0 0 34px rgba(120,90,40,.35);padding:11px 12px;margin:14px 0 4px;transition:opacity .22s}.spotrot.fade{opacity:.25}.spot-kick{font-variant:small-caps;font-weight:700;letter-spacing:1px;font-size:12.5px;color:#6d5f45}.spot-body{font-size:16.5px;margin:3px 0 2px}.spot-body a{font-weight:700}.spot-pos{font-size:12px;color:#6d5f45}.spot-img{display:block;width:100%;height:340px;object-fit:contain;background:#f8f2df;border:1px solid #b7a87f;margin:7px 0 4px}.spot-credit{font-size:11.5px;line-height:1.35;color:#6d5f45}.atlas{margin:8px 0 4px}.band{display:flex;align-items:flex-start;gap:12px;padding:7px 6px;cursor:pointer;border-radius:4px}.band:hover{background:rgba(120,90,40,.08)}.band.on{background:rgba(120,90,40,.13)}.band-lab{flex:0 0 128px;font-weight:700;font-variant:small-caps;letter-spacing:.5px;font-size:16px;padding-top:1px}.band-track{position:relative;flex:1;height:34px;border-bottom:1px solid #b7a87f}.band-bar{position:absolute;top:2px;height:13px;border-radius:2px;opacity:.88}.band-meta{position:absolute;top:18px;font-size:12.5px;color:#6d5f45;white-space:nowrap}.axrow{cursor:default}.axrow:hover{background:none}.axrow .band-track{height:18px}a.band{text-decoration:none;color:inherit;cursor:pointer}.band-sub{margin:0 0 2px}.lband{text-decoration:none;color:inherit;padding:3px 6px}.lband .band-lab{font-weight:400;font-variant:normal;letter-spacing:0;font-size:14.5px}.lband .band-track{height:29px}.lband .band-bar{opacity:.5;height:10px}.lband .band-meta{top:14px}.tick{position:absolute;top:0;font-size:11px;color:#6d5f45;transform:translateX(-50%)}.tree-panel{margin:10px 0 6px}.tree-h{font-variant:small-caps;letter-spacing:.5px;font-size:19px;margin:12px 0 4px}.tree{list-style:none;margin:0;padding-left:6px}.tree .tkids{list-style:none;margin:2px 0 2px 22px;padding-left:12px;border-left:2px solid #d8cba6}.tnode{margin:3px 0}.trow{display:flex;align-items:baseline;gap:7px}.tog{border:1px solid #b7a87f;background:#efe6cd;border-radius:3px;width:19px;height:19px;line-height:1;cursor:pointer;font-size:11px;color:#4a3418}.togx{display:inline-block;width:19px}.tname{font-weight:700;white-space:nowrap}.trow{flex-wrap:nowrap}.tmeta{white-space:nowrap}.tmeta{font-size:13.5px;color:#6d5f45}.tbasis{font-size:13.5px;color:#6d5f45;margin:1px 0 2px 26px;font-style:italic}@media(max-width:760px){.band-lab{flex-basis:92px;font-size:14px}}@media(min-width:761px){section.opening{grid-template-columns:minmax(0,1fr) 280px}}section.opening h1{white-space:normal}.opening>*{min-width:0}.band-meta{white-space:normal;max-width:34vw}@media(min-width:1100px){section.opening{grid-template-columns:minmax(0,1fr) 360px}}.opening .consent{font-size:0.72em}.opening .notstore{font-size:0.9em;font-style:italic}.opening .comingsoon{font-size:0.85em;color:var(--muted);letter-spacing:0.04em}.growth{font-size:18.5px;margin:6px 0 0}.gasof{font-size:12.5px;color:var(--muted)}.housechart{margin:20px 0 4px;border-top:1px solid var(--line);padding-top:14px;display:flex;flex-wrap:wrap;gap:12px 34px;align-items:flex-end}.hc-day,.hc-week{display:flex;flex-direction:column;gap:2px}.sales-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.sale-row{display:flex;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);min-width:0}.sale-img{width:72px;height:72px;object-fit:contain;background:#f8f2df;border:1px solid #b7a87f;display:block}.sale-meta{display:block;font-size:13.5px;color:#6d5f45}.sale-credit{display:block;font-size:11px;color:#6d5f45}@media(max-width:760px){.sales-grid{grid-template-columns:1fr}}.hc-top{font-size:25px;font-weight:700;line-height:1.3;margin:0}.hc-move{font-size:17px;margin:7px 0 0}.hc-bars{margin:14px 0 0}.hc-bar{margin:0 0 10px}.hc-bar-lab{font-variant:small-caps;letter-spacing:.5px;font-size:14px;color:#6d5f45}.bricks{display:flex;flex-wrap:wrap;gap:3px;margin:3px 0 4px}.brick{width:26px;height:16px;background:#2f5d8a}.brick.hatch{background:repeating-linear-gradient(45deg,#2f5d8a 0 6px,#8fb0d1 6px 12px)}.bricks.yday .brick{width:20px;height:12px;background:#b3a284}.hc-count{font-size:13.5px;color:#6d5f45}.hc-chips{margin:12px 0 0}.hc-chip{display:flex;align-items:baseline;margin:0 0 6px}.hc-bubble{background:#efe6cd;border:1px solid #b7a87f;border-radius:10px;padding:3px 10px;font-size:15px}.hero p{font-size:19px;line-height:1.5;color:var(--ink);margin:0 0 10px}.hero p:last-child{margin-bottom:2px}.doorsband{margin:16px 0 0}.doorslead{font-size:19px;font-weight:700;margin:0 0 10px}.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media(max-width:640px){.doors{grid-template-columns:1fr}}.door{display:block;border:2px solid var(--ink);background:var(--card);padding:13px 14px 11px;color:var(--ink);text-decoration:none}a.door:hover .dname{text-decoration:underline}.dname{display:block;font-size:19px;font-weight:700;line-height:1.25}.dline{display:block;font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:5px}.door .comingsoon{font-size:.72em;font-weight:400;white-space:nowrap}.band{border-top:2px solid var(--ink);margin:18px 0 0;padding:12px 0 0}.growthband .growth{margin:0}.searchband{padding-bottom:2px}@media(max-width:820px){.trow{flex-wrap:wrap}.tname{white-space:normal}.tmeta{white-space:normal}.band-meta{white-space:normal}}</style>
+<script>(function(){try{var K="tb-pulse-sid",s=sessionStorage.getItem(K);if(!s){s="v"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);sessionStorage.setItem(K,s);}var CK="tb_curator",ct=null;try{var hm=(location.hash||"").match(/#curator-([A-Za-z0-9_-]+)/);if(hm){try{localStorage.setItem(CK,hm[1]);}catch(_){}try{history.replaceState(null,"",location.pathname+location.search);}catch(_){}}ct=localStorage.getItem(CK);}catch(_){}var src="direct";try{src=sessionStorage.getItem("tb_src")||"";if(!src){var rh="";try{rh=new URL(document.referrer||"").hostname.toLowerCase();}catch(_){}if(!rh)src="direct";else if(rh.indexOf("google.")!==-1)src="google";else if(rh.indexOf("threads.")!==-1)src="threads";else if(rh.indexOf("facebook.")!==-1||rh.indexOf("fb.")!==-1)src="facebook";else src="other";try{sessionStorage.setItem("tb_src",src);}catch(_){}}}catch(_){}var ret=false;try{ret=!!localStorage.getItem("tb_seen");if(!ret)localStorage.setItem("tb_seen","1");}catch(_){}var vid='';try{vid=localStorage.getItem('tb_vid')||'';if(!vid){vid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():('u'+Math.random().toString(36).slice(2,10)+Date.now().toString(36)+Math.random().toString(36).slice(2,10));localStorage.setItem('tb_vid',vid);}}catch(_){}var pages=1;try{pages=(parseInt(sessionStorage.getItem("tb_pages")||"0",10)||0)+1;sessionStorage.setItem("tb_pages",String(pages));}catch(_){}var U="https://pulse.tangiblia.com/ping";function ping(bye){try{fetch(U,{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify(bye?{sid:s,bye:true}:(function(){var d={sid:s,path:location.pathname,host:location.hostname,src:src,ret:ret,pages:pages};if(ct)d.curator=ct;if(vid)d.vid=vid;return d;})()),keepalive:true,mode:"cors"}).catch(function(){});}catch(e){}}ping(false);setInterval(function(){ping(false);},15000);window.addEventListener("pagehide",function(){ping(true);});document.addEventListener("click",function(e){try{var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;var u;try{u=new URL(a.href);}catch(_){return;}var h=u.hostname.toLowerCase();var n=null;if(/(^|\.)ebay\./.test(h)){n="ebay";}else if(h.indexOf("amazon.")!==-1||h==="amzn.to"||h==="amzn.com"||h.slice(-8)===".amzn.to"){n="amazon";}if(!n)return;if(typeof gtag==="function"){try{gtag("event","affiliate_click",{network:n,source_path:location.pathname});}catch(_){}}fetch("https://pulse.tangiblia.com/click",{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({sid:s,network:n,path:location.pathname}),keepalive:true,mode:"cors"}).catch(function(){});}catch(_){}},true);}catch(e){}})();</script><link rel="canonical" href="https://tangiblia.com/"><style>
+/* opening box mock, 2026-12-10 */
+.openbox{background:var(--card);border:2px solid #2c1e0e;padding:5px;margin:14px 0 4px}
+.openbox-in{border:1px solid var(--line);padding:24px 28px 18px}
+.openbox h1{margin:0 0 6px}
+.openbox p{margin:0}
+.ob-stand{font-size:20px;line-height:1.35}
+.ob-what{font-size:17.5px;line-height:1.45;color:var(--muted);margin-top:5px!important;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.ob-lead{font-variant:small-caps;letter-spacing:1.2px;font-size:14px;font-weight:700;color:#6d5f45;margin-top:18px!important}
+.ob-span{display:flex;align-items:center;gap:16px;font-size:36px;font-weight:700;line-height:1.15;margin:5px 0 3px}
+.ob-rule{flex:1 1 auto;min-width:36px;height:9px;border-left:2px solid var(--ink);border-right:2px solid var(--ink);position:relative}
+.ob-rule::after{content:"";position:absolute;left:0;right:0;top:3px;border-top:2px solid var(--ink)}
+.ob-across{font-size:16.5px;color:var(--muted)}
+.ob-record{margin-top:20px!important}
+.ob-trio{font-size:21.5px;font-weight:700;line-height:1.35;margin-top:4px!important}
+.ob-perm{font-size:13.5px;color:var(--muted);margin-top:3px!important}
+.ob-foot{font-size:13.5px;font-style:italic;color:var(--muted);border-top:1px solid var(--line);margin-top:18px!important;padding-top:11px}
+.mast{padding-top:18px}
+.mast-lock{display:flex;align-items:center;justify-content:center;gap:16px}
+.mast .mast-lock img.bug{width:76px;height:76px;padding:8px;flex:0 0 auto}
+.mast .mast-lock .word{margin:0;white-space:nowrap}
+@media(max-width:640px){.openbox-in{padding:19px 18px 15px}.ob-span{font-size:29px;gap:12px}.ob-trio{font-size:19.5px}.ob-stand{font-size:18.5px}.mast{padding-top:12px}.mast-lock{gap:10px}.mast .mast-lock img.bug{width:48px;height:48px;padding:6px}}
+</style><style>
+nav.links{padding:10px 12px 14px;border-bottom:3px double #221c14;font-family:Arial,Helvetica,sans-serif}
+.cnav{max-width:1240px;margin:0 auto}
+.cnav-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 9px}
+.cnav-tools{display:flex;gap:7px}
+nav.links a.cdark{margin:0;white-space:nowrap;background:#2b2318;color:#f6efdd!important;border:1.5px solid #2b2318;border-radius:3px;padding:5px 14px 6px;font-size:12.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;text-decoration:none;box-shadow:0 1px 0 rgba(34,28,20,.35)}
+nav.links a.cdark:hover{background:#453825}
+.cgrid{display:grid;grid-template-columns:repeat(9,1fr);gap:7px}
+nav.links a.cbtn{margin:0;white-space:normal;text-decoration:none;color:#221c14!important;display:flex;flex-direction:column;align-items:center;box-sizing:border-box;min-width:0}
+.cbtn .cname{display:block;text-align:center}
+.cbtn svg{display:block}
+.cmock{text-align:right;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#8a7a5f;margin-top:6px}
+@media(max-width:760px){.cgrid{grid-template-columns:repeat(3,1fr);gap:6px}nav.links{padding:9px 8px 11px}nav.links a.cdark{padding:5px 9px 6px;font-size:11px;letter-spacing:.8px}}
+
+/* A cabinet drawers: cream drawer, brass label holder, enamel icon */
+.cgrid{gap:6px;background:linear-gradient(#6d5133,#594126);border:2px solid #42301c;padding:7px;box-shadow:inset 0 0 0 2px #7d6240,0 3px 8px rgba(34,28,20,.25)}
+nav.links a.cbtn{position:relative;background:linear-gradient(180deg,#fffaf0,#f3e8cf 78%,#e7d7b4);border:1px solid #a98d5c;box-shadow:inset 0 1px 0 #fff,inset 0 -2px 3px rgba(120,92,50,.25),0 1px 2px rgba(0,0,0,.35);padding:8px 4px 7px;min-height:92px}
+nav.links a.cbtn::before{content:"";position:absolute;inset:4px;border:1.5px solid #b08d45;box-shadow:inset 0 0 0 1px #e3cd94;pointer-events:none}
+nav.links a.cbtn::after{content:"";width:34px;height:5px;margin-top:auto;border-radius:3px;background:linear-gradient(180deg,#e6cf8d,#a67c2e 55%,#7d5c1d);box-shadow:0 1px 1px rgba(34,28,20,.45)}
+.cbtn .cico{width:46px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.38),transparent 55%),var(--c);border:2px solid #b08d45;color:#fffaf0;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1.5px rgba(255,250,240,.65),0 1px 2px rgba(34,28,20,.35)}
+.cbtn .cico svg{width:32px;height:24px}
+.cbtn .cname{font-family:Georgia,serif;font-size:12.5px;font-weight:700;font-variant:small-caps;letter-spacing:.4px;line-height:1.12;margin:5px 2px 5px;color:#332712}
+nav.links a.cbtn:hover{filter:brightness(1.035)}
+nav.links a.cbtn.on{background:linear-gradient(180deg,var(--c),var(--c));border-color:#42301c;box-shadow:inset 0 2px 6px rgba(0,0,0,.4)}
+nav.links a.cbtn.on .cname{color:#fffaf0}
+nav.links a.cbtn.on .cico{background:#fffaf0;color:var(--c)}
+@media(max-width:760px){nav.links a.cbtn{min-height:88px}.cbtn .cname{font-size:12.5px}}
+</style></head>
+<body>
+
+<div class="beta">★ $20,672,436 across 28,164 recorded sales · 42,953 items · 242 lines · nine cabinets. ★</div>
+<header class="mast"><div class="mast-lock"><img class="bug" src="https://tangiblia.com/assets/bug.webp" alt="The Tangiblia box"><a class="wm" href="https://tangiblia.com/"><div class="word">Tangiblia<sup style="font-size:20px;letter-spacing:0">™</sup></div></a></div>
+<div class="furn"><span style="flex:1"></span><span>Cataloging the Collectible<sup style="font-size:8px">™</sup></span><span style="flex:1;text-align:right">Est. 2026</span></div>
+</header>
+<nav class="links"><div class="cnav"><div class="cnav-top"><a class="cdark" href="https://tangiblia.com/">Home</a><span class="cnav-tools"><a class="cdark" href="https://tangiblia.com/bootleg-alley/">Bootleg Alley</a><a class="cdark" href="https://tangiblia.com/identify/">Identify</a></span></div><div class="cgrid"><a class="cbtn on" style="--c:#2f5d8a;--b:#1f6fb2" href="https://tangiblia.com/action-figures/" aria-current="page"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="5" r="3.2"/><path d="M24 8v9M15 11l9-2 9 2M15 11l-2 7M33 11l2 7M24 17l-6 7 1 8M24 17l6 7-1 8"/><circle cx="15" cy="11" r="1.6"/><circle cx="33" cy="11" r="1.6"/><circle cx="18" cy="24" r="1.6"/><circle cx="30" cy="24" r="1.6"/></svg></span><span class="cname">Action Figures</span></a><a class="cbtn" style="--c:#2e5d3f;--b:#1e7a46" href="https://tangiblia.com/board-games/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 27 15 12h24l-7 15z"/><path d="M13 27l6-15M22 27l4-15M31 27l2-15M8.5 22h28M11.5 17h26"/><rect x="33" y="3" width="10" height="10" rx="2"/><circle cx="36" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="40" cy="10" r="1.1" fill="currentColor" stroke="none"/></svg></span><span class="cname">Board Games</span></a><a class="cbtn" style="--c:#a35d2a;--b:#c85a17" href="https://tangiblia.com/bricks/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15h30v14H7z"/><path d="M7 15l5-5h30l-5 5M37 15v14l5-5V10"/><path d="M13 15v-3h6v3M23 15v-3h6v3M18 10V7h6v3M28 10V7h6v3"/></svg></span><span class="cname">Bricks</span></a><a class="cbtn" style="--c:#5d6b73;--b:#3f7f96" href="https://tangiblia.com/die-cast/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 26l2-7 8-2 6-7h11l6 7 6 2 1 7"/><path d="M4 26h5M18 26h12M39 26h5M20 10v7M14 17h23"/><circle cx="13.5" cy="26" r="4.5"/><circle cx="34.5" cy="26" r="4.5"/><circle cx="13.5" cy="26" r="1.4"/><circle cx="34.5" cy="26" r="1.4"/></svg></span><span class="cname">Die-Cast</span></a><a class="cbtn" style="--c:#7a6a2f;--b:#a88412" href="https://tangiblia.com/minis/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="31" rx="13" ry="3"/><circle cx="24" cy="6" r="3"/><path d="M24 9v8M17 13l7-3 6 3M24 17l-5 11M24 17l6 11M30 13l6-9M36 4l-1 5M17 13l-3 6 5 2"/></svg></span><span class="cname">Minis</span></a><a class="cbtn" style="--c:#9a4f6d;--b:#c2437b" href="https://tangiblia.com/playline-dolls/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="5" r="3.4"/><path d="M19 4c-3 5-3 9-1 12M29 4c3 5 3 9 1 12M24 9l-4 7 4 3 4-3zM20 16 14 32h20l-6-16M20 12l-6 5M28 12l6 5"/></svg></span><span class="cname">Playline Dolls</span></a><a class="cbtn" style="--c:#3f7a7a;--b:#15918c" href="https://tangiblia.com/preschool/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4v27M12 32h24"/><ellipse cx="24" cy="28" rx="13" ry="3.4"/><ellipse cx="24" cy="21" rx="10.5" ry="3"/><ellipse cx="24" cy="14.5" rx="8" ry="2.7"/><circle cx="24" cy="7.5" r="3.5"/></svg></span><span class="cname">Preschool</span></a><a class="cbtn" style="--c:#7a2e2e;--b:#a52a2a" href="https://tangiblia.com/tabletop/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3l15 9v13l-15 8-15-8V12z"/><path d="M24 3 15 20h18zM9 12l6 8M39 12l-6 8M15 20l9 13M33 20l-9 13M9 25l6-5M39 25l-6-5"/></svg></span><span class="cname">Tabletop</span></a><a class="cbtn" style="--c:#5b4d9e;--b:#6c4bd0" href="https://tangiblia.com/video-games/"><span class="cico"><svg viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h22v28H13z"/><path d="M13 10h22M18 4v6M24 4v6M30 4v6"/><rect x="18" y="14" width="12" height="10"/><path d="M18 28h12"/></svg></span><span class="cname">Video Games</span></a></div><div class="cmock">Mock A &middot; Action Figures shown active</div></div></nav>
+<div class="wrap">
+
+<section class="opening">
+<div>
+<div class="openbox"><div class="openbox-in">
+<h1>Tangible Memorabilia</h1>
+<p class="ob-stand">Physical items people collect.</p>
+<p class="ob-what">We are a catalog and pricing estimator for your collections</p>
+<p class="ob-lead">Our catalogs hold items dated</p>
+<div class="ob-span" aria-label="1867 to 2026"><span>1867</span><span class="ob-rule" aria-hidden="true"></span><span>2026</span></div>
+<p class="ob-across">across multiple lines and types.</p>
+<p class="ob-lead ob-record">We record</p>
+<p class="ob-trio">their sales &middot; their stories &middot; their photos</p>
+<p class="ob-perm">(always used with permission).</p>
+<p class="ob-foot">We are not a store, but support ourselves with affiliate links.</p>
+</div></div>
+<div class="doorsband">
+<p class="doorslead">Name it, grade it, price it, hunt the rest.</p>
+<div class="doors">
+<a class="door" href="https://tangiblia.com/identify/"><span class="dname">Identify</span><span class="dline">Photograph your item or find its record, set its grade and its parts, and get its value from the recorded sales. <span class="comingsoon">Google Sheet coming soon.</span></span></a>
+<a class="door" href="#search"><span class="dname">Hunt</span><span class="dline">Find new items in our catalogs</span></a>
+<a class="door" href="#cabinets"><span class="dname">Browse</span><span class="dline">The cabinets</span></a>
+</div>
+</div>
+
+<div id="search" class="search searchrow band searchband">
+<input type="search" id="fq" placeholder="Search the cabinets — by name, line, or year…" autocomplete="off" aria-label="Search the cabinets">
+<div id="fresults"></div>
+</div>
+<p class="methodline">All sale prices are sourced. <a href="https://tangiblia.com/record/">How the record works</a></p>
+<script>
+(function(){
+  var q = document.getElementById('fq'), out = document.getElementById('fresults'), idx = null, idxToks = null;
+  // Result order (Brent, 2026-11-24): YEAR, oldest first, by
+  // default, with a small toggle on the results to flip to
+  // Name A-Z and back. Year-less rows sort last in year order.
+  // Matching (Tester Family 1, 2026-11-27): word-boundary tokens
+  // with punctuation squash and plural folding, over the enriched
+  // index (build/search_enrich.py) — line, system and wing rows
+  // rank first, then the matched line's own items, then the rest.
+  var mode = 'year';
+  function esc(t){ return t.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+  function money(x){ return '$' + Number(x).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+  function yearOf(e){ var m = /^(\d{4})/.exec(e[4] || ''); return m ? +m[1] : 9999; }
+  function fold(t){ if(t.length > 3 && t.charAt(t.length - 1) === 's' && t.charAt(t.length - 2) !== 's') return t.slice(0, -1); return t; }
+  function toks(s){
+    var out = {}, wds = (s || '').toLowerCase().split(/\s+/);
+    for(var i = 0; i < wds.length; i++){
+      var w = wds[i]; if(!w) continue;
+      if(w === '&'){ out['and'] = 1; continue; }
+      var ps = w.split(/[^a-z0-9]+/);
+      for(var j = 0; j < ps.length; j++){ if(ps[j]) out[fold(ps[j])] = 1; }
+      var sq = w.replace(/[^a-z0-9]/g, '');
+      if(sq.length >= 2) out[fold(sq)] = 1;
+    }
+    return out;
+  }
+  var SYN = {gun: 'blaster', blaster: 'gun'};
+  function hitOk(set, qt){
+    for(var k in qt){
+      if(set[k]) continue;
+      if(SYN[k] && set[SYN[k]]) continue;
+      return false;
+    }
+    return true;
+  }
+  function isLineRow(e){ return e[7] === 'Line' || e[7] === 'System' || e[7] === 'Cabinet'; }
+  var qNorm = '';
+  function sortHits(h){
+    h.sort(function(a, b){
+      var ea = (a[0] || '').toLowerCase() === qNorm ? 0 : 1, eb = (b[0] || '').toLowerCase() === qNorm ? 0 : 1;
+      if(ea !== eb) return ea - eb;
+      if(a._t !== b._t) return a._t - b._t;
+      if(mode === 'name'){ var c = a[0].localeCompare(b[0]); return c !== 0 ? c : yearOf(a) - yearOf(b); }
+      var d = yearOf(a) - yearOf(b); return d !== 0 ? d : a[0].localeCompare(b[0]);
+    });
+  }
+  out.addEventListener('click', function(ev){ var a = ev.target && ev.target.closest ? ev.target.closest('[data-sm]') : null; if(a){ ev.preventDefault(); mode = a.getAttribute('data-sm'); run(); } });
+  function rowHtml(e){
+    var meta = [];
+    var line = e[5] || e[1];
+    if(line) meta.push(esc(line));
+    if(e[4]) meta.push(esc(e[4]));
+    if(e[7]) meta.push(esc(e[7]));
+    if(e[8]){ var s = e[8][0] + (e[8][0] === 1 ? ' recorded sale' : ' recorded sales'); if(e[8][1] != null) s += ' \u00b7 typically ' + money(e[8][1]) + ' \u2013 ' + money(e[8][2]); meta.push(s); }
+    return '<p class="sres"><a href="' + e[2] + '">' + esc(e[0]) + '</a>' + (meta.length ? '<br><span class="small">' + meta.join(' \u00b7 ') + '</span>' : '') + '</p>';
+  }
+  function load(){ if(idx) return; fetch('https://tangiblia.com/search-index.json').then(function(r){ return r.json(); }).then(function(d){ idx = d; idxToks = []; for(var i = 0; i < d.length; i++){ idxToks.push(toks((d[i][0] || '') + ' ' + (d[i][3] || '') + ' ' + (d[i][5] || ''))); } run(); }); }
+  function run(){
+    if(!idx) return;
+    var v = q.value.trim().toLowerCase();
+    if(v.length < 2){ out.innerHTML = ''; return; }
+    qNorm = v;
+    var qt = toks(v), hits = [], prefixes = [], i, e;
+    for(i = 0; i < idx.length; i++){
+      if(hitOk(idxToks[i], qt)){ e = idx[i]; e._t = isLineRow(e) ? 0 : 2; hits.push(e); if(e._t === 0){ var u = (e[2] || '').replace(/^https?:\/\/[^/]+/, ''); if(u && u.indexOf('.html') === -1){ if(u.charAt(u.length - 1) !== '/') u += '/'; prefixes.push(u); } } }
+    }
+    if(prefixes.length){
+      for(i = 0; i < hits.length; i++){
+        e = hits[i]; if(e._t !== 2) continue;
+        var p = (e[2] || '').replace(/^https?:\/\/[^/]+/, '');
+        for(var j = 0; j < prefixes.length; j++){ if(p.indexOf(prefixes[j]) === 0){ e._t = 1; break; } }
+      }
+    }
+    if(!hits.length){ out.innerHTML = '<p class="small">Nothing in the cabinets matches that.</p><p class="small">No name for the thing in your hand? <a href="https://tangiblia.com/identify/">Identify it by photograph</a>.</p>'; return; }
+    sortHits(hits);
+    var html = '<p class="small">' + hits.length + ' in the cabinets:</p>';
+    html += '<p class="small ssort">Order: ' + (mode === 'year' ? '<strong>Year, oldest first</strong> \u00b7 <a href="#" data-sm="name">Name A\u2013Z</a>' : '<a href="#" data-sm="year">Year, oldest first</a> \u00b7 <strong>Name A\u2013Z</strong>') + '</p>';
+    for(var j = 0; j < Math.min(hits.length, 12); j++){
+      html += rowHtml(hits[j]);
+    }
+    if(hits.length > 12) html += '<p class="small">\u2026and ' + (hits.length - 12) + ' more \u2014 keep typing to narrow it.</p>';
+    out.innerHTML = html;
+  }
+  q.addEventListener('focus', load);
+  q.addEventListener('input', function(){ load(); run(); });
+})();
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var pills = document.querySelectorAll('.fpill');
+  function apply(f){
+    pills.forEach(function(p){ p.classList.toggle('on', p.getAttribute('data-f') === f); });
+    document.querySelectorAll('.xcase[data-branch]').forEach(function(c){
+      c.classList.toggle('dimf', f !== 'All' && c.getAttribute('data-branch') !== f);
+    });
+    document.querySelectorAll('[data-branch]:not(.xcase)').forEach(function(el){
+      el.classList.toggle('hiddenf', f !== 'All' && el.getAttribute('data-branch') !== f);
+    });
+    document.querySelectorAll('[data-rail]').forEach(function(r){
+      r.classList.toggle('hiddenf', r.getAttribute('data-rail') !== (f === 'All' ? 'All' : f));
+    });
+    document.querySelectorAll('[data-chart]').forEach(function(c){
+      c.classList.toggle('hiddenf', c.getAttribute('data-chart') !== (f === 'All' ? 'All' : f));
+    });
+    [['ledger','tr[data-branch]'], ['doors','.xdoor[data-branch]']].forEach(function(pair){
+      var any = false;
+      document.querySelectorAll(pair[1]).forEach(function(el){ if (!el.classList.contains('hiddenf')) any = true; });
+      document.querySelectorAll('[data-sect="' + pair[0] + '"]').forEach(function(el){
+        el.classList.toggle('hiddenf', !any);
+      });
+    });
+  }
+  pills.forEach(function(p){ p.addEventListener('click', function(){ apply(p.getAttribute('data-f')); }); });
+});
+</script>
+</div>
+<div><div class="spotrot" id="spotrot">
+<div class="spot-kick" id="spotKick">Biggest · Action Figures</div>
+<a id="spotImgLink" href="https://tangiblia.com/action-figures/star-wars/SW2/"><img class="spot-img" id="spotImg" src="https://tangiblia.com/assets/leia77-01.webp" alt="Princess Leia — ROTJ 77-back card front, straight-on — the figure in its bubble, in the AFA case"></a>
+<div class="spot-credit" id="spotCredit">Courtesy of <a href="https://www.ebay.com/usr/samseventy">samseventy</a></div>
+<div class="spot-body" id="spotBody"><a href="https://tangiblia.com/action-figures/star-wars/SW2/">Princess Leia</a><span id="spotTail"> — $29,425, 2026</span></div>
+<div class="spot-pos" id="spotPos">1 of 13</div>
+</div></div></section>
+<h2 class="sect" id="latest-sales">Latest sales</h2>
+<div class="sales-grid"><div class="sale-row" data-branch="Action Figures"><div><a href="https://tangiblia.com/action-figures/star-wars-power-of-the-force/SW20006/">R2-D2</a><span class="sale-meta">Star Wars: Power of the Force 2 · $11.46 · Dec 8, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Action Figures"><a href="https://tangiblia.com/action-figures/star-wars/SW-M0002/"><img class="sale-img" src="https://tangiblia.com/assets/morphy-sw-m0001-lot1397-01.webp" alt="Early Bird Kit" loading="lazy"></a><div><a href="https://tangiblia.com/action-figures/star-wars/SW-M0002/">Early Bird Kit</a><span class="sale-meta">Star Wars · $4,600 · Dec 5, 2026 · marzauctions</span><span class="sale-credit"><a href="https://www.morphyauctions.com">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a></span></div></div><div class="sale-row" data-branch="Board Games"><div><a href="https://tangiblia.com/board-games/BD0015/">Ouija Board</a><span class="sale-meta">Parker Brothers · $59.95 · Dec 1, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Board Games"><div><a href="https://tangiblia.com/board-games/BD0012/">Battleship</a><span class="sale-meta">Milton Bradley · $49.99 · Dec 1, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Minis"><div><a href="https://tangiblia.com/minis/smurfs/SU-S0016/">Fireman Smurf</a><span class="sale-meta">The Smurfs · $8.06 · Dec 1, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Minis"><div><a href="https://tangiblia.com/minis/mattel-muscle/MU1/">Muscleman</a><span class="sale-meta">M.U.S.C.L.E. · $7.99 · Dec 1, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Playline Dolls"><div><a href="https://tangiblia.com/playline-dolls/jem/JM18/">Flash&#x27;n Sizzle Jem</a><span class="sale-meta">Jem · $39.99 · Nov 30, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Playline Dolls"><div><a href="https://tangiblia.com/playline-dolls/glamour-gals/GG31/">Erin in Hawaiian Holiday</a><span class="sale-meta">Glamour Gals · $22.99 · Nov 30, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Bricks"><div><a href="https://tangiblia.com/bricks/lego/LEGO-S0069/">Large Spaceship on Crater Baseplate with Ground Station</a><span class="sale-meta">LEGO · $141.46 · Nov 30, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Preschool"><div><a href="https://tangiblia.com/preschool/speak-and/SA5/">Speak &amp; Math</a><span class="sale-meta">Speak &amp;… (Texas Instruments) · $29.99 · Nov 30, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Preschool"><div><a href="https://tangiblia.com/preschool/speak-and/SA4/">Speak &amp; Read</a><span class="sale-meta">Speak &amp;… (Texas Instruments) · $15 · Nov 30, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Video Games"><div><a href="https://tangiblia.com/video-games/nes/NES57.2/">The Legend of Zelda</a><span class="sale-meta">Nintendo Entertainment System · $129.99 · Nov 29, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Bricks"><div><a href="https://tangiblia.com/bricks/lego/LEGO-S0064/">Small Tracked Vehicle with Grab Arm</a><span class="sale-meta">LEGO · $14.4 · Nov 29, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Die-Cast"><div><a href="https://tangiblia.com/die-cast/matchbox/MB125/">1912 Packard Landaulet</a><span class="sale-meta">Matchbox · $14.88 · Nov 28, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Die-Cast"><div><a href="https://tangiblia.com/die-cast/johnny-lightning/JL2/">Frantic Ferrari</a><span class="sale-meta">Johnny Lightning · $31 · Nov 27, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Tabletop"><div><a href="https://tangiblia.com/tabletop/products/trav058-azhanti-high-lightning">Azhanti High Lightning</a><span class="sale-meta">Traveller · $69.99 · Nov 9, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Tabletop"><div><a href="https://tangiblia.com/tabletop/products/tp0015-welcome-to-skull-tower">Welcome to Skull Tower</a><span class="sale-meta">Dungeons &amp; Dragons · $45 · Nov 9, 2026 · eBay</span></div></div><div class="sale-row" data-branch="Video Games"><div><a href="https://tangiblia.com/video-games/nes/NES17/">Wrecking Crew</a><span class="sale-meta">Nintendo Entertainment System · $16.72 · Nov 7, 2026 · Mercari</span></div></div></div>
+<h2 class="sect" id="cabinets">The Timeline of Tangiblia</h2>
+<p class="lede" style="margin-bottom:14px">Click a cabinet to see what is inside!</p>
+<div class="atlas">
+<div class="band axrow"><span class="band-lab"></span><span class="band-track"><span class="tick" style="left:5.1%">1860</span><span class="tick" style="left:10.9%">1870</span><span class="tick" style="left:16.6%">1880</span><span class="tick" style="left:22.3%">1890</span><span class="tick" style="left:28.0%">1900</span><span class="tick" style="left:33.7%">1910</span><span class="tick" style="left:39.4%">1920</span><span class="tick" style="left:45.1%">1930</span><span class="tick" style="left:50.9%">1940</span><span class="tick" style="left:56.6%">1950</span><span class="tick" style="left:62.3%">1960</span><span class="tick" style="left:68.0%">1970</span><span class="tick" style="left:73.7%">1980</span><span class="tick" style="left:79.4%">1990</span><span class="tick" style="left:85.1%">2000</span><span class="tick" style="left:90.9%">2010</span><span class="tick" style="left:96.6%">2020</span></span></div>
+<a class="band" href="https://tangiblia.com/board-games/">
+<span class="band-lab">Board Games</span>
+<span class="band-track"><span class="band-bar" style="left:0.0%;width:86.9%;background:#2e5d3f"></span>
+<span class="band-meta" style="left:0.0%">1851–2003 · 384 items · 1 line</span></span>
+</a><a class="band" href="https://tangiblia.com/action-figures/">
+<span class="band-lab">Action Figures</span>
+<span class="band-track"><span class="band-bar" style="left:61.7%;width:38.3%;background:#2f5d8a"></span>
+<span class="band-meta" style="left:61.7%">1959–2026 · 5,511 items · 69 lines</span></span>
+</a><a class="band" href="https://tangiblia.com/playline-dolls/">
+<span class="band-lab">Playline Dolls</span>
+<span class="band-track"><span class="band-bar" style="left:62.9%;width:21.7%;background:#9a4f6d"></span>
+<span class="band-meta" style="left:62.9%">1961–1999 · 368 items · 11 lines</span></span>
+</a><a class="band" href="https://tangiblia.com/minis/">
+<span class="band-lab">Minis</span>
+<span class="band-track"><span class="band-bar" style="left:65.1%;width:11.4%;background:#7a6a2f"></span>
+<span class="band-meta" style="left:65.1%">1965–1985 · 282 items · 4 lines</span></span>
+</a><a class="band" href="https://tangiblia.com/preschool/">
+<span class="band-lab">Preschool</span>
+<span class="band-track"><span class="band-bar" style="left:65.1%;width:14.3%;background:#3f7a7a"></span>
+<span class="band-meta" style="left:65.1%">1965–1990 · 58 items · 3 lines</span></span>
+</a><a class="band" href="https://tangiblia.com/bricks/">
+<span class="band-lab">Bricks</span>
+<span class="band-track"><span class="band-bar" style="left:65.7%;width:18.9%;background:#a35d2a"></span>
+<span class="band-meta" style="left:65.7%">1966–1999 · 184 items · 9 lines</span></span>
+</a><a class="band" href="https://tangiblia.com/die-cast/">
+<span class="band-lab">Die-Cast</span>
+<span class="band-track"><span class="band-bar" style="left:66.9%;width:2.3%;background:#5d6b73"></span>
+<span class="band-meta" style="left:66.9%">1968–1972 · 378 items · 4 lines</span></span>
+</a><a class="band" href="https://tangiblia.com/video-games/">
+<span class="band-lab">Video Games</span>
+<span class="band-track"><span class="band-bar" style="left:69.1%;width:30.9%;background:#5b4d9e"></span>
+<span class="band-meta" style="left:69.1%">1972–2026 · 29,285 items · 76 lines</span></span>
+</a><a class="band" href="https://tangiblia.com/tabletop/">
+<span class="band-lab">Tabletop</span>
+<span class="band-track"><span class="band-bar" style="left:69.1%;width:30.9%;background:#7a2e2e"></span>
+<span class="band-meta" style="left:69.1%">1972–2026 · 6,601 items · 9 lines</span></span>
+</a>
+</div>
+<footer style="margin:34px 0 26px;padding-top:10px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)"><p>Tangiblia · Est. 2026. Some outbound links are affiliate links. <a href="https://tangiblia.com/privacy/">Privacy policy</a> · <a href="https://tangiblia.com/record/">Methodology</a> · <a href="https://tangiblia.com/submit/">Submit a photograph</a></p></footer>
+</div>
+
+
+<script>
+const POOL = [{"kick": "Biggest \u00b7 Action Figures", "name": "Princess Leia", "url": "https://tangiblia.com/action-figures/star-wars/SW2/", "tail": " \u2014 $29,425, 2026", "img": "https://tangiblia.com/assets/leia77-01.webp", "alt": "Princess Leia \u2014 ROTJ 77-back card front, straight-on \u2014 the figure in its bubble, in the AFA case", "credit": "Courtesy of <a href=\"https://www.ebay.com/usr/samseventy\">samseventy</a>"}, {"kick": "Just recorded \u00b7 Action Figures", "name": "Early Bird Kit", "url": "https://tangiblia.com/action-figures/star-wars/SW-M0002/", "tail": " \u2014 $4,600, 2026", "img": "https://tangiblia.com/assets/morphy-sw-m0001-lot1397-01.webp", "alt": "Early Bird Kit", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}, {"kick": "Biggest \u00b7 Tabletop", "name": "Steading of the Hill Giant Chief", "url": "https://tangiblia.com/tabletop/products/g1-steading-of-the-hill-giant-chief", "tail": " \u2014 $100, 2026", "img": "https://tangiblia.com/assets/g1-steading-of-the-hill-giant-chief-h01.webp", "alt": "", "credit": "Imaged by Heritage Auctions, www.HA.com"}, {"kick": "Just recorded \u00b7 Tabletop", "name": "Curse of Xanathon", "url": "https://tangiblia.com/tabletop/products/x3-curse-of-xanathon", "tail": " \u2014 $10.25, 2026", "img": "https://tangiblia.com/assets/x3-curse-of-xanathon-h01.webp", "alt": "", "credit": "Imaged by Heritage Auctions, www.HA.com"}, {"kick": "Biggest \u00b7 Board Games", "name": "Rock 'em Sock 'em Robots", "url": "https://tangiblia.com/board-games/BD0009/", "tail": " \u2014 $99.99, 2026", "img": "https://tangiblia.com/assets/morphy-bd0009-lot597-01.webp", "alt": "Rock 'em Sock 'em Robots", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}, {"kick": "Just recorded \u00b7 Playline Dolls", "name": "Talking Barbie", "url": "https://tangiblia.com/playline-dolls/barbie/BB4/", "tail": " \u2014 $65.99, 2026", "img": "https://tangiblia.com/assets/morphy-bb0004-lot2474-01.webp", "alt": "Talking Barbie", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}, {"kick": "Biggest \u00b7 Playline Dolls", "name": "Ponytail Barbie", "url": "https://tangiblia.com/playline-dolls/barbie/BB10/", "tail": " \u2014 $8,960, 2026", "img": "https://tangiblia.com/assets/morphy-bb0010-lot2517-01.webp", "alt": "Ponytail Barbie", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}, {"kick": "Biggest \u00b7 Action Figures record", "name": "Boba Fett", "url": "https://tangiblia.com/action-figures/star-wars/SW21/", "tail": ", AFA 60 \u2014 $525,000, 2024", "img": "https://tangiblia.com/assets/morphy-sw0021-lot1104-01.webp", "alt": "Boba Fett", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}, {"kick": "Biggest \u00b7 Video Games", "name": "Superman", "url": "https://tangiblia.com/video-games/atari-2600/VCS29/", "tail": ", wata 5.0 NS \u2014 $4,080, 2021", "img": "https://tangiblia.com/assets/vcs29-superman-04.webp", "alt": "Superman", "credit": "Courtesy of <a href=\"https://www.ebay.com/usr/jc.retro.games\">jc.retro.games</a>"}, {"kick": "Biggest \u00b7 Tabletop record", "name": "Vault of the Drow", "url": "https://tangiblia.com/tabletop/products/d3-vault-of-the-drow", "tail": " \u2014 $4,560, 2024", "img": "https://tangiblia.com/assets/d3-vault-of-the-drow-h01.webp", "alt": "", "credit": "Imaged by Heritage Auctions, www.HA.com"}, {"kick": "Biggest \u00b7 Board Games record", "name": "Game of Merry Christmas", "url": "https://tangiblia.com/board-games/BD0089/", "tail": " \u2014 $6,600, 2019", "img": "https://tangiblia.com/assets/morphy-bd0089-lot1372-01.webp", "alt": "Game of Merry Christmas", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}, {"kick": "Biggest \u00b7 Die-Cast record", "name": "Gift Set No. 3008 (Corgi Juniors Crime Busters)", "url": "https://tangiblia.com/die-cast/corgi/CO-S0016/", "tail": " \u2014 $3,000, 2017", "img": "https://tangiblia.com/assets/morphy-co-s0016-lot299-01.webp", "alt": "Gift Set No. 3008 (Corgi Juniors Crime Busters)", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}, {"kick": "Biggest \u00b7 Playline Dolls", "name": "Color Magic Barbie", "url": "https://tangiblia.com/playline-dolls/barbie/BB1/", "tail": " \u2014 $2,700, 2020", "img": "https://tangiblia.com/assets/morphy-bb0001-lot2022-01.webp", "alt": "Color Magic Barbie", "credit": "<a href=\"https://www.morphyauctions.com\">Photo courtesy of Morphy Auctions, www.morphyauctions.com</a>"}];
+(function(){
+  if (POOL.length < 2) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let i = 0;
+  const kick = document.getElementById('spotKick'), body = document.getElementById('spotBody'),
+        tail = document.getElementById('spotTail'), pos = document.getElementById('spotPos'),
+        img = document.getElementById('spotImg'), imgl = document.getElementById('spotImgLink'),
+        cred = document.getElementById('spotCredit'), box = document.getElementById('spotrot');
+  setInterval(() => {
+    i = (i + 1) % POOL.length;
+    const p = POOL[i];
+    box.classList.add('fade');
+    setTimeout(() => {
+      kick.textContent = p.kick;
+      img.src = p.img; img.alt = p.alt || p.name; imgl.href = p.url;
+      cred.innerHTML = p.credit;
+      body.innerHTML = '<a href="' + p.url + '">' + p.name.replace(/</g, '&lt;') + '</a>';
+      const t = document.createElement('span'); t.textContent = p.tail; body.appendChild(t);
+      pos.textContent = (i + 1) + ' of ' + POOL.length;
+      box.classList.remove('fade');
+    }, 220);
+  }, 10000);
+})();
+</script>
+</body></html>
