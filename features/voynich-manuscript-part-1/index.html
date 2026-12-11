@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="In 1912 Wilfrid Voynich bought a book nobody could read. Part 1 of our Voynich Manuscript investigation follows the documented record from Marci&#x27;s 1665 letter back to the vellum.">
+  <title>The Voynich Manuscript, Part 1: A Book Nobody Could Read | The Voynich Times</title>
+  <!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFDQCDM28S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MFDQCDM28S');
+</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background-color: #111827; color: #e5e7eb; overflow-x: hidden; }
+    #background-image {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('/voynich-home-art.jpg');
+      background-size: cover;
+      background-position: center;
+      z-index: -2;
+      filter: brightness(0.75) contrast(1.05);
+    }
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      
+      
+      
+      background: rgba(0, 0, 0, 0.72);
+      z-index: -1;
+    }
+    .article-body p { margin-bottom: 1.25rem; }
+    .article-figure { margin: 2rem 0; }
+    .article-figure img { display: block; max-width: 100%; height: auto; border-radius: 0.75rem; }
+    .article-figure figcaption { margin-top: 0.5rem; color: #9ca3af; font-size: 0.9rem; line-height: 1.4; }
+    
+    .article-body a { color: #6ee7b7; }
+    .article-body a:hover { color: #a7f3d0; }
+    .article-body ol { list-style: decimal; padding-left: 1.5rem; margin: 1rem 0 1.5rem; }
+    .article-body ul { list-style: disc; padding-left: 1.5rem; margin: 1rem 0 1.5rem; }
+    .article-body ul ul { list-style: circle; margin: 0.35rem 0 0.75rem; }
+    .article-body li { margin-bottom: 0.5rem; }
+    .article-body h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 2.5rem 0 1rem;
+      color: #f9fafb;
+    }
+    .article-body h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2rem 0 0.75rem;
+      color: #ecfdf5;
+    }
+    .article-quote {
+      border-left: 4px solid #34d399;
+      padding: 1rem 1.5rem;
+      margin: 2rem 0;
+      background: rgba(16, 185, 129, 0.08);
+      border-radius: 0 0.75rem 0.75rem 0;
+      font-style: italic;
+      color: #d1fae5;
+    }
+    .content-note {
+      background: rgba(31, 41, 55, 0.9);
+      border: 1px solid #4b5563;
+      border-radius: 1rem;
+      padding: 1rem 1.25rem;
+      margin: 1.75rem 0;
+      color: #9ca3af;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .timeline {
+      list-style: none;
+      padding-left: 0;
+      margin: 1.5rem 0 2rem;
+    }
+    .timeline li {
+      margin-bottom: 0;
+      padding: 0.65rem 0 0.65rem 1.1rem;
+      border-left: 2px solid #34d399;
+      line-height: 1.55;
+    }
+    .feature-layout {
+      display: grid;
+      gap: 1.5rem;
+    }
+    .article-card {
+      background: rgba(31, 41, 55, 0.8);
+      border: 1px solid #374151;
+      border-radius: 1rem;
+      padding: 2rem;
+      color: #e5e7eb;
+      font-size: 1.125rem;
+      line-height: 1.625;
+    }
+    .shop-panel {
+      background: rgba(17, 24, 39, 0.92);
+      border: 1px solid #065f46;
+      border-radius: 1rem;
+      padding: 1.25rem 1.15rem 1.15rem;
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.12), 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+    .shop-kicker {
+      color: #34d399;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+    }
+    .shop-panel h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #f9fafb;
+      line-height: 1.3;
+      margin: 0 0 0.6rem;
+    }
+    .shop-affiliate {
+      font-size: 0.72rem;
+      line-height: 1.45;
+      color: #9ca3af;
+      margin-bottom: 0.9rem;
+    }
+    .shop-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .shop-list a {
+      display: block;
+      text-decoration: none;
+      border: 1px solid #374151;
+      background: rgba(31, 41, 55, 0.75);
+      border-radius: 0.75rem;
+      padding: 0.7rem 0.8rem;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+    .shop-list a:hover {
+      border-color: #34d399;
+      background: rgba(6, 78, 59, 0.35);
+    }
+    .shop-title {
+      display: block;
+      color: #d1fae5;
+      font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    .shop-sub {
+      display: block;
+      margin-top: 0.2rem;
+      color: #9ca3af;
+      font-size: 0.7rem;
+      line-height: 1.4;
+    }
+    .shop-cta {
+      display: inline-block;
+      margin-top: 0.35rem;
+      color: #6ee7b7;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    .shop-list a:hover .shop-cta { color: #a7f3d0; }
+    .shop-lead a {
+      border-color: #059669;
+      background: rgba(6, 78, 59, 0.45);
+    }
+    .shop-more {
+      margin-top: 0.85rem;
+      border-top: 1px solid #374151;
+      padding-top: 0.65rem;
+    }
+    .shop-more summary {
+      cursor: pointer;
+      color: #a7f3d0;
+      font-size: 0.78rem;
+      font-weight: 600;
+      list-style: none;
+    }
+    .shop-more summary::-webkit-details-marker { display: none; }
+    .shop-more summary::after {
+      content: " +";
+      color: #6ee7b7;
+    }
+    .shop-more[open] summary::after { content: " −"; }
+    .shop-more .shop-list { margin-top: 0.55rem; }
+    @media (min-width: 1024px) {
+      .feature-layout {
+        grid-template-columns: minmax(0, 1fr) 20.5rem;
+        grid-template-areas:
+          "intro shop"
+          "timeline shop";
+        align-items: start;
+        gap: 0 1.75rem;
+      }
+      .feature-intro { grid-area: intro; }
+      .shop-panel { grid-area: shop; }
+      .feature-timeline { grid-area: timeline; }
+      .feature-intro {
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+      .feature-timeline {
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+        border-top: 0;
+        padding-top: 0;
+      }
+      .shop-panel {
+        position: sticky;
+        top: 5.5rem;
+        max-height: calc(100vh - 6.25rem);
+        overflow-y: auto;
+      }
+    }
+    @media (max-width: 767px) {
+      .article-card { padding: 1.5rem 1.25rem; }
+    }
+      .sources { font-size: .92rem; color: #d1d5db; } .sources li { margin-bottom: .8rem; } sup a { text-decoration: none; }
+      .yale-viewer { margin-top: 2.5rem; }
+      .yale-viewer #yale-uv { width: 100%; height: min(78vh, 720px); min-height: 480px; background: #111827; border: 1px solid #4b5563; border-radius: 0.75rem; overflow: hidden; }
+      .yale-viewer .viewer-credit { margin-top: 0.5rem; color: #9ca3af; font-size: 0.9rem; line-height: 1.4; }
+  </style>
+  <link rel="canonical" href="https://voynichtimes.com/features/voynich-manuscript-part-1/" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="444">
+<meta property="og:image:alt" content="The Voynich Times, Est. 2021">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://voynichtimes.com/images/og-cover.jpg">
+<meta name="twitter:image:alt" content="The Voynich Times, Est. 2021">
+  <link rel="stylesheet" href="/css/share.css">
+  <script src="/js/share.js" defer></script>
+<!-- voynich-pulse -->
+<script>
+(function(){try{
+var K="vt_pulse_sid",s=sessionStorage.getItem(K);
+if(!s){s="v"+Math.random().toString(36).slice(2,10)+Date.now().toString(36);sessionStorage.setItem(K,s);}
+var CK="vt_curator",ct=null;
+try{
+  var hm=(location.hash||"").match(/#curator-([A-Za-z0-9_-]+)/);
+  if(hm){try{localStorage.setItem(CK,hm[1]);}catch(_){}}
+  if(hm){try{history.replaceState(null,"",location.pathname+location.search);}catch(_){}}
+  ct=localStorage.getItem(CK);
+}catch(_){}
+var src="direct";
+try{
+  src=sessionStorage.getItem("vt_src")||"";
+  if(!src){
+    var rh="";try{rh=new URL(document.referrer||"").hostname.toLowerCase();}catch(_){}
+    if(!rh)src="direct";
+    else if(rh.indexOf("google.")!==-1)src="google";
+    else if(rh.indexOf("threads.")!==-1)src="threads";
+    else if(rh.indexOf("facebook.")!==-1||rh.indexOf("fb.")!==-1)src="facebook";
+    else src="other";
+    try{sessionStorage.setItem("vt_src",src);}catch(_){}
+  }
+}catch(_){}
+var ret=false;
+try{ret=!!localStorage.getItem("vt_seen");if(!ret)localStorage.setItem("vt_seen","1");}catch(_){}
+var pages=1;
+try{pages=(parseInt(sessionStorage.getItem("vt_pages")||"0",10)||0)+1;sessionStorage.setItem("vt_pages",String(pages));}catch(_){}
+var U="https://pulse.voynichtimes.com/ping";
+function ping(bye){
+  try{
+    fetch(U,{method:"POST",headers:{"Content-Type":"text/plain"},
+      body:JSON.stringify(bye?{sid:s,bye:true}:(function(){var d={sid:s,path:location.pathname,host:location.hostname,src:src,ret:ret,pages:pages};if(ct)d.curator=ct;return d;})()),
+      keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(e){}
+}
+ping(false);
+setInterval(function(){ping(false);},15000);
+window.addEventListener("pagehide",function(){ping(true);});
+document.addEventListener("click",function(e){
+  try{
+    var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;
+    if(!a)return;
+    var u;try{u=new URL(a.href);}catch(_){return;}
+    var h=u.hostname.toLowerCase(),n=null;
+    if(h.indexOf("patreon.")!==-1)n="patreon";
+    else if(h.indexOf("amazon.")!==-1||h==="amzn.to"||h==="amzn.com"||h.slice(-8)===".amzn.to")n="amazon";
+    if(!n)return;
+    if(typeof gtag==="function"){try{gtag("event","affiliate_click",{network:n,source_path:location.pathname});}catch(_){}}
+    fetch("https://pulse.voynichtimes.com/click",{method:"POST",headers:{"Content-Type":"text/plain"},body:JSON.stringify({network:n,path:location.pathname}),keepalive:true,mode:"cors"}).catch(function(){});
+  }catch(_){}
+},true);
+}catch(e){}})();
+</script>
+<script async src="https://www.clarity.ms/tag/zh69qnkdj1"></script></head>
+<body class="bg-gray-900 text-gray-100 min-h-screen flex flex-col">
+  <div id="background-image"></div>
+  <div class="overlay"></div>
+
+  <!-- Clean modern nav -->
+  <nav class="bg-gray-800/90 backdrop-blur-md p-4 sticky top-0 shadow z-50">
+    <div class="max-w-screen-2xl mx-auto flex justify-between items-center">
+      <a href="/" class="flex items-center gap-3 text-2xl font-bold hover:text-emerald-400 transition-colors"><picture><source srcset="/images/logo-round.webp" type="image/webp"><img src="/images/logo-round.png" alt="The Voynich Times logo" class="w-10 h-10 rounded-full shrink-0" width="40" height="40"></picture>The Voynich Times</a>
+
+      <div class="hidden md:flex items-center space-x-8 text-sm">
+        <a href="/" class="text-gray-300 hover:text-white transition-colors">Home</a>
+        <a href="/news.html" class="text-gray-300 hover:text-white transition-colors">News</a>
+        <a href="/features/" class="text-emerald-400 font-medium">Features</a>
+        <a href="/treasures/lost-and-found/" class="text-gray-300 hover:text-white transition-colors">Treasures: Lost & Found</a>
+        <a href="/treasures/hidden/" class="text-gray-300 hover:text-white transition-colors">Treasures: Hidden</a>
+        <a href="/collector/" class="text-gray-300 hover:text-white transition-colors">The Collector</a>
+        <a href="/database.html" class="text-gray-300 hover:text-white transition-colors">Full Database</a>
+        <a href="/wunderkammer/" class="text-gray-300 hover:text-white transition-colors">Wunderkammer</a>
+      </div>
+    </div>
+  </nav>
+
+    <article class="max-w-6xl mx-auto p-6 flex-1 w-full">
+    <p class="text-sm mb-4"><a href="/features/" class="text-emerald-400 hover:text-emerald-300">← Features</a></p>
+    <header class="mb-8 max-w-3xl">
+      <p class="text-emerald-400 font-mono text-sm mb-3">The Voynich Manuscript · Part 1</p>
+      <h1 class="text-4xl md:text-5xl font-bold tracking-tight leading-tight">A Book Nobody Could Read</h1>
+      <p class="text-xl mt-4 text-emerald-300">In 1912, Wilfrid Voynich bought a book nobody could read.</p>
+      <div class="vt-share" data-vt-share></div>
+    </header>
+    <div class="article-body article-card max-w-3xl">
+      <div class="content-note">Part 1 of our investigation of the Voynich Manuscript, Beinecke MS 408. Claims carry confidence grades, and the sources are listed at the end.</div>
+<p>In 1912, Wilfrid Voynich bought a book nobody could read. The sale took place at the Villa Mondragone, a Jesuit house in the Alban Hills above Frascati, outside Rome. The Jesuits were selling manuscripts from the Collegio Romano&#x27;s collection to raise funds, and Voynich bought a group of them, not just the one.<sup><a href="#note-1" id="ref-1">1</a></sup> Voynich was born Michał Wojnicz in Poland. By 1912 he was a rare-book dealer in London, and he had been in the trade long enough to know an unusual object when he saw one.</p>
+<p>The book was a small vellum codex. About 102 folios survive, bound in eighteen quires — a quire is a gathering of folded sheets, the unit a book is sewn from. It is written throughout in a script no one recognized. The paintings show plants that match no known species, diagrams of stars, small naked figures standing in green water, and fold-out cosmological diagrams. The last section is pages of short paragraphs marked with stars, usually called the recipes.<sup><a href="#note-2" id="ref-2">2</a></sup> A letter was tucked inside it.</p>
+<figure class="article-figure"><img src="images/ms408-f9r.jpg" alt="Folio 9r of the Voynich Manuscript, a herbal page with a painted plant and text in the unknown script" width="1200" height="1667" loading="lazy"><figcaption>Folio 9r, a herbal page of the Voynich Manuscript (Beinecke MS 408). Beinecke Rare Book and Manuscript Library, Yale University.</figcaption></figure>
+<p>The letter was written in Prague and dated 19 August 1665. The writer was Joannes Marcus Marci — Jan Marek Marci, rector of Charles University and a physician — and he wrote to Athanasius Kircher, the Jesuit scholar at the Collegio Romano in Rome.<sup><a href="#note-3" id="ref-3">3</a></sup> Marci told Kircher the book had been left to him by an intimate friend. The friend had once sent Kircher a copied sample of the script and asked his opinion. He had refused to part with the book itself, and he had worked at deciphering it for the rest of his life, without success.</p>
+<p>Then Marci passed on what a Dr. Raphael had once told him:</p>
+<blockquote class="article-quote"><p>&quot;the said book belonged to Emperor Rudolph and that he presented 600 ducats to the messenger who brought him the book. He, Raphael, thought that the author was Roger Bacon the Englishman. I suspend my judgement on the matter.&quot;<sup><a href="#note-4" id="ref-4">4</a></sup></p></blockquote>
+<p>That short paragraph is the whole of the Rudolf story, and it is the only form the story has ever taken. Raphael told it to Marci. Marci wrote it to Kircher. Marci said in the same letter that he suspended his judgement on it, and the record gives us no reason to do better than Marci did. The letter itself is genuine; it was still with the book when Voynich bought it in 1912. But a genuine letter does not prove the claims inside it. What the letter proves is narrower, and it is enough: in 1665 a learned man in Prague had an unreadable book, and he sent it to Kircher because Kircher was the man most likely to read it.</p>
+<p>The intimate friend was Georg Baresch, an alchemist in Prague. His part of the record is shorter. In 1639, Baresch wrote to Kircher about a &quot;Sphynx&quot; that had been taking up space in his library for years. It is the earliest surviving mention in Baresch&#x27;s own hand.<sup><a href="#note-5" id="ref-5">5</a></sup> Baresch had sent Kircher samples of the script once before, in 1637, under cover of a letter from Theodor Moretus, asking for help. Whether Kircher answered is not known. Baresch would not part with the book while he lived. When he died, it passed to Marci.</p>
+<p>On the first folio, in a faded hand, someone wrote &quot;Jacobj à Tepenece.&quot; The standard reading of that signature is Jakub Hořčický z Tepence, a chemist at the court of Rudolf II in Prague, who died in 1622.<sup><a href="#note-6" id="ref-6">6</a></sup> The identification is probable. It is not proven, and a name on a first page is not a record of ownership. What it does is put a man from Rudolf&#x27;s Prague on the book&#x27;s first page. It does not put the book in Rudolf&#x27;s hands.</p>
+<figure class="article-figure"><img src="images/ms408-f1r.jpg" alt="Folio 1r of the Voynich Manuscript, the first page, in the unknown script" width="1200" height="1521" loading="lazy"><figcaption>Folio 1r, the first page of the Voynich Manuscript (Beinecke MS 408). The faded signature is in the bottom margin. Beinecke Rare Book and Manuscript Library, Yale University.</figcaption></figure>
+<p>The vellum was tested in 2009. Greg Hodgins at the University of Arizona took four samples and ran them through an accelerator mass spectrometer, the instrument used for radiocarbon dating. The results, reported in February 2011, dated the calfskin to 1404–1438, at 95% confidence.<sup><a href="#note-7" id="ref-7">7</a></sup> That date cleared one suspect. Voynich did not forge the book on new vellum; the skin was already about five hundred years old when he bought it.</p>
+<p>What the date does not do is date the writing. Radiocarbon dates the calf, not the pen. Old vellum can carry new ink, so the test leaves the question of when the book was written open. The McCrone laboratory in Illinois examined the materials and found the pigments consistent with a medieval European book. One point in the record needs correcting. Newspapers and later writers repeated a claim that McCrone had shown the ink went onto the vellum soon after the vellum was made. The McCrone material available to us does not support that claim. The full report is not public, so the absence of an ink-timing statement is probable, not proven.<sup><a href="#note-8" id="ref-8">8</a></sup></p>
+<p>Between 1438 and 1639, we have found no surviving record of it. It appears in Baresch&#x27;s letters in 1639 already old and unreadable, and where it spent the two hundred years before that is not documented anywhere we have found.</p>
+<p>This much is certain. The vellum dates to the early fifteenth century. The book was in Prague by 1639, in Baresch&#x27;s library. Marci sent it to Kircher in Rome in 1665. It was at the Villa Mondragone in 1912, among the Jesuit manuscripts Voynich bought, and it went with him to London and took his name. In 1969 the bookseller Hans P. Kraus gave it to Yale&#x27;s Beinecke Library, where it is now MS 408.<sup><a href="#note-9" id="ref-9">9</a></sup></p>
+<p>It was unread in 1639. It is unread now. The parts that follow take up the claims made about it, one at a time.</p>
+      <h2>Sources</h2>
+      <ol class="sources">
+<li id="note-1">Wilfrid Voynich purchased the manuscript in 1912 from the Society of Jesus at the Villa Mondragone, Frascati; the standard account holds the Jesuits were selling manuscripts from the Collegio Romano library to raise funds. The sale was one of a group of manuscripts, not a single-book transaction. <a href="#ref-1" aria-label="Back to text">↩</a></li>
+<li id="note-2">Beinecke MS 408: ~102 surviving folios in 18 quires (some leaves lost; the foliation skips), sections commonly described as herbal, astronomical, biological/balneological, cosmological, pharmaceutical, and recipes. The manuscript is digitized in full by Yale: <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006131">Beinecke MS 408</a>. <a href="#ref-2" aria-label="Back to text">↩</a></li>
+<li id="note-3">Marci&#x27;s cover letter to Kircher, in Latin, dated 19 August <strong>1665</strong>. The year is settled, proven at published-palaeography level: the letter (Beinecke MS 408A) is scribal in body with Marci&#x27;s signature only, the final digit reads as a 5 against the same scribe&#x27;s September 1665 letter, and Kinner&#x27;s letter of 4 January 1666 already treats the book as sent — an August 1666 date is impossible. The older 1666 reading, and the story that Marci himself altered the final digit from &quot;5&quot; to &quot;6,&quot; trace to Hans P. Kraus&#x27;s catalogue, repeated by Tiltman without argument, and are ruled out. The letter was still with the book when Voynich acquired it in 1912. <a href="#ref-3" aria-label="Back to text">↩</a></li>
+<li id="note-4">Philip Neal&#x27;s English translation of the Marci letter, via Cipher Mysteries (ciphermysteries.com). Dr. Raphael = Raphael Mnishovsky (Raphael Sobiehrd-Mnishovsky), Czech tutor to Ferdinand III. <a href="#ref-4" aria-label="Back to text">↩</a></li>
+<li id="note-5">Baresch&#x27;s 1639 letter to Kircher (APUG 557, fol. 353) is the earliest confirmed mention of the manuscript in his own hand. The approach began earlier: copied extracts sent once, in 1637, under cover of Theodor Moretus&#x27;s letter — covering letter and extracts both lost, known from the surviving 1639 letters that answer them. On his death the book passed to his friend Marci. Whether Kircher replied is not known. <a href="#ref-5" aria-label="Back to text">↩</a></li>
+<li id="note-6">Folio 1r signature &quot;Jacobj à Tepenece,&quot; standardly identified as Jakub Hořčický z Tepence (Jacobus Horcicky de Tepenec), d. 1622, chemist at Rudolf II&#x27;s Prague court. Identification: accepted reading, graded probable. <a href="#ref-6" aria-label="Back to text">↩</a></li>
+<li id="note-7">Radiocarbon dating, University of Arizona (Greg Hodgins), samples taken 2009, results reported February 2011: vellum 1404–1438, 95% confidence. The result rules out a forgery on new vellum; it does not date the ink or the writing. <a href="#ref-7" aria-label="Back to text">↩</a></li>
+<li id="note-8">McCrone Associates, Westmont, Illinois: pigments consistent with medieval European materials. Widely repeated press claims that McCrone showed the ink was applied soon after the vellum was made are not supported by the McCrone material available to us. The full report is not public; the absence of an ink-timing statement is probable, not proven. <a href="#ref-8" aria-label="Back to text">↩</a></li>
+<li id="note-9">Hans P. Kraus donated the manuscript to Yale&#x27;s Beinecke Rare Book &amp; Manuscript Library in 1969; shelfmark MS 408. <a href="#ref-9" aria-label="Back to text">↩</a></li>
+      </ol>
+      <section class="yale-viewer" aria-label="The Voynich Manuscript at Yale">
+        <h2>The manuscript</h2>
+        <div class="uv" id="yale-uv"></div>
+        <p class="viewer-credit">Cipher manuscript (Voynich manuscript), Beinecke MS 408, digitized by Yale. Beinecke Rare Book and Manuscript Library, Yale University. <a href="https://collections.library.yale.edu/catalog/2002046?child_oid=1006131">View it in Yale Digital Collections</a>.</p>
+      </section>
+      <script>
+      (function () {
+        var el = document.getElementById('yale-uv'), started = false;
+        function load() {
+          if (started) return; started = true;
+          var css = document.createElement('link');
+          css.rel = 'stylesheet';
+          css.href = 'https://cdn.jsdelivr.net/npm/universalviewer@4.0.0/dist/uv.css';
+          document.head.appendChild(css);
+          var js = document.createElement('script');
+          js.src = 'https://cdn.jsdelivr.net/npm/universalviewer@4.0.0/dist/umd/UV.js';
+          js.onload = function () {
+            UV.init('yale-uv', { manifest: 'https://collections.library.yale.edu/manifests/2002046', embedded: true });
+          };
+          document.body.appendChild(js);
+        }
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (entries, obs) {
+            if (entries[0].isIntersecting) { obs.disconnect(); load(); }
+          }, { rootMargin: '600px' }).observe(el);
+        } else { load(); }
+      })();
+      </script>
+    </div>
+
+    <div class="vt-share vt-share--end" data-vt-share></div>
+  </article>
+  <footer class="mt-auto py-8 text-center text-sm text-gray-400 border-t border-gray-700">
+    <div class="max-w-screen-2xl mx-auto px-6"><p>As an Amazon Associate I earn from qualifying purchases.</p></div>
+  </footer>
+</body>
+</html>
