@@ -20,3 +20,8 @@
 - [Kooba Cola Museum](https://voynichtimes.com/features/kooba-cola-museum/): A museum for a soda that barely existed — the catalog, gallery, and story of Kooba Cola (1940–41).
 - [Mystery & Puzzle History](https://voynichtimes.com/features/mystery-puzzle-history/): The history of mystery games and puzzles.
 - [Poe and The Gold-Bug](https://voynichtimes.com/features/poe-gold-bug/): Edgar Allan Poe, "The Gold-Bug," and the cipher tale that started a genre.
+
+## Wunderkammer
+
+- [Wunderkammer](https://voynichtimes.com/wunderkammer/): The cabinet.
+- [Medieval Manuscripts](https://voynichtimes.com/wunderkammer/medieval-manuscripts/): 149 medieval manuscripts in 13 shelves: herbals, bestiaries, medical books, astrology, alchemy, and Beinecke MS 408, with dates, places, repositories, and sources.
