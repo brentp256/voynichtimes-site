@@ -26,4 +26,7 @@
 - [Wunderkammer](https://voynichtimes.com/wunderkammer/): The cabinets of curiosities: Medieval Manuscripts, Real Treasures, and Mermaids.
 - [Medieval Manuscripts](https://voynichtimes.com/wunderkammer/medieval-manuscripts/): 149 medieval manuscript records: herbals, bestiaries, medical books, astrology, alchemy, and Beinecke MS 408, with dates, places, repositories, and sources.
 - [Real Treasures](https://voynichtimes.com/wunderkammer/real-treasures/): Real treasures that history lost: Oak Island, the 1715 Plate Fleet, and the missing Fabergé Imperial eggs.
+- [Oak Island](https://voynichtimes.com/wunderkammer/real-treasures/tre0001/): Story, evidence, map, timeline, and sources.
+- [The 1715 Plate Fleet](https://voynichtimes.com/wunderkammer/real-treasures/tre0002/): Story, evidence, map, timeline, and sources.
+- [The Missing Fabergé Imperial Eggs](https://voynichtimes.com/wunderkammer/real-treasures/tre0003/): Story, evidence, map, timeline, and sources.
 - [Mermaids](https://voynichtimes.com/wunderkammer/mermaids/): 36 mermaid records: sightings filed as reports, fakes and specimens, museum objects, art and books, and places, with dates, places, people, and sources.
