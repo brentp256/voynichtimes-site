@@ -6,4 +6,7 @@
 # serving; anything else gets the 404 page with a true 404 status.
 /treasures/lost-and-found/ /wunderkammer/real-treasures/ 301
 /treasures/lost-and-found /wunderkammer/real-treasures/ 301
+# Part 1 moved under its record (Brent 2026-12-11: MED0001 is the Voynich home).
+/features/voynich-manuscript-part-1/ /wunderkammer/medieval-manuscripts/med0001/part-1/ 301
+/features/voynich-manuscript-part-1 /wunderkammer/medieval-manuscripts/med0001/part-1/ 301
 /* /404.html 404
