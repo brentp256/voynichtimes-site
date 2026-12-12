@@ -53,7 +53,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://voynichtimes.com/wunderkammer/real-treasures/</loc></url>
   <url><loc>https://voynichtimes.com/treasures/hidden/</loc></url>
   <url><loc>https://voynichtimes.com/treasures/the-secret/</loc></url>
   <url><loc>https://voynichtimes.com/chicago-casque-dossier/</loc></url>
@@ -406,6 +405,7 @@
   <url><loc>https://voynichtimes.com/catalog/series/you-are-the-detective/</loc></url>
   <url><loc>https://voynichtimes.com/catalog/series/young-adult-novel/</loc></url>
   <url><loc>https://voynichtimes.com/wunderkammer/</loc><lastmod>2026-12-11</lastmod><priority>0.95</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/real-treasures/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
   <url><loc>https://voynichtimes.com/wunderkammer/medieval-manuscripts/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
   <url><loc>https://voynichtimes.com/wunderkammer/medieval-manuscripts/shelves/herbals/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
   <url><loc>https://voynichtimes.com/wunderkammer/medieval-manuscripts/shelves/bestiaries/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
@@ -566,4 +566,46 @@
   <url><loc>https://voynichtimes.com/wunderkammer/medieval-manuscripts/med0147/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
   <url><loc>https://voynichtimes.com/wunderkammer/medieval-manuscripts/med0148/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
   <url><loc>https://voynichtimes.com/wunderkammer/medieval-manuscripts/med0149/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/</loc><lastmod>2026-12-11</lastmod><priority>0.9</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/shelves/sightings/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/shelves/fakes-and-specimens/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/shelves/museums-and-objects/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/shelves/art-and-books/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/shelves/places/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0001/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0002/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0003/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0004/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0005/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0006/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0007/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0008/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0009/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0010/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0011/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0012/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0013/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0014/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0015/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0016/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0017/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0018/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0019/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0020/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0021/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0022/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0023/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0024/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0025/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0026/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0027/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0028/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0029/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0030/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0031/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0032/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0033/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0034/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0035/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://voynichtimes.com/wunderkammer/mermaids/mer0036/</loc><lastmod>2026-12-11</lastmod><priority>0.7</priority></url>
 </urlset>
