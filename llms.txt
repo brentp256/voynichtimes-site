@@ -1,10 +1,10 @@
 # The Voynich Times
 
-> The Voynich Times covers the Voynich manuscript, uncracked ciphers, real treasure hunts like The Secret, and the mystery-puzzle hobby — news, features, and a daily cabinet of curiosities.
+> The Voynich Times covers the Voynich manuscript, uncracked ciphers, real treasure hunts like The Secret, and the mystery-puzzle hobby — news, features, and the Wunderkammer, its cabinets of curiosities.
 
 ## Start here
 
-- [The Voynich Times](https://voynichtimes.com/): The front page — the latest stories and the daily cabinet of curiosities.
+- [The Voynich Times](https://voynichtimes.com/): The front page — the latest stories.
 - [News](https://voynichtimes.com/news): News coverage of the Voynich manuscript, ciphers, treasure hunts, and the puzzle hobby.
 
 ## The catalog
@@ -23,5 +23,6 @@
 
 ## Wunderkammer
 
-- [Wunderkammer](https://voynichtimes.com/wunderkammer/): The cabinet.
-- [Medieval Manuscripts](https://voynichtimes.com/wunderkammer/medieval-manuscripts/): 149 medieval manuscripts in 13 shelves: herbals, bestiaries, medical books, astrology, alchemy, and Beinecke MS 408, with dates, places, repositories, and sources.
+- [Wunderkammer](https://voynichtimes.com/wunderkammer/): The cabinets of curiosities: Medieval Manuscripts and Real Treasures.
+- [Medieval Manuscripts](https://voynichtimes.com/wunderkammer/medieval-manuscripts/): 149 medieval manuscript records: herbals, bestiaries, medical books, astrology, alchemy, and Beinecke MS 408, with dates, places, repositories, and sources.
+- [Real Treasures](https://voynichtimes.com/wunderkammer/real-treasures/): Real treasures that history lost: Oak Island, the 1715 Plate Fleet, and the missing Fabergé Imperial eggs.

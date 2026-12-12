@@ -4,4 +4,6 @@
 # Real 404s (Metrics Backstage Audit #2, approved 2026-11-20): static
 # assets match before redirect rules, so every real page keeps
 # serving; anything else gets the 404 page with a true 404 status.
+/treasures/lost-and-found/ /wunderkammer/real-treasures/ 301
+/treasures/lost-and-found /wunderkammer/real-treasures/ 301
 /* /404.html 404
