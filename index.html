@@ -180,9 +180,15 @@ document.addEventListener("click",function(e){
     </aside>
 
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-16">
-      <!-- Recent Products -->
+      <!-- Upcoming / Recent Products -->
       <div>
-        <h2 class="text-2xl font-semibold mb-4 flex items-center gap-2">
+        <div id="upcoming-products-block" class="hidden">
+          <h2 class="text-2xl font-semibold mb-4 flex items-center gap-2">
+            <span>📅</span> Upcoming Products
+          </h2>
+          <div id="upcoming-products" class="space-y-3"></div>
+        </div>
+        <h2 id="recent-products-heading" class="text-2xl font-semibold mb-4 flex items-center gap-2">
           <span>🧪</span> Recent Products
         </h2>
         <div id="recent-products" class="space-y-3"></div>
@@ -279,20 +285,50 @@ document.addEventListener("click",function(e){
           loadCSV(newsCSV)
         ]);
 
-        // Recent Products - newest first, now 18 items
-        const recentProducts = [...products].sort(dateSorter).slice(0, 18);
-        const prodContainer = document.getElementById('recent-products');
-        recentProducts.forEach(item => {
-          const div = document.createElement('div');
-          div.className = 'product-card p-4 rounded-2xl text-sm';
-          div.innerHTML = `
-            <a href="${item.URL || '#'}" target="_blank" rel="noopener" class="block font-medium hover:text-emerald-300">
-              ${item.Product || 'Untitled'}
-            </a>
-            <div class="card-date">(${item.Date || ''})</div>
-          `;
-          prodContainer.appendChild(div);
-        });
+        // Upcoming / Recent Products, split at today (the visitor's date).
+        // Only exact MM/DD/YYYY dates count: a blank or imprecise Date
+        // ("Spring 2027") is never turned into a day it does not state.
+        const parseProductDate = (str) => {
+          const m = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec((str || '').trim());
+          if (!m) return null;
+          const date = new Date(Number(m[3]), Number(m[1]) - 1, Number(m[2]));
+          return (date.getMonth() === Number(m[1]) - 1 && date.getDate() === Number(m[2])) ? date : null;
+        };
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const datedProducts = products
+          .map(item => ({ item, date: parseProductDate(item.Date) }))
+          .filter(entry => entry.date && entry.item.Product);
+        // Upcoming soonest first, up to 9; Recent newest first fills the
+        // column to 18 cards, the count it carried before the split.
+        const upcomingProducts = datedProducts
+          .filter(entry => entry.date > today)
+          .sort((a, b) => a.date - b.date)
+          .slice(0, 9);
+        const recentProducts = datedProducts
+          .filter(entry => entry.date <= today)
+          .sort((a, b) => b.date - a.date)
+          .slice(0, 18 - upcomingProducts.length);
+        const addProductCards = (containerId, entries) => {
+          const container = document.getElementById(containerId);
+          entries.forEach(({ item }) => {
+            const div = document.createElement('div');
+            div.className = 'product-card p-4 rounded-2xl text-sm';
+            div.innerHTML = `
+              <a href="${item.URL || '#'}" target="_blank" rel="noopener" class="block font-medium hover:text-emerald-300">
+                ${item.Product || 'Untitled'}
+              </a>
+              <div class="card-date">(${item.Date || ''})</div>
+            `;
+            container.appendChild(div);
+          });
+        };
+        if (upcomingProducts.length) {
+          document.getElementById('upcoming-products-block').classList.remove('hidden');
+          document.getElementById('recent-products-heading').style.marginTop = '2.5rem';
+          addProductCards('upcoming-products', upcomingProducts);
+        }
+        addProductCards('recent-products', recentProducts);
 
         // Latest News - newest first, now 18 items
         const recentNews = [...newsData].sort(dateSorter).slice(0, 18);
