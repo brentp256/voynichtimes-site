@@ -5,8 +5,15 @@
 <link>https://voynichtimes.com/</link>
 <description>The Voynich Times covers the Voynich manuscript, uncracked ciphers, real treasure hunts like The Secret, and the mystery-puzzle hobby — news, features, and a daily cabinet of curiosities.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
 <atom:link href="https://voynichtimes.com/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>A book nobody could read! Chapter 1 of our Voynich investigation is up (the map leaves the gaps as gaps)</title>
+<link>https://voynichtimes.com/wunderkammer/medieval-manuscripts/med0001/part-1/</link>
+<guid isPermaLink="true">https://voynichtimes.com/wunderkammer/medieval-manuscripts/med0001/part-1/</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<description>The Voynich Manuscript in date order: calfskin dated 1404 to 1438, Prague, Marci's 1665 letter, the hidden Jesuit collection, and Wilfrid Voynich's secret 1912 purchase. Map, 50-row timeline, Yale manuscript, Wilfrid's 1921 paper, and footnotes on the claims. Proven, probable, possible, and guess are labeled as we go.</description>
+</item>
 <item>
 <title>Key Enigma's Backrooms map had an expansion we were missing! The Other Rooms pop-up is in the database now</title>
 <link>https://www.kickstarter.com/projects/keyenigma/backrooms-map-liminal-horror-creepypasta-escape-game</link>
@@ -174,13 +181,6 @@
 <guid isPermaLink="true">https://deadboltmysterysociety.com</guid>
 <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
 <description>Deadbolt Mystery Society announced Nigma November on November 4: a month-long run of puzzles and giveaways through November. The challenges run on the company's social channels — the first is live now on its Facebook and Instagram and is dungeon-themed, with more to follow through the month. Follow along at facebook.com/deadboltmysterysociety and instagram.com/deadboltmysterysociety.</description>
-</item>
-<item>
-<title>New! Scarlet Envelope's Santa's Code Machine lands on its website — crack Santa's Code, then encrypt a secret message of your own!</title>
-<link>https://www.scarletenvelope.ca/christmas/p/codemachine</link>
-<guid isPermaLink="true">https://www.scarletenvelope.ca/christmas/p/codemachine</guid>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-<description>Scarlet Envelope's folded Christmas puzzle card Santa's Code Machine is now available on the company's website, announced November 3 in its Newsletter X. Players sneak into Santa's toy factory while he snoozes and solve six puzzles (difficulty 3/5, about 40 minutes) to decrypt Santa's Code — then use that code to encrypt their own secret message before gifting the card, which comes with a red envelope and a cheat card. It is CA$14.00, marked down from CA$15.00, and the company says last year's inventory is very limited.</description>
 </item>
 </channel>
 </rss>
