@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('vt-theme')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="The Voynich Manuscript in date order: calfskin dated 1404 to 1438, Prague, Marci's 1665 letter, the hidden Jesuit collection, and the secret 1912 sale.">
   <title>The Voynich Manuscript, Part 1: A Book Nobody Could Read | The Voynich Times</title>
@@ -289,6 +290,37 @@
       .further-reading { margin-top: 2.5rem; } .further-reading ul { padding-left: 1.2rem; } .further-reading li { margin-bottom: .8rem; } .further-reading .disclosure { color: #9ca3af; font-size: 0.9rem; }
       .letter-translation { margin: 1.5rem 0 2rem; } .letter-translation summary { cursor: pointer; color: #6ee7b7; font-weight: 600; } .letter-translation .article-quote { margin: 1rem 0; }
       .paper-embed { margin-top: 2.5rem; } .paper-embed button { background: none; border: 1px solid #34d399; border-radius: .5rem; color: #6ee7b7; padding: .6rem 1rem; cursor: pointer; font-size: 1rem; } .paper-embed iframe { width: 100%; height: clamp(480px, 72vh, 640px); border: 1px solid #4b5563; border-radius: .75rem; background: #111827; margin-top: 1rem; }
+
+    /* Light parchment by default (Brent, 2026-12-16); dark only by reader toggle, never system settings. Same approach as Page 1. */
+    :root{color-scheme:light}
+    html[data-theme="dark"]{color-scheme:dark}
+    #theme-toggle{background:#fffaf0;color:#2b2114;border:1px solid #c9a86a;border-radius:20px;padding:5px 13px;font:14px Georgia,serif;cursor:pointer;flex:none;margin-left:1rem}
+    html[data-theme="dark"] #theme-toggle{background:#241c12;color:#ede3cf;border-color:#6b5a3e}
+    html:not([data-theme="dark"]) body{background-color:#f7f0dc;color:#2b2114}
+    html:not([data-theme="dark"]) #background-image,html:not([data-theme="dark"]) .overlay{display:none}
+    html:not([data-theme="dark"]) nav{background:rgba(255,250,240,.95);color:#2b2114;border-bottom:1px solid #c9a86a}
+    html:not([data-theme="dark"]) nav a{color:#3a2d1b}
+    html:not([data-theme="dark"]) nav a:hover{color:#14532d}
+    html:not([data-theme="dark"]) .text-emerald-400{color:#14532d}
+    html:not([data-theme="dark"]) a.text-emerald-400:hover{color:#166534}
+    html:not([data-theme="dark"]) .article-card{background:#fdf6e3;border-color:#c9a86a;color:#2b2114}
+    html:not([data-theme="dark"]) .article-body p.opening-head,html:not([data-theme="dark"]) .article-body h2,html:not([data-theme="dark"]) .article-body h3{color:#1f1609}
+    html:not([data-theme="dark"]) .tl-sofar h3,html:not([data-theme="dark"]) .vm-tl h3{color:#6b4d1c}
+    html:not([data-theme="dark"]) .article-body a{color:#14532d}
+    html:not([data-theme="dark"]) .article-body a:hover{color:#166534}
+    html:not([data-theme="dark"]) .article-figure figcaption,html:not([data-theme="dark"]) .yale-viewer .viewer-credit,html:not([data-theme="dark"]) .further-reading .disclosure{color:#5a4a33}
+    html:not([data-theme="dark"]) .content-note{background:#f3e7c8;border-color:#c9a86a;color:#4a3a24}
+    html:not([data-theme="dark"]) .article-quote{border-left-color:#14532d;background:rgba(20,83,45,.07);color:#2b2114}
+    html:not([data-theme="dark"]) .timeline li{border-left-color:#14532d}
+    html:not([data-theme="dark"]) .sources{color:#3a2d1b}
+    html:not([data-theme="dark"]) .letter-translation summary{color:#14532d}
+    html:not([data-theme="dark"]) .paper-embed button{border-color:#14532d;color:#14532d}
+    html:not([data-theme="dark"]) .yale-viewer #yale-uv,html:not([data-theme="dark"]) .paper-embed iframe{border-color:#c9a86a}
+    html:not([data-theme="dark"]) footer{color:#5a4a33;border-top-color:#c9a86a}
+    html:not([data-theme="dark"]) .vt-share--end{border-top-color:#c9a86a}
+    html:not([data-theme="dark"]) .vt-share__label{color:#14532d}
+    html:not([data-theme="dark"]) .vt-share__btn{border-color:#c9a86a;background:#fffaf0;color:#14532d}
+    html:not([data-theme="dark"]) .vt-share__btn:hover,html:not([data-theme="dark"]) .vt-share__btn:focus-visible{border-color:#14532d;background:#e8d5a8;color:#14532d}
   </style>
   <link rel="canonical" href="https://voynichtimes.com/wunderkammer/medieval-manuscripts/med0001/part-1/" />
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -385,6 +417,7 @@ document.addEventListener("click",function(e){
         <a href="/database.html" class="text-gray-300 hover:text-white transition-colors">Full Database</a>
         <a href="/wunderkammer/" class="text-emerald-400 font-medium">Wunderkammer</a>
       </div>
+      <button id="theme-toggle" type="button" aria-label="Switch color theme">Dark</button>
     </div>
   </nav>
 
@@ -799,6 +832,13 @@ Laboratory tests. McCrone's 2009 materials work is in note 5, and the radiocarbo
    if(target){e.preventDefault();history.pushState(null,'','#'+id);target.scrollIntoView({block:'center'});target.focus({preventScroll:true});}
   }
  });
+})();
+</script>
+<script>
+(function(){var b=document.getElementById('theme-toggle');if(!b)return;
+function set(t){document.documentElement.dataset.theme=t;b.textContent=t==='dark'?'Light':'Dark';}
+set(document.documentElement.dataset.theme==='dark'?'dark':'light');
+b.onclick=function(){var t=document.documentElement.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('vt-theme',t)}catch(e){}set(t);};
 })();
 </script>
 </body>
