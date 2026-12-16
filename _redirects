@@ -9,4 +9,13 @@
 # Part 1 moved under its record (Brent 2026-12-11: MED0001 is the Voynich home).
 /features/voynich-manuscript-part-1/ /wunderkammer/medieval-manuscripts/med0001/part-1/ 301
 /features/voynich-manuscript-part-1 /wunderkammer/medieval-manuscripts/med0001/part-1/ 301
+# Voynich short links for social posts (Brent, 2026-12-16). 302 so they can be repointed.
+/voynich /wunderkammer/medieval-manuscripts/med0001/ 302
+/voynich/ /wunderkammer/medieval-manuscripts/med0001/ 302
+/voynich1 /wunderkammer/medieval-manuscripts/med0001/part-1/ 302
+/voynich1/ /wunderkammer/medieval-manuscripts/med0001/part-1/ 302
+/voynichmap /wunderkammer/medieval-manuscripts/med0001/part-1/#vm-map 302
+/voynichmap/ /wunderkammer/medieval-manuscripts/med0001/part-1/#vm-map 302
+/voynichscan /wunderkammer/medieval-manuscripts/med0001/part-1/#yale-uv 302
+/voynichscan/ /wunderkammer/medieval-manuscripts/med0001/part-1/#yale-uv 302
 /* /404.html 404
