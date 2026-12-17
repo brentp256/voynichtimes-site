@@ -18,4 +18,7 @@
 /voynichmap/ /wunderkammer/medieval-manuscripts/med0001/part-1/#vm-map 302
 /voynichscan /wunderkammer/medieval-manuscripts/med0001/part-1/#yale-uv 302
 /voynichscan/ /wunderkammer/medieval-manuscripts/med0001/part-1/#yale-uv 302
+# The Secret short link (2026-12-17). 302 so it can be repointed.
+/secret /treasures/the-secret/ 302
+/secret/ /treasures/the-secret/ 302
 /* /404.html 404
