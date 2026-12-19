@@ -17,8 +17,8 @@ as it did for them: −8.46 and −14.59 against +25.97 observed (theirs:
 −8.91 and −3.39 against +18.43).
 
 Our sample is larger than theirs (209 accepted line pairs and 1,156 signs,
-against their 186 pairs and 949 signs), because one of their filters
-could not be replicated from the held data (see Limits). The effect is
+against their 186 pairs and 949 signs), because of a stack of
+transcription-reading choices in our parse (see Why the counts differ). The effect is
 present at their sample size's proportions and at ours, in the same
 direction, on all six bifolia, and it survives removing any one bifolium
 (worst case +17.92). Grade: the association is **probable** as a
@@ -122,13 +122,24 @@ Candidate generation matches: ZL marks 264 paragraph starts on the 21
 pages (243 interior), against the study's 262 candidate records counted
 across all quire-20 sides before filtering. The remaining gap — 209
 accepted pairs against their 186, and 1,156 signs against 949 — sits in
-the filters. Their corpus parse flags lines broken by an illustration or
-a gap, and drops those pairs; that flag is not present in the held ZL
-file and is the one stated filter not replicated here. Their corpus also
-parses some lines differently at the edges. The gap inflates our sample,
-not the effect: the raw shares land within a point or two of theirs in
-every band, and the score stays strongly positive under every control
-run here.
+how the transcription is read, not in any filter. An earlier version of
+this report attributed it to the study's illustration/gap line flag,
+said to be absent from the held ZL file; that was wrong. Astra (the
+Voynich Research project, alxbouchard) checked on Issue #19: the
+interruption marks (`<->` / `<~>`) occur on none of the 984 P0 lines on
+the 21 faces, so that filter changes zero pairs. Astra's reconstruction
+reaches exactly our totals through a stack of reading choices: joining
+pieces at weak commas (+145 sites), taking first bracket alternatives
+and ungrouping braces (+46), allowing a literal question mark where
+both sources agree (+11), and stripping apostrophes while keeping the
+numeric character at f105r.17.w11 (+5) — 209 pairs, 1,156 signs, 243 of
+them `p` or `f`. They froze SHA-256 digests of the predicted row lists
+before retrieving our CSVs; both digests match our `pairs.csv` and
+`sites.csv` exactly, and our own hash check agrees, so the two samples
+are the same rows, not just the same totals. The larger sample inflates
+our count, not the effect: the raw shares land within a point or two of
+theirs in every band, and the score stays strongly positive under every
+control run here.
 
 ## What was not retested
 

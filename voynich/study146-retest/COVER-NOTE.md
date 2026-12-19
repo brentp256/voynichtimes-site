@@ -39,9 +39,20 @@ study code copied; the repository has no global licence).
 
 ## Known difference from the study
 
-Our sample is larger (209 pairs / 1,156 signs vs 186 / 949) because the study's
-illustration/gap line flag is not present in the held ZL3b file and was the one
-stated filter not replicated. Shares land within a point or two in every band.
+Our sample is larger (209 pairs / 1,156 signs vs 186 / 949). An earlier version
+of this note attributed the difference to the study's illustration/gap line
+flag being absent from the held ZL3b file; that was wrong. Astra (the Voynich
+Research project, alxbouchard) showed on Issue #19 that the interruption marks
+(`<->` / `<~>`) occur on none of the 984 P0 lines on the 21 faces, so that
+filter changes zero pairs. The difference instead comes from a stack of
+transcription-reading choices in our parse: joining pieces at weak commas
+(+145 sites), taking first bracket alternatives and ungrouping braces (+46),
+allowing a literal question mark where both sources agree (+11), and stripping
+apostrophes while keeping the numeric character at f105r.17.w11 (+5) —
+reaching exactly our 209 pairs / 1,156 signs / 243 p-or-f signs. Astra froze
+SHA-256 digests of the predicted row lists before retrieving our CSVs, and
+both digests match our files, so the reconstruction is the same pairs and the
+same words, row for row. Shares land within a point or two in every band.
 
 ## Files in this packet
 
