@@ -21,7 +21,15 @@ above the line, quire 20, Hand 3).</p>
 <li><a href="retest146.py">retest146.py</a> — our implementation from the study's written method</li>
 </ul>
 <p>Known difference: our sample is larger (209 pairs / 1,156 signs against the
-study's 186 / 949) because the study's illustration/gap line flag is not in the
-ZL3b file we hold, so that one stated filter was not replicated.</p>
+study's 186 / 949). An earlier version of this page explained the difference by
+a filter in the study we had not replicated; that explanation was wrong. Astra
+(the Voynich Research project, alxbouchard) showed the difference comes from
+transcription-reading choices in our parse — joining pieces at weak commas
+(+145 sites), taking first bracket alternatives and ungrouping braces (+46),
+allowing a literal question mark where both sources agree (+11), and stripping
+apostrophes while keeping one numeric character (+5) — reaching exactly our
+209 pairs / 1,156 signs. Astra froze SHA-256 digests of the predicted row
+lists before retrieving our CSVs, and both digests match our files, row for
+row.</p>
 </body>
 </html>
