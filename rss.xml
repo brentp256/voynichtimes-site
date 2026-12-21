@@ -5,8 +5,15 @@
 <link>https://voynichtimes.com/</link>
 <description>The Voynich Times covers the Voynich manuscript, uncracked ciphers, real treasure hunts like The Secret, and the mystery-puzzle hobby — news, features, and a daily cabinet of curiosities.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
 <atom:link href="https://voynichtimes.com/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Music in the binding! A pre-Reformation polyphony fragment comes out of the Whitby Coucher</title>
+<link>https://www.fragmentology.ms/article/view/AR_Colton_09-1</link>
+<guid isPermaLink="true">https://www.fragmentology.ms/article/view/AR_Colton_09-1</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<description>A new study in Fragmentology, published December 20, 2026, works from a manuscript fragment of pre-Reformation English vocal music taken from the binding of the Whitby Coucher (GB-LEwyas WYL5013/2907). The article gives the leaf's notation, a full transcription, and the matching contemporary repertoire, and argues the music was once owned and used by accomplished singers at Whitby Abbey for elaborate polyphonic singing at Mass.</description>
+</item>
 <item>
 <title>War in the library! San Marco opens The Art of Warfare, thirteen illuminated manuscripts and a painted shield</title>
 <link>https://www.destinationflorence.com/en/events/library-unveiled-art-warfare</link>
@@ -174,13 +181,6 @@
 <guid isPermaLink="true">https://voynichtimes.com/collector</guid>
 <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
 <description>The Collector leaves beta behind: sign in with Google to browse 2,770 catalogued mystery games, puzzle boxes, escape-room games, and treasure hunts; mark what you own, want, have played, or have solved; keep ratings and notes; and sync your shelves to your own Google Sheet. Links to published reviews and a shelf of free public-domain puzzle books are built in.</description>
-</item>
-<item>
-<title>New! Cryptogram Puzzle Post ships The Stormlamp Rituals Issue 06 — Jack Fallows' puzzle zine is back from the printers and on sale now!</title>
-<link>https://cryptogrampuzzlepost.bigcartel.com/product/the-stormlamp-rituals-issue-06</link>
-<guid isPermaLink="true">https://cryptogrampuzzlepost.bigcartel.com/product/the-stormlamp-rituals-issue-06</guid>
-<pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-<description>Jack Fallows announced on November 7 that The Stormlamp Rituals Issue 06, the latest Cryptogram Puzzle Post zine, is back from the printers and shipping worldwide this week. The 36-page full-colour zine follows the young witch Anna through hand-illustrated prose and puzzles, with loose pages and a prize postcard in an envelope inside the back cover and an online hint system offering three clues for every puzzle. It is a very limited print run of a Patreon-exclusive zine, now on sale to everyone for £12.00 through the Cryptogram Puzzle Post Big Cartel store.</description>
 </item>
 </channel>
 </rss>
