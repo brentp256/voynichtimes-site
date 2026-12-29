@@ -298,41 +298,10 @@ document.addEventListener("click",function(e){
 </div>
 </div></main>
 <footer class="page-foot"><nav class="foot-nav" aria-label="Voynich Times site"><a href="/">Home</a><a href="/news.html">News</a><a href="/features/">Features</a><a href="/treasures/hidden/">Treasure Hunts</a><a href="/collector/">The Collector</a><a href="/database.html">Full Database</a><a href="/wunderkammer/">Wunderkammer</a></nav><p>As an Amazon Associate I earn from qualifying purchases.</p><p>v0428 — Updated April 28, 2026</p></footer>
-<script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
   
   <script>
-    // Tailwind script initialization
-    tailwind.config = { content: ["./**/*.html"] };
-
-    // Card styling (bubbles restored)
-    const style = document.createElement('style');
-    style.innerHTML = `
-      .news-pepper {
-        transition: all 0.3s ease;
-        background: rgba(31, 41, 55, 0.9);
-        border: 1px solid #4b5563;
-      }
-      .news-pepper:hover {
-        transform: scale(1.05) translateY(-4px);
-        border-color: #10b981;
-      }
-      .product-card {
-        transition: all 0.3s ease;
-        background: rgba(16, 185, 129, 0.15);
-        border: 1px solid #34d399;
-      }
-      .product-card:hover {
-        transform: scale(1.05) translateY(-4px);
-        border-color: #10b981;
-      }
-      .card-date {
-        font-size: 0.8rem;
-        color: #9ca3af;
-        margin-top: 4px;
-      }
-    `;
-    document.head.appendChild(style);
+    // Card styling lives in the page stylesheet (05 Amplified treatment).
 
     // Your exact Google Sheets URLs with cache-busting
     const productsCSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQvQIPJY_NAtPe1A9GUQkf5d1Jw6HoH79OMcTQMB20MtnlUv3DfRa_-Q_7nGTNt-gxnpQSCPuD5ZU7S/pub?gid=2126428328&single=true&output=csv";
