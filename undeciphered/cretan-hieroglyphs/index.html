@@ -3,48 +3,155 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cretan Hieroglyphs: Pictures in the Palace Accounts | The Voynich Times</title>
 <meta name="description" content="Before Linear A, the palaces of Crete kept records in pictures. The pictures are clear. The words are gone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f7f0dc;--ink:#2b2114;--head:#1f1609;--muted:#5a4a33;--line:#c9a86a;--chip:#fffaf0;--link:#14532d;--box:#e8d5a8}
-html[data-theme="dark"]{color-scheme:dark;--bg:#17130e;--ink:#ede3cf;--head:#fff7e6;--muted:#cbbfa5;--line:#6b5a3e;--chip:#241c12;--link:#8fd3a7;--box:#2c2214}
-body{background:var(--bg);color:var(--ink);font-family:Georgia,serif;margin:0;line-height:1.65}
-main{max-width:880px;margin:auto;padding:36px 20px 70px} h1{font-size:2.4rem;line-height:1.15;color:var(--head)}
-h2{font-size:1.8rem;color:var(--head);margin-top:2.4rem} a{color:var(--link)} sup a{text-decoration:none}
-.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:3px;font-size:.85rem;color:var(--ink)}
-.chip.on{background:#065f46;color:#fff;border-color:#065f46} .intro{font-size:1.12rem}
-figure{margin:1.6rem 0} .wrap{position:relative} .wrap img,figure img{width:100%;border-radius:12px;display:block}
-.region{position:absolute;border:3px dashed #a4161a;border-radius:8px;box-shadow:0 0 0 2px #fff8;pointer-events:none}
-.pin{position:absolute;z-index:2;width:28px;height:28px;border-radius:50%;background:#a4161a;color:#fff;font:700 15px sans-serif;display:flex;align-items:center;justify-content:center;border:2px solid #fff;transform:translate(-50%,-50%)}
-figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem} figcaption ol{margin:.4rem 0;padding-left:1.6rem} figcaption li{margin:.35rem 0} figcaption .credit{margin-top:.6rem}
-.box{background:var(--box);color:var(--ink);border:1px solid #8a6d3b;border-radius:8px;padding:16px 20px;margin:1.8rem 0}
-.box h3{margin:.1rem 0 .6rem;letter-spacing:.15em;font-size:.8rem;text-transform:uppercase;color:var(--muted)}
-.box li{margin:.3rem 0} .notes{font-size:.92rem;color:var(--ink);border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}
-#theme-toggle{float:right;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:5px 13px;font:14px Georgia,serif;cursor:pointer}
-.small{max-width:480px} @media(max-width:640px){h1{font-size:1.9rem} main{padding:22px 14px}}
 
-.word-pop{color:var(--link);font-style:italic;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.word-pop:focus-visible{outline:3px solid var(--link);outline-offset:2px}
-.index-links{background:var(--chip);border:1px solid var(--line);border-left:5px solid #065f46;border-radius:8px;padding:13px 17px;margin:1.4rem 0}
-.index-links p{margin:.2rem 0}.index-links .big{font-size:1.08rem;font-weight:700}
-details.shape-table{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:1rem 0 1.6rem}
-details.shape-table summary{cursor:pointer;font-weight:700;color:var(--head)}
-.shape-scroll{overflow-x:auto}.shape-scroll table{border-collapse:collapse;width:100%;min-width:330px;margin-top:12px}
-.shape-scroll th,.shape-scroll td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:middle}
-.shape-scroll img{width:76px;height:62px;object-fit:contain;background:#fff;border-radius:5px}
-#word-dialog{width:min(620px,calc(100vw - 28px));max-height:88vh;overflow:auto;border:1px solid #8a6d3b;border-radius:12px;background:#fffaf0;color:#2b2114;padding:0;box-shadow:0 18px 60px #0006}
-#word-dialog::backdrop{background:#1f160999}
-.word-card{padding:20px 22px 22px;font-family:Georgia,serif;line-height:1.5}
-.word-card h3{font-size:1.8rem;margin:0 44px .3rem 0;color:#1f1609}
-.word-close{float:right;border:1px solid #c9a86a;background:#fff;border-radius:50%;width:38px;height:38px;font-size:22px;cursor:pointer}
+:root{
+  --green:#4ecb71; --green-deep:#177245; --gold:#a37e22; --gold-bright:#c9a227;
+  --red:#b3352b; --stamp-red:#e08a80; --plate-cream:#f4ecd7; --plate-cream-2:#efe5cb;
+  --seal-blue:#2a4d8f; --ink:#1c1a15; --navy:#131c26; --paper:#fdfcf7;
+  --head:#f5f1e2; --body:#e6e0cb; --secondary:#cfccba; --muted:#b9b5a2; --note:#a9a58f;
+  --rule-strong:rgba(244,236,215,.7); --rule:rgba(244,236,215,.3); --rule-faint:rgba(244,236,215,.16);
+  --serif:'Source Serif 4',Georgia,serif; --fell:'IM Fell English',Georgia,serif;
+  --fellsc:'IM Fell English SC','IM Fell English',Georgia,serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{margin:0;padding:0}
+body{margin:0;background:#0c0e08;color:var(--body);font-family:var(--serif);line-height:1.6}
+/* --- the folio field: this page's own folio, f1r itself (Brent's settled pick, 2026-12-21: middle field — full-res page, whisper of blur, edge off — full-frame cover, shade 55%, no reading sheet) --- */
+.field{position:fixed;inset:0;z-index:-2;background:#0c0e08 url('assets/f1r-field-mid.jpg') center top/cover no-repeat}
+.field-shade{position:fixed;inset:0;z-index:-1;background:rgba(12,14,10,.55)}
+.page-wrap{max-width:1240px;margin:0 auto;padding:clamp(1.8rem,5vw,3.8rem) clamp(1rem,4vw,2.5rem) 0}
+/* --- the plate: the live site's real masthead artwork, amplified --- */
+.plate{max-width:1140px;margin:0 auto;background:var(--plate-cream);border:1px solid #6d5a26;
+  outline:3px double rgba(163,126,34,.55);outline-offset:-9px;box-shadow:0 18px 50px rgba(0,0,0,.5);
+  padding:clamp(1.6rem,4vw,2.8rem) clamp(1rem,3.5vw,2.4rem)}
+.plate img{display:block;width:100%;height:auto}
+.slogan{font-family:var(--fell);text-align:center;color:var(--green);
+  font-size:clamp(1.5rem,4vw,2.3rem);line-height:1.25;padding:2.1rem 1rem .4rem;margin:0}
+.stamp-row{display:flex;justify-content:center;padding:.9rem 1rem .2rem}
+.stamp{font-family:var(--mono);font-weight:600;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;
+  border:2px solid currentColor;padding:.45rem .7rem .5rem;white-space:nowrap}
+.stamp.red{color:var(--stamp-red);transform:rotate(3deg)}
+/* --- no reading sheet (Brent, 2026-12-21): the text sits directly on the shaded field --- */
+main{max-width:920px;margin:2.4rem auto 0;background:transparent;
+  border:none;border-top:4px solid var(--rule-strong);
+  padding:clamp(1.5rem,4vw,3rem) clamp(1.1rem,4vw,3.2rem) clamp(2rem,5vw,3.5rem)}
+.kicker{font-family:var(--mono);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin:0 0 1rem}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.5rem,6vw,3.7rem);line-height:1.05;color:var(--head);margin:.2rem 0 .6rem}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.7rem,4.2vw,2.4rem);line-height:1.15;color:var(--head);margin:2.2rem 0 .8rem}
+h3{font-family:var(--serif);font-weight:700;font-size:1.5rem;line-height:1.25;color:var(--head);margin:2.4rem 0 .7rem}
+p{font-size:1.13rem;line-height:1.72;margin:.9rem 0}
+.intro{font-size:1.24rem;line-height:1.65}
+a{color:var(--green)}
+a:hover{text-decoration:underline}
+sup a{text-decoration:none;font-family:var(--mono);font-size:.72em}
+.chip{display:inline-block;background:transparent;border:1px solid rgba(244,236,215,.35);border-radius:0;
+  padding:.35rem .6rem;margin:3px 2px;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--secondary)}
+.chip.on{background:transparent;color:var(--green);border-color:var(--green)}
+figure{margin:2rem 0}
+figure .wrap{position:relative}
+.wrap img,figure img{width:100%;border:1px solid rgba(244,236,215,.35);border-radius:0;display:block}
+.region{position:absolute;border:3px dashed var(--red);border-radius:0;box-shadow:0 0 0 2px rgba(0,0,0,.35);pointer-events:none}
+.pin{position:absolute;z-index:2;width:28px;height:28px;border-radius:0;background:var(--red);color:#fff;
+  font:600 14px var(--mono);display:flex;align-items:center;justify-content:center;border:2px solid var(--plate-cream);
+  transform:translate(-50%,-50%)}
+figcaption{color:var(--muted);font-size:.92rem;line-height:1.55;margin-top:.6rem}
+figcaption ol{margin:.4rem 0;padding-left:1.6rem}
+figcaption li{margin:.35rem 0}
+figcaption .credit{margin-top:.6rem;font-style:italic;color:var(--secondary)}
+figure.small{max-width:480px}
+/* --- "in numbers" box, derived from the ledger furniture --- */
+.box{background:rgba(244,236,215,.05);color:var(--body);border:1px solid rgba(244,236,215,.4);
+  border-top:4px solid var(--rule-strong);border-radius:0;padding:1.2rem 1.4rem 1.3rem;margin:2rem 0}
+.box h3{margin:0 0 .7rem;font-family:var(--mono);font-weight:600;letter-spacing:.18em;font-size:.8rem;
+  text-transform:uppercase;color:var(--green)}
+.box ul{list-style:none;margin:0;padding:0;counter-reset:num}
+.box li{margin:0;padding:.5rem 0;border-bottom:1px dotted rgba(244,236,215,.35);font-size:1.05rem;line-height:1.55;counter-increment:num}
+.box li:last-child{border-bottom:none}
+.box li::before{content:counter(num,decimal-leading-zero);font-family:var(--mono);font-weight:600;
+  font-size:.8rem;color:var(--green);margin-right:.8rem}
+/* --- index-links aside --- */
+.index-links{background:rgba(244,236,215,.05);border:1px solid rgba(244,236,215,.35);border-left:5px solid var(--green);
+  border-radius:0;padding:1rem 1.2rem;margin:1.6rem 0}
+.index-links p{margin:.25rem 0;font-size:1.02rem;line-height:1.55}
+.index-links .big{font-size:1.1rem;font-weight:700;color:var(--head)}
+/* --- shape table --- */
+details.shape-table{background:rgba(9,10,6,.35);border:1px solid rgba(244,236,215,.35);border-radius:0;
+  padding:1rem 1.2rem;margin:1.2rem 0 1.8rem}
+details.shape-table summary{cursor:pointer;font-weight:700;font-family:var(--serif);font-size:1.05rem;color:var(--head)}
+.shape-scroll{overflow-x:auto}
+.shape-scroll table{border-collapse:collapse;width:100%;min-width:330px;margin-top:12px}
+.shape-scroll th{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:600}
+.shape-scroll th,.shape-scroll td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:middle;font-size:.98rem}
+.shape-scroll img{width:76px;height:62px;object-fit:contain;background:#fff;border:1px solid rgba(244,236,215,.35);border-radius:0}
+/* --- sources / footnotes --- */
+.notes{font-size:.98rem;line-height:1.65;color:var(--secondary);border-top:4px solid var(--rule-strong);margin-top:3.5rem;padding-top:1.4rem}
+.notes h2{font-family:var(--fellsc);font-weight:400;font-size:1.3rem;letter-spacing:.1em;color:var(--head);
+  display:flex;align-items:center;gap:1rem;margin:0 0 1rem}
+.notes h2::after{content:"";flex:1;border-top:1px solid rgba(244,236,215,.45)}
+.notes ol{padding-left:1.8rem}
+.notes li{margin:.85rem 0}
+.notes li::marker{font-family:var(--mono);color:var(--green)}
+/* --- word popovers --- */
+.word-pop{color:var(--green);font-style:italic;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.word-pop:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+#word-dialog{width:min(620px,calc(100vw - 28px));max-height:88vh;overflow:auto;border:1px solid var(--gold);
+  border-radius:0;background:#101208;color:var(--body);padding:0;box-shadow:0 18px 60px rgba(0,0,0,.6)}
+#word-dialog::backdrop{background:rgba(6,7,4,.82)}
+.word-card{padding:20px 22px 22px;font-family:var(--serif);line-height:1.5}
+.word-card h3{font-size:1.8rem;margin:0 44px .3rem 0;color:var(--head)}
+.word-close{float:right;border:1px solid rgba(244,236,215,.4);background:transparent;color:var(--head);
+  border-radius:0;width:38px;height:38px;font-size:22px;cursor:pointer}
 .word-shapes{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
 .word-shape{width:96px;text-align:center;font-size:.86rem}
-.word-shape img{width:96px;height:88px;object-fit:contain;background:#fff;border:1px solid #c9a86a;border-radius:7px}
-.word-shape b{display:block;font-size:1.05rem}.word-small{font-size:.88rem;color:#5a4a33}
+.word-shape img{width:96px;height:88px;object-fit:contain;background:#fff;border:1px solid rgba(244,236,215,.35);border-radius:0}
+.word-shape b{display:block;font-size:1.05rem}
+.word-small{font-size:.88rem;color:var(--muted)}
 .word-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
-.word-actions a{background:#065f46;color:#fff;text-decoration:none;border-radius:20px;padding:7px 13px;font-weight:700}
-.word-actions a.secondary{background:#e8d5a8;color:#2b2114}
-@media(max-width:640px){.shape-scroll img{width:62px;height:54px}.shape-scroll th,.shape-scroll td{padding:5px 4px}.word-card{padding:16px}.word-shape{width:82px}.word-shape img{width:82px;height:78px}}
- figure{margin:1.4em auto;max-width:440px} figure img{width:100%;height:auto;display:block} figure.narrow{max-width:280px} figure.narrower{max-width:215px} figcaption{font-size:.86em;line-height:1.45;margin-top:.5em} .tl td{border-bottom:1px solid #ddd2b8;padding:.55em .6em;vertical-align:top;line-height:1.5} .tl tr.alt td{background:#f7f1de} .numbox{border-collapse:collapse;margin:1em 0} .numbox th,.numbox td{border:1px solid #d8cfb8;padding:.45em .7em;text-align:left;vertical-align:top} .numbox th{background:#f3ecd9}</style></head><body><main>
-<button id="theme-toggle" type="button" onclick="var h=document.documentElement;var d=h.getAttribute('data-theme')==='dark';h.setAttribute('data-theme',d?'light':'dark');this.textContent=d?'Dark':'Light'">Dark</button>
+.word-actions a{border:2px solid var(--green);color:var(--green);text-decoration:none;border-radius:0;
+  padding:.45rem .8rem .5rem;font-family:var(--fell);font-style:italic;font-size:1rem}
+.word-actions a.secondary{border-color:rgba(244,236,215,.4);color:var(--secondary)}
+/* --- footer strip + design note, as in the 05 mockup --- */
+.r5-foot{max-width:920px;margin:1.6rem auto 0;border-top:4px solid var(--rule-strong);padding:1rem .4rem 0;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem 2rem;
+  font-family:var(--fell);font-style:italic;font-size:.95rem;color:var(--muted)}
+.design-note{font-family:var(--fell);font-style:italic;font-size:.86rem;line-height:1.55;text-align:center;
+  max-width:900px;margin:0 auto;padding:1.1rem 1.25rem 2.6rem;color:var(--note)}
+.design-note .dn-label{font-family:var(--fellsc);font-style:normal;letter-spacing:.05em;color:var(--green)}
+@media(max-width:640px){
+  h1{font-size:2.2rem}
+  main{padding:1.3rem 1rem 2rem}
+  .shape-scroll img{width:62px;height:54px}
+  .shape-scroll th,.shape-scroll td{padding:5px 4px}
+  .word-card{padding:16px}
+  .word-shape{width:82px}
+  .word-shape img{width:82px;height:78px}
+}
+
+.lib-pointer{font-family:var(--mono);font-size:.85rem;color:var(--green);letter-spacing:.04em}
+.library{border-top:4px solid var(--rule-strong);margin-top:3.5rem;padding-top:1.4rem}
+.library h2{font-family:var(--fellsc);font-weight:400;display:flex;align-items:baseline;gap:1rem}
+.library h2::after{content:"";flex:1;border-top:1px solid rgba(244,236,215,.45)}
+.lib-intro{color:var(--secondary);line-height:1.65}
+.library-list{list-style:none;margin:1.5rem 0 0;padding:0}
+.library-list li{border-top:1px dotted rgba(244,236,215,.35);padding:1rem 0}
+.lib-kind{font-family:var(--mono);font-size:.78rem;color:var(--green);text-transform:uppercase;letter-spacing:.08em}
+.lib-note{color:var(--secondary);line-height:1.6;margin:.4rem 0}
+.lib-buy{display:inline-block;font-family:var(--mono);font-size:.8rem;color:var(--green);border:1px solid var(--green);padding:.25rem .6rem;text-decoration:none}
+ figure{margin:1.4em auto;max-width:440px} figure img{width:100%;height:auto;display:block} figure.narrow{max-width:280px} figure.narrower{max-width:215px} figcaption{font-size:.86em;line-height:1.45;margin-top:.5em} .tl td{border-bottom:1px solid #55503e;padding:.55em .6em;vertical-align:top;line-height:1.5} .tl tr.alt td{background:rgba(255,255,255,.045)} .numbox{border-collapse:collapse;margin:1em 0} .numbox th,.numbox td{border:1px solid #55503e;padding:.45em .7em;text-align:left;vertical-align:top} .numbox th{background:rgba(20,24,18,.6)}</style></head><body>
+<div class="field" style="background-image:url('/wunderkammer/img/field-folio.jpg')" aria-hidden="true"></div>
+<div class="field-shade" aria-hidden="true"></div>
+<div class="page-wrap">
+<header>
+  <div class="plate"><img src="/images/masthead.webp" alt="The Voynich Times masthead plate — the roundel seal and nameplate, Est. 2021" onerror="this.onerror=null;this.src='/images/masthead.jpg'"></div>
+  <p class="slogan">The Self-Proclaimed Leader in Mystery Puzzle News!</p>
+</header>
+<main>
+
 <p><span class="chip on">Draft for review</span> <span class="chip">Unlinked and unlisted</span></p>
 <h1>Cretan Hieroglyphs: Pictures in the Palace Accounts</h1>
 <p class="intro">Before Linear A, before Linear B, the palaces of Crete kept their records in pictures: a head, a hand, a plough, a double axe, pressed into sealstones and cut into bars of clay. The pictures are clear. The words behind them are gone.</p>
@@ -67,4 +174,8 @@ details.shape-table summary{cursor:pointer;font-weight:700;color:var(--head)}
 <p><strong>Cretan find spots</strong></p><iframe src="https://www.google.com/maps/d/embed?mid=1-l83gh1It36e0HzE_--5E72ACFjAIaw&ehbc=2E312F" width="100%" height="420" style="border:0" loading="lazy" title="Map: Cretan find spots"></iframe>
 <h2>Timeline</h2>
 <table class="tl" style="border-collapse:collapse;width:100%;font-size:.92em"><thead><tr><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Date</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Event</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Source</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Grade</th></tr></thead><tbody><tr><td style="white-space:nowrap">c. 2100–1700 BCE</td><td>Script in use on Crete, MM I–MM III, overlapping Linear A for most of its life. Date by Minoan ceramic chronology</td><td>CHIC (1996); Ferrara et al. (2021)</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">Late 1800s</td><td>Hieroglyphic documents begin reaching collections; the script is known to scholars by the end of the century</td><td>Karnava&#x27;s review of CHIC (1996), summarising the corpus history</td><td>documented</td></tr><tr><td style="white-space:nowrap">1909</td><td>Arthur Evans publishes the first sign inventory</td><td>Evans, <em>Scripta Minoa</em> I (1909)</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">1989</td><td>Olivier&#x27;s corpus summary: seals c. 150 documents / 307 groups / c. 832 signs; clay c. 120 documents / 274 groups / c. 723 signs</td><td>Olivier, corpus summary (1989)</td><td>documented</td></tr><tr><td style="white-space:nowrap">1996</td><td>CHIC, the standard corpus (Olivier &amp; Godart): 314 documents. The same summer, a major hieroglyphic archive is excavated at Petras, Siteia — after CHIC went to press</td><td>CHIC (1996); Karnava review (1996)</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">2021</td><td>Ferrara, Montecchi &amp; Valério reassess the sign list: fewer than 400 inscriptions in total, and scarcity itself is the obstacle to decipherment</td><td><em>Kadmos</em> 60 (2021)</td><td>documented</td></tr></tbody></table><div class="notes"><h2>Sources</h2><p>Olivier &amp; Godart, <em>CHIC</em> (1996). Olivier, in <em>Aegean Seals, Sealings, and Administration</em> (1990). Ferrara, Montecchi &amp; Valério, <em>Kadmos</em> 60 (2021). Tsipopoulou &amp; Hallager, <em>The Hieroglyphic Archive at Petras, Siteia</em> (2010). Evans, <em>Scripta Minoa</em> (1909, 1952).</p><h3>Notes</h3><ol><li id="fn-1">Jean-Pierre Olivier &amp; Louis Godart, <em>Corpus Hieroglyphicarum Inscriptionum Cretae</em> (CHIC) (Études Crétoises 31, 1996). The standard corpus: 314 documents, and the sign list this page follows.</li><li id="fn-2">Jean-Pierre Olivier, &quot;The Relationship between Inscriptions on Hieroglyphic Seals and those Written on Archival Documents,&quot; in Thomas G. Palaima (ed.), <em>Aegean Seals, Sealings, and Administration</em> (Aegaeum 5, 1990). The pre-CHIC summary this page quotes: about 150 seal and sealing documents, with 307 sign groups and about 832 signs; and about 120 clay inscriptions, with 274 sign groups and about 723 signs.</li><li id="fn-3">Ferrara, Montecchi &amp; Valério, <em>Kadmos</em> 60 (2021). The current reassessment of the corpus, at fewer than 400 inscriptions in all, and of which CHIC signs may be decoration, variants, or misreadings.</li><li id="fn-4">Metaxia Tsipopoulou &amp; Erik Hallager, <em>The Hieroglyphic Archive at Petras, Siteia</em> (Monographs of the Danish Institute at Athens 9, 2010). The publication of the archive found at Petras in 1996, just as CHIC went to press.</li></ol></div>
-</main><script>if(window.matchMedia&&false){}</script></body></html>
+</main>
+<footer class="r5-foot">
+  <span>The Voynich Times · Vol. V · No. 42</span>
+  <span>Sources at the foot of every page</span>
+</footer><script>if(window.matchMedia&&false){}</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cd373cd936784b28af2ee0f9f653cdeb"}'></script><!-- Cloudflare Pages Analytics --><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a71a4a403a0bfaf2',t:'MTc5ODU2Mjg4Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71a4a403a0bfaf2',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></div></body></html>

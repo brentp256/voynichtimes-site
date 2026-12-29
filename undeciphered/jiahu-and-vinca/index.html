@@ -3,58 +3,155 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Before Writing: Jiahu and Vinča | The Voynich Times</title>
 <meta name="description" content="Marks we cannot read, from a tortoise shell in a Chinese grave and a thousand Balkan pots.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f7f0dc;--ink:#2b2114;--head:#1f1609;--muted:#5a4a33;--line:#c9a86a;--chip:#fffaf0;--link:#14532d;--box:#e8d5a8}
-html[data-theme="dark"]{color-scheme:dark;--bg:#17130e;--ink:#ede3cf;--head:#fff7e6;--muted:#cbbfa5;--line:#6b5a3e;--chip:#241c12;--link:#8fd3a7;--box:#2c2214}
-body{background:var(--bg);color:var(--ink);font-family:Georgia,serif;margin:0;line-height:1.65}
-main{max-width:880px;margin:auto;padding:36px 20px 70px} h1{font-size:2.4rem;line-height:1.15;color:var(--head)}
-h2{font-size:1.8rem;color:var(--head);margin-top:2.4rem} a{color:var(--link)} sup a{text-decoration:none}
-.chip{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:3px;font-size:.85rem;color:var(--ink)}
-.chip.on{background:#065f46;color:#fff;border-color:#065f46} .intro{font-size:1.12rem}
-figure{margin:1.6rem 0} .wrap{position:relative} .wrap img,figure img{width:100%;border-radius:12px;display:block}
-.region{position:absolute;border:3px dashed #a4161a;border-radius:8px;box-shadow:0 0 0 2px #fff8;pointer-events:none}
-.pin{position:absolute;z-index:2;width:28px;height:28px;border-radius:50%;background:#a4161a;color:#fff;font:700 15px sans-serif;display:flex;align-items:center;justify-content:center;border:2px solid #fff;transform:translate(-50%,-50%)}
-figcaption{color:var(--muted);font-size:.9rem;margin-top:.5rem} figcaption ol{margin:.4rem 0;padding-left:1.6rem} figcaption li{margin:.35rem 0} figcaption .credit{margin-top:.6rem}
-.box{background:var(--box);color:var(--ink);border:1px solid #8a6d3b;border-radius:8px;padding:16px 20px;margin:1.8rem 0}
-.box h3{margin:.1rem 0 .6rem;letter-spacing:.15em;font-size:.8rem;text-transform:uppercase;color:var(--muted)}
-.box li{margin:.3rem 0} .notes{font-size:.92rem;color:var(--ink);border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}
-#theme-toggle{float:right;background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:5px 13px;font:14px Georgia,serif;cursor:pointer}
-.small{max-width:480px} @media(max-width:640px){h1{font-size:1.9rem} main{padding:22px 14px}}
-.library{border-top:2px solid var(--line);margin-top:3rem;padding-top:1rem}
-.library h2{margin-bottom:.4rem}
-.library .lib-intro{color:var(--muted);font-size:.98rem;margin:.2rem 0 1.2rem}
-.library-list{list-style:none;padding:0;margin:0}
-.library-list li{margin:0 0 1.15rem}
-.lib-head{margin:0 0 .15rem}
-.lib-kind{display:inline-block;background:var(--chip);border:1px solid var(--line);border-radius:20px;padding:1px 9px;font-size:.78rem;color:var(--ink);white-space:nowrap}
-.lib-note{margin:0;color:var(--ink);font-size:.95rem}
-.lib-buy{white-space:nowrap}
-.lib-pointer{color:var(--muted);font-size:.95rem;margin:2rem 0 0}
 
-.word-pop{color:var(--link);font-style:italic;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.word-pop:focus-visible{outline:3px solid var(--link);outline-offset:2px}
-.index-links{background:var(--chip);border:1px solid var(--line);border-left:5px solid #065f46;border-radius:8px;padding:13px 17px;margin:1.4rem 0}
-.index-links p{margin:.2rem 0}.index-links .big{font-size:1.08rem;font-weight:700}
-details.shape-table{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:1rem 0 1.6rem}
-details.shape-table summary{cursor:pointer;font-weight:700;color:var(--head)}
-.shape-scroll{overflow-x:auto}.shape-scroll table{border-collapse:collapse;width:100%;min-width:330px;margin-top:12px}
-.shape-scroll th,.shape-scroll td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:middle}
-.shape-scroll img{width:76px;height:62px;object-fit:contain;background:#fff;border-radius:5px}
-#word-dialog{width:min(620px,calc(100vw - 28px));max-height:88vh;overflow:auto;border:1px solid #8a6d3b;border-radius:12px;background:#fffaf0;color:#2b2114;padding:0;box-shadow:0 18px 60px #0006}
-#word-dialog::backdrop{background:#1f160999}
-.word-card{padding:20px 22px 22px;font-family:Georgia,serif;line-height:1.5}
-.word-card h3{font-size:1.8rem;margin:0 44px .3rem 0;color:#1f1609}
-.word-close{float:right;border:1px solid #c9a86a;background:#fff;border-radius:50%;width:38px;height:38px;font-size:22px;cursor:pointer}
+:root{
+  --green:#4ecb71; --green-deep:#177245; --gold:#a37e22; --gold-bright:#c9a227;
+  --red:#b3352b; --stamp-red:#e08a80; --plate-cream:#f4ecd7; --plate-cream-2:#efe5cb;
+  --seal-blue:#2a4d8f; --ink:#1c1a15; --navy:#131c26; --paper:#fdfcf7;
+  --head:#f5f1e2; --body:#e6e0cb; --secondary:#cfccba; --muted:#b9b5a2; --note:#a9a58f;
+  --rule-strong:rgba(244,236,215,.7); --rule:rgba(244,236,215,.3); --rule-faint:rgba(244,236,215,.16);
+  --serif:'Source Serif 4',Georgia,serif; --fell:'IM Fell English',Georgia,serif;
+  --fellsc:'IM Fell English SC','IM Fell English',Georgia,serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{margin:0;padding:0}
+body{margin:0;background:#0c0e08;color:var(--body);font-family:var(--serif);line-height:1.6}
+/* --- the folio field: this page's own folio, f1r itself (Brent's settled pick, 2026-12-21: middle field — full-res page, whisper of blur, edge off — full-frame cover, shade 55%, no reading sheet) --- */
+.field{position:fixed;inset:0;z-index:-2;background:#0c0e08 url('assets/f1r-field-mid.jpg') center top/cover no-repeat}
+.field-shade{position:fixed;inset:0;z-index:-1;background:rgba(12,14,10,.55)}
+.page-wrap{max-width:1240px;margin:0 auto;padding:clamp(1.8rem,5vw,3.8rem) clamp(1rem,4vw,2.5rem) 0}
+/* --- the plate: the live site's real masthead artwork, amplified --- */
+.plate{max-width:1140px;margin:0 auto;background:var(--plate-cream);border:1px solid #6d5a26;
+  outline:3px double rgba(163,126,34,.55);outline-offset:-9px;box-shadow:0 18px 50px rgba(0,0,0,.5);
+  padding:clamp(1.6rem,4vw,2.8rem) clamp(1rem,3.5vw,2.4rem)}
+.plate img{display:block;width:100%;height:auto}
+.slogan{font-family:var(--fell);text-align:center;color:var(--green);
+  font-size:clamp(1.5rem,4vw,2.3rem);line-height:1.25;padding:2.1rem 1rem .4rem;margin:0}
+.stamp-row{display:flex;justify-content:center;padding:.9rem 1rem .2rem}
+.stamp{font-family:var(--mono);font-weight:600;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;
+  border:2px solid currentColor;padding:.45rem .7rem .5rem;white-space:nowrap}
+.stamp.red{color:var(--stamp-red);transform:rotate(3deg)}
+/* --- no reading sheet (Brent, 2026-12-21): the text sits directly on the shaded field --- */
+main{max-width:920px;margin:2.4rem auto 0;background:transparent;
+  border:none;border-top:4px solid var(--rule-strong);
+  padding:clamp(1.5rem,4vw,3rem) clamp(1.1rem,4vw,3.2rem) clamp(2rem,5vw,3.5rem)}
+.kicker{font-family:var(--mono);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin:0 0 1rem}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.5rem,6vw,3.7rem);line-height:1.05;color:var(--head);margin:.2rem 0 .6rem}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.7rem,4.2vw,2.4rem);line-height:1.15;color:var(--head);margin:2.2rem 0 .8rem}
+h3{font-family:var(--serif);font-weight:700;font-size:1.5rem;line-height:1.25;color:var(--head);margin:2.4rem 0 .7rem}
+p{font-size:1.13rem;line-height:1.72;margin:.9rem 0}
+.intro{font-size:1.24rem;line-height:1.65}
+a{color:var(--green)}
+a:hover{text-decoration:underline}
+sup a{text-decoration:none;font-family:var(--mono);font-size:.72em}
+.chip{display:inline-block;background:transparent;border:1px solid rgba(244,236,215,.35);border-radius:0;
+  padding:.35rem .6rem;margin:3px 2px;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--secondary)}
+.chip.on{background:transparent;color:var(--green);border-color:var(--green)}
+figure{margin:2rem 0}
+figure .wrap{position:relative}
+.wrap img,figure img{width:100%;border:1px solid rgba(244,236,215,.35);border-radius:0;display:block}
+.region{position:absolute;border:3px dashed var(--red);border-radius:0;box-shadow:0 0 0 2px rgba(0,0,0,.35);pointer-events:none}
+.pin{position:absolute;z-index:2;width:28px;height:28px;border-radius:0;background:var(--red);color:#fff;
+  font:600 14px var(--mono);display:flex;align-items:center;justify-content:center;border:2px solid var(--plate-cream);
+  transform:translate(-50%,-50%)}
+figcaption{color:var(--muted);font-size:.92rem;line-height:1.55;margin-top:.6rem}
+figcaption ol{margin:.4rem 0;padding-left:1.6rem}
+figcaption li{margin:.35rem 0}
+figcaption .credit{margin-top:.6rem;font-style:italic;color:var(--secondary)}
+figure.small{max-width:480px}
+/* --- "in numbers" box, derived from the ledger furniture --- */
+.box{background:rgba(244,236,215,.05);color:var(--body);border:1px solid rgba(244,236,215,.4);
+  border-top:4px solid var(--rule-strong);border-radius:0;padding:1.2rem 1.4rem 1.3rem;margin:2rem 0}
+.box h3{margin:0 0 .7rem;font-family:var(--mono);font-weight:600;letter-spacing:.18em;font-size:.8rem;
+  text-transform:uppercase;color:var(--green)}
+.box ul{list-style:none;margin:0;padding:0;counter-reset:num}
+.box li{margin:0;padding:.5rem 0;border-bottom:1px dotted rgba(244,236,215,.35);font-size:1.05rem;line-height:1.55;counter-increment:num}
+.box li:last-child{border-bottom:none}
+.box li::before{content:counter(num,decimal-leading-zero);font-family:var(--mono);font-weight:600;
+  font-size:.8rem;color:var(--green);margin-right:.8rem}
+/* --- index-links aside --- */
+.index-links{background:rgba(244,236,215,.05);border:1px solid rgba(244,236,215,.35);border-left:5px solid var(--green);
+  border-radius:0;padding:1rem 1.2rem;margin:1.6rem 0}
+.index-links p{margin:.25rem 0;font-size:1.02rem;line-height:1.55}
+.index-links .big{font-size:1.1rem;font-weight:700;color:var(--head)}
+/* --- shape table --- */
+details.shape-table{background:rgba(9,10,6,.35);border:1px solid rgba(244,236,215,.35);border-radius:0;
+  padding:1rem 1.2rem;margin:1.2rem 0 1.8rem}
+details.shape-table summary{cursor:pointer;font-weight:700;font-family:var(--serif);font-size:1.05rem;color:var(--head)}
+.shape-scroll{overflow-x:auto}
+.shape-scroll table{border-collapse:collapse;width:100%;min-width:330px;margin-top:12px}
+.shape-scroll th{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);font-weight:600}
+.shape-scroll th,.shape-scroll td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:middle;font-size:.98rem}
+.shape-scroll img{width:76px;height:62px;object-fit:contain;background:#fff;border:1px solid rgba(244,236,215,.35);border-radius:0}
+/* --- sources / footnotes --- */
+.notes{font-size:.98rem;line-height:1.65;color:var(--secondary);border-top:4px solid var(--rule-strong);margin-top:3.5rem;padding-top:1.4rem}
+.notes h2{font-family:var(--fellsc);font-weight:400;font-size:1.3rem;letter-spacing:.1em;color:var(--head);
+  display:flex;align-items:center;gap:1rem;margin:0 0 1rem}
+.notes h2::after{content:"";flex:1;border-top:1px solid rgba(244,236,215,.45)}
+.notes ol{padding-left:1.8rem}
+.notes li{margin:.85rem 0}
+.notes li::marker{font-family:var(--mono);color:var(--green)}
+/* --- word popovers --- */
+.word-pop{color:var(--green);font-style:italic;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.word-pop:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+#word-dialog{width:min(620px,calc(100vw - 28px));max-height:88vh;overflow:auto;border:1px solid var(--gold);
+  border-radius:0;background:#101208;color:var(--body);padding:0;box-shadow:0 18px 60px rgba(0,0,0,.6)}
+#word-dialog::backdrop{background:rgba(6,7,4,.82)}
+.word-card{padding:20px 22px 22px;font-family:var(--serif);line-height:1.5}
+.word-card h3{font-size:1.8rem;margin:0 44px .3rem 0;color:var(--head)}
+.word-close{float:right;border:1px solid rgba(244,236,215,.4);background:transparent;color:var(--head);
+  border-radius:0;width:38px;height:38px;font-size:22px;cursor:pointer}
 .word-shapes{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
 .word-shape{width:96px;text-align:center;font-size:.86rem}
-.word-shape img{width:96px;height:88px;object-fit:contain;background:#fff;border:1px solid #c9a86a;border-radius:7px}
-.word-shape b{display:block;font-size:1.05rem}.word-small{font-size:.88rem;color:#5a4a33}
+.word-shape img{width:96px;height:88px;object-fit:contain;background:#fff;border:1px solid rgba(244,236,215,.35);border-radius:0}
+.word-shape b{display:block;font-size:1.05rem}
+.word-small{font-size:.88rem;color:var(--muted)}
 .word-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px}
-.word-actions a{background:#065f46;color:#fff;text-decoration:none;border-radius:20px;padding:7px 13px;font-weight:700}
-.word-actions a.secondary{background:#e8d5a8;color:#2b2114}
-@media(max-width:640px){.shape-scroll img{width:62px;height:54px}.shape-scroll th,.shape-scroll td{padding:5px 4px}.word-card{padding:16px}.word-shape{width:82px}.word-shape img{width:82px;height:78px}}
- figure{margin:1.4em auto;max-width:440px} figure img{width:100%;height:auto;display:block} figure.narrow{max-width:280px} figure.narrower{max-width:215px} figcaption{font-size:.86em;line-height:1.45;margin-top:.5em} .tl td{border-bottom:1px solid #ddd2b8;padding:.55em .6em;vertical-align:top;line-height:1.5} .tl tr.alt td{background:#f7f1de} .numbox{border-collapse:collapse;margin:1em 0} .numbox th,.numbox td{border:1px solid #d8cfb8;padding:.45em .7em;text-align:left;vertical-align:top} .numbox th{background:#f3ecd9}</style></head><body><main>
-<button id="theme-toggle" type="button" onclick="var h=document.documentElement;var d=h.getAttribute('data-theme')==='dark';h.setAttribute('data-theme',d?'light':'dark');this.textContent=d?'Dark':'Light'">Dark</button>
+.word-actions a{border:2px solid var(--green);color:var(--green);text-decoration:none;border-radius:0;
+  padding:.45rem .8rem .5rem;font-family:var(--fell);font-style:italic;font-size:1rem}
+.word-actions a.secondary{border-color:rgba(244,236,215,.4);color:var(--secondary)}
+/* --- footer strip + design note, as in the 05 mockup --- */
+.r5-foot{max-width:920px;margin:1.6rem auto 0;border-top:4px solid var(--rule-strong);padding:1rem .4rem 0;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem 2rem;
+  font-family:var(--fell);font-style:italic;font-size:.95rem;color:var(--muted)}
+.design-note{font-family:var(--fell);font-style:italic;font-size:.86rem;line-height:1.55;text-align:center;
+  max-width:900px;margin:0 auto;padding:1.1rem 1.25rem 2.6rem;color:var(--note)}
+.design-note .dn-label{font-family:var(--fellsc);font-style:normal;letter-spacing:.05em;color:var(--green)}
+@media(max-width:640px){
+  h1{font-size:2.2rem}
+  main{padding:1.3rem 1rem 2rem}
+  .shape-scroll img{width:62px;height:54px}
+  .shape-scroll th,.shape-scroll td{padding:5px 4px}
+  .word-card{padding:16px}
+  .word-shape{width:82px}
+  .word-shape img{width:82px;height:78px}
+}
+
+.lib-pointer{font-family:var(--mono);font-size:.85rem;color:var(--green);letter-spacing:.04em}
+.library{border-top:4px solid var(--rule-strong);margin-top:3.5rem;padding-top:1.4rem}
+.library h2{font-family:var(--fellsc);font-weight:400;display:flex;align-items:baseline;gap:1rem}
+.library h2::after{content:"";flex:1;border-top:1px solid rgba(244,236,215,.45)}
+.lib-intro{color:var(--secondary);line-height:1.65}
+.library-list{list-style:none;margin:1.5rem 0 0;padding:0}
+.library-list li{border-top:1px dotted rgba(244,236,215,.35);padding:1rem 0}
+.lib-kind{font-family:var(--mono);font-size:.78rem;color:var(--green);text-transform:uppercase;letter-spacing:.08em}
+.lib-note{color:var(--secondary);line-height:1.6;margin:.4rem 0}
+.lib-buy{display:inline-block;font-family:var(--mono);font-size:.8rem;color:var(--green);border:1px solid var(--green);padding:.25rem .6rem;text-decoration:none}
+ figure{margin:1.4em auto;max-width:440px} figure img{width:100%;height:auto;display:block} figure.narrow{max-width:280px} figure.narrower{max-width:215px} figcaption{font-size:.86em;line-height:1.45;margin-top:.5em} .tl td{border-bottom:1px solid #55503e;padding:.55em .6em;vertical-align:top;line-height:1.5} .tl tr.alt td{background:rgba(255,255,255,.045)} .numbox{border-collapse:collapse;margin:1em 0} .numbox th,.numbox td{border:1px solid #55503e;padding:.45em .7em;text-align:left;vertical-align:top} .numbox th{background:rgba(20,24,18,.6)}</style></head><body>
+<div class="field" style="background-image:url('/wunderkammer/img/field-folio.jpg')" aria-hidden="true"></div>
+<div class="field-shade" aria-hidden="true"></div>
+<div class="page-wrap">
+<header>
+  <div class="plate"><img src="/images/masthead.webp" alt="The Voynich Times masthead plate — the roundel seal and nameplate, Est. 2021" onerror="this.onerror=null;this.src='/images/masthead.jpg'"></div>
+  <p class="slogan">The Self-Proclaimed Leader in Mystery Puzzle News!</p>
+</header>
+<main>
+
 
 <h1>Before Writing: Jiahu and Vinča</h1>
 <p class="intro">More than eight thousand years ago in China, someone cut a mark like an eye into a tortoise shell and buried it with the dead. Six thousand years ago in the Balkans, potters cut the same few dozen marks into pots, whorls, and figurines, town after town, for centuries.</p>
@@ -89,4 +186,8 @@ details.shape-table summary{cursor:pointer;font-weight:700;color:var(--head)}
 <table class="tl" style="border-collapse:collapse;width:100%;font-size:.92em"><thead><tr><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Date</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Event</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Source</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Grade</th></tr></thead><tbody><tr><td style="white-space:nowrap">c. 6600–6200 BCE</td><td>Marked tortoise plastrons and bone objects deposited in burials at Jiahu, Wuyang County, Henan. Date is the site phase, from radiocarbon-dated occupation phases</td><td>Li, Harbottle, Zhang &amp; Wang, <em>Antiquity</em> 77 (2003)</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">1962</td><td>Jiahu site discovered; partial excavation followed in the 1980s</td><td><em>Science</em> news report on the 2003 paper (2003)</td><td>documented</td></tr><tr><td style="white-space:nowrap">2003</td><td>Li et al. publish the signs in <em>Antiquity</em> under the title &quot;The earliest writing?&quot; and answer no: sign use, not writing</td><td><em>Antiquity</em> 77 (2003), pp. 31–44</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">2003</td><td>David Keightley, quoted in coverage of the paper: the c. 5,000-year gap to Shang writing means &quot;we can&#x27;t call it writing until we have more evidence&quot;</td><td>BBC report, 2003</td><td>documented</td></tr></tbody></table>
 <p><strong>Vinča</strong></p>
 <table class="tl" style="border-collapse:collapse;width:100%;font-size:.92em"><thead><tr><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Date</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Event</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Source</th><th style="text-align:left;border-bottom:2px solid #b8a888;padding:.45em .6em">Grade</th></tr></thead><tbody><tr><td style="white-space:nowrap">c. 4500–4000 BCE</td><td>Bulk of the surviving signs made across Vinča-culture settlements in the Danube basin. Date by culture and stratigraphy</td><td>Winn, <em>Pre-writing in Southeast Europe</em> (1981); Chapman, <em>The Vinča Culture of South-East Europe</em> (1981)</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">c. 5300 BCE (claimed)</td><td>Date claimed for the Tărtăria tablets, by association with material in the find pit — not dated from the tablets themselves</td><td>Vlassa&#x27;s publication of the 1961 find; the dating debate as carried in Winn (1981) and Chapman (1981)</td><td>guess (claimed date)</td></tr><tr><td style="white-space:nowrap">1875</td><td>Zsófia Torma&#x27;s excavations at Turdaș begin recovering inscribed pottery</td><td>Chapman, <em>The Vinča Culture of South-East Europe</em> (1981), research history</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">1908</td><td>Miloje Vasić&#x27;s excavations at Vinča-Belo Brdo begin; the type site gives the culture and the signs their name</td><td>Vasić, <em>Preistorijska Vinča</em> I–IV (1936 onward), the site&#x27;s own excavation record</td><td>documented</td></tr><tr><td style="white-space:nowrap">1961</td><td>Nicolae Vlassa&#x27;s team finds the three Tărtăria tablets in a pit at Tărtăria, Romania, with figurines and human bone</td><td>Vlassa&#x27;s publication of the find; Chapman (1981)</td><td>documented (find); context disputed</td></tr><tr class="alt"><td style="white-space:nowrap">1981</td><td>Shan Winn publishes the sign catalogue: c. 210 signs, c. 30 core shapes</td><td>Winn, <em>Pre-writing in Southeast Europe</em> (1981)</td><td>documented</td></tr><tr><td style="white-space:nowrap">2019</td><td>Michael Mäder&#x27;s quantitative analysis: 59% of sequences behave as pottery marks, 11.5% as whorl ornament, at most 29.5% as possible notation</td><td>Mäder, <em>Ist die Donauschrift Schrift?</em> Archaeolingua Series minor 42 (Budapest: Archaeolingua, 2019), ISBN 978-615-5766-29-9</td><td>documented</td></tr><tr class="alt"><td style="white-space:nowrap">Ongoing</td><td>Marco Merlini&#x27;s DatDas database: 5,421 signs, 1,178 inscriptions of 2+ signs, 971 artifacts</td><td>Merlini, DatDas database (not published online)</td><td>documented</td></tr></tbody></table><div class="notes"><h2>Sources</h2><p>Li, Harbottle, Zhang &amp; Wang, “The earliest writing?” <em>Antiquity</em> 77 (2003) — <a href="https://doi.org/10.1017/S0003598X00061329">doi.org/10.1017/S0003598X00061329</a>. Winn, <em>Pre-writing in Southeast Europe</em> (1981). Merlini’s DatDas database; DatDas is not published online. Mäder, <em>Ist die Donauschrift Schrift?</em> Archaeolingua Series minor 42 (Budapest: Archaeolingua, 2019), ISBN 978-615-5766-29-9.</p><h3>Notes</h3><ol><li id="fn-1">Li Xueqin, Garman Harbottle, Zhang Juzhong &amp; Wang Changsui, &quot;The earliest writing? Sign use in the seventh millennium BC at Jiahu, Henan Province, China,&quot; <em>Antiquity</em> 77 (2003), pp. 31–44.</li><li id="fn-2">The count of seventeen follows Zhang Juzhong &amp; Cui Qilong, &quot;The Jiahu Site in the Huai River Area,&quot; in Anne P. Underhill (ed.), <em>A Companion to Chinese Archaeology</em> (Blackwell, 2013), pp. 194–212, which adds stone and pottery marks to the 2003 paper&#x27;s shell-and-bone eleven.</li><li id="fn-3">Shan W. Winn, <em>Pre-writing in Southeast Europe: The Sign System of the Vinča Culture</em> (1981).</li><li id="fn-4">Marco Merlini, DatDas database of Vinča signs — the figures as given in the database. DatDas is not published online.</li><li id="fn-5">Michael Mäder, <em>Ist die Donauschrift Schrift? Eine systematische Untersuchung der Zeichensequenzen aus der Vinča-Kultur (5200–3400 v. Chr.)</em> (Budapest: Archaeolingua, 2019).</li><li id="fn-6">BBC News, &quot;Oldest writing found in China&quot; (2003), quoting David Keightley.</li><li id="fn-7">The Tărtăria find: excavated by Nicolae Vlassa in 1961; the dating dispute is set out in Winn (1981) and in Merlini&#x27;s DatDas database.</li></ol></div>
-</main><script>if(window.matchMedia&&false){}</script></body></html>
+</main>
+<footer class="r5-foot">
+  <span>The Voynich Times · Vol. V · No. 42</span>
+  <span>Sources at the foot of every page</span>
+</footer><script>if(window.matchMedia&&false){}</script><!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cd373cd936784b28af2ee0f9f653cdeb"}'></script><!-- Cloudflare Pages Analytics --><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a71a4a327fa6c961',t:'MTc5ODU2Mjg4MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a71a4a327fa6c961',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></div></body></html>
