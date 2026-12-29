@@ -21,4 +21,10 @@
 # The Secret short link (2026-12-17). 302 so it can be repointed.
 /secret /treasures/the-secret/ 302
 /secret/ /treasures/the-secret/ 302
+/voynich2 /wunderkammer/medieval-manuscripts/med0001/walk/page-1/ 302
+/voynich2/ /wunderkammer/medieval-manuscripts/med0001/walk/page-1/ 302
+/voynich2gallery /wunderkammer/medieval-manuscripts/med0001/walk/page-1/enhancement/ 302
+/voynich2gallery/ /wunderkammer/medieval-manuscripts/med0001/walk/page-1/enhancement/ 302
+/voynichtable /wunderkammer/medieval-manuscripts/med0001/indexes/ 302
+/voynichtable/ /wunderkammer/medieval-manuscripts/med0001/indexes/ 302
 /* /404.html 404
